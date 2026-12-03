@@ -1,0 +1,7095 @@
+[
+  {
+    "id": "contains-duplicate",
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return true if any value appears at least twice in nums, otherwise false.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3, 1]",
+        "output": "true"
+      },
+      {
+        "input": "nums = [1, 2, 3, 4]",
+        "output": "false"
+      }
+    ],
+    "function": "containsDuplicate",
+    "starter": "def containsDuplicate(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "valid-anagram",
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return true if t is an anagram of s (same letters with the same counts).",
+    "examples": [
+      {
+        "input": "s = \"anagram\", t = \"nagaram\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"rat\", t = \"car\"",
+        "output": "false"
+      }
+    ],
+    "function": "isAnagram",
+    "starter": "def isAnagram(s, t):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "anagram",
+          "nagaram"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "rat",
+          "car"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "ab",
+          "a"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "top-k-frequent",
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return the k most frequent values in nums. Any order is fine.",
+    "examples": [
+      {
+        "input": "nums = [1, 1, 1, 2, 2, 3], k = 2",
+        "output": "[1, 2]"
+      },
+      {
+        "input": "nums = [1], k = 1",
+        "output": "[1]"
+      }
+    ],
+    "function": "topKFrequent",
+    "starter": "def topKFrequent(nums, k):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            1,
+            2,
+            2,
+            3
+          ],
+          2
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            4,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            6
+          ],
+          2
+        ],
+        "expected": [
+          4,
+          6
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5,
+            1,
+            1,
+            2
+          ],
+          1
+        ],
+        "expected": [
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "product-except-self",
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return a list where each position holds the product of all other numbers. Do not use division.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3, 4]",
+        "output": "[24, 12, 8, 6]"
+      },
+      {
+        "input": "nums = [-1, 1, 0, -3, 3]",
+        "output": "[0, 0, 9, 0, 0]"
+      }
+    ],
+    "function": "productExceptSelf",
+    "starter": "def productExceptSelf(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": [
+          24,
+          12,
+          8,
+          6
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            1,
+            0,
+            -3,
+            3
+          ]
+        ],
+        "expected": [
+          0,
+          0,
+          9,
+          0,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          3,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "longest-consecutive-sequence",
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return the length of the longest run of consecutive integers in nums. Order does not matter.",
+    "examples": [
+      {
+        "input": "nums = [100, 4, 200, 1, 3, 2]",
+        "output": "4"
+      },
+      {
+        "input": "nums = [0, 3, 7, 2, 5, 8, 4, 6, 0, 1]",
+        "output": "9"
+      }
+    ],
+    "function": "longestConsecutive",
+    "starter": "def longestConsecutive(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            100,
+            4,
+            200,
+            1,
+            3,
+            2
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            0,
+            3,
+            7,
+            2,
+            5,
+            8,
+            4,
+            6,
+            0,
+            1
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "move-zeroes",
+    "title": "Move Zeroes",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return a new list with all zeros moved to the end, keeping the order of the other numbers.",
+    "examples": [
+      {
+        "input": "nums = [0, 1, 0, 3, 12]",
+        "output": "[1, 3, 12, 0, 0]"
+      },
+      {
+        "input": "nums = [0]",
+        "output": "[0]"
+      }
+    ],
+    "function": "moveZeroes",
+    "starter": "def moveZeroes(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            0,
+            3,
+            12
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          12,
+          0,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "missing-number",
+    "title": "Missing Number",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Given n distinct numbers taken from 0 to n, return the one that is missing.",
+    "examples": [
+      {
+        "input": "nums = [3, 0, 1]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [0, 1]",
+        "output": "2"
+      }
+    ],
+    "function": "missingNumber",
+    "starter": "def missingNumber(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            0,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            0,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            9,
+            6,
+            4,
+            2,
+            3,
+            5,
+            7,
+            0,
+            1
+          ]
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "first-unique-character",
+    "title": "First Unique Character",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return the index of the first character that appears only once, or -1 if there is none.",
+    "examples": [
+      {
+        "input": "s = \"leetcode\"",
+        "output": "0"
+      },
+      {
+        "input": "s = \"loveleetcode\"",
+        "output": "2"
+      }
+    ],
+    "function": "firstUniqChar",
+    "starter": "def firstUniqChar(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "leetcode"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "loveleetcode"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "aabb"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          "z"
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "ransom-note",
+    "title": "Ransom Note",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return true if ransomNote can be built from the letters in magazine, using each letter at most once.",
+    "examples": [
+      {
+        "input": "ransomNote = \"a\", magazine = \"b\"",
+        "output": "false"
+      },
+      {
+        "input": "ransomNote = \"aa\", magazine = \"ab\"",
+        "output": "false"
+      }
+    ],
+    "function": "canConstruct",
+    "starter": "def canConstruct(ransomNote, magazine):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "a",
+          "b"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "aa",
+          "ab"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "aa",
+          "aab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "x"
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "intersection-of-arrays",
+    "title": "Intersection of Two Arrays",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return the unique values that appear in both lists. Any order is fine.",
+    "examples": [
+      {
+        "input": "nums1 = [1, 2, 2, 1], nums2 = [2, 2]",
+        "output": "[2]"
+      },
+      {
+        "input": "nums1 = [4, 9, 5], nums2 = [9, 4, 9, 8, 4]",
+        "output": "[4, 9]"
+      }
+    ],
+    "function": "intersection",
+    "starter": "def intersection(nums1, nums2):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            4,
+            9,
+            5
+          ],
+          [
+            9,
+            4,
+            9,
+            8,
+            4
+          ]
+        ],
+        "expected": [
+          4,
+          9
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3
+          ],
+          [
+            3
+          ]
+        ],
+        "expected": [
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subarray-sum-equals-k",
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return the number of contiguous subarrays whose sum equals k.",
+    "examples": [
+      {
+        "input": "nums = [1, 1, 1], k = 2",
+        "output": "2"
+      },
+      {
+        "input": "nums = [1, 2, 3], k = 3",
+        "output": "2"
+      }
+    ],
+    "function": "subarraySum",
+    "starter": "def subarraySum(nums, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ],
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            0
+          ],
+          0
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "sort-colors",
+    "title": "Sort Colors",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return nums sorted so that all 0s come first, then 1s, then 2s.",
+    "examples": [
+      {
+        "input": "nums = [2, 0, 2, 1, 1, 0]",
+        "output": "[0, 0, 1, 1, 2, 2]"
+      },
+      {
+        "input": "nums = [2, 0, 1]",
+        "output": "[0, 1, 2]"
+      }
+    ],
+    "function": "sortColors",
+    "starter": "def sortColors(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            0,
+            2,
+            1,
+            1,
+            0
+          ]
+        ],
+        "expected": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "isomorphic-strings",
+    "title": "Isomorphic Strings",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Return true if the characters of s can be replaced one-to-one to get t.",
+    "examples": [
+      {
+        "input": "s = \"egg\", t = \"add\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"foo\", t = \"bar\"",
+        "output": "false"
+      }
+    ],
+    "function": "isIsomorphic",
+    "starter": "def isIsomorphic(s, t):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "egg",
+          "add"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "foo",
+          "bar"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "paper",
+          "title"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "ab",
+          "aa"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "happy-number",
+    "title": "Happy Number",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "statement": "Repeatedly replace a number with the sum of the squares of its digits. A number is happy if this reaches 1. Return true if n is happy.",
+    "examples": [
+      {
+        "input": "n = 19",
+        "output": "true"
+      },
+      {
+        "input": "n = 2",
+        "output": "false"
+      }
+    ],
+    "function": "isHappy",
+    "starter": "def isHappy(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          19
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "valid-palindrome",
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Return true if s reads the same forwards and backwards, ignoring case and anything that is not a letter or digit.",
+    "examples": [
+      {
+        "input": "s = \"A man, a plan, a canal: Panama\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"race a car\"",
+        "output": "false"
+      }
+    ],
+    "function": "isPalindrome",
+    "starter": "def isPalindrome(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "A man, a plan, a canal: Panama"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "race a car"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          " "
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "0P"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "two-sum-sorted",
+    "title": "Two Sum II (Sorted Input)",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Given a sorted list numbers, return the 1-based indices [i, j] with i < j of two numbers that add up to target.",
+    "examples": [
+      {
+        "input": "numbers = [2, 7, 11, 15], target = 9",
+        "output": "[1, 2]"
+      },
+      {
+        "input": "numbers = [2, 3, 4], target = 6",
+        "output": "[1, 3]"
+      }
+    ],
+    "function": "twoSumSorted",
+    "starter": "def twoSumSorted(numbers, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            7,
+            11,
+            15
+          ],
+          9
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            2,
+            3,
+            4
+          ],
+          6
+        ],
+        "expected": [
+          1,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0
+          ],
+          -1
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          9
+        ],
+        "expected": [
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "container-with-most-water",
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Given heights, return the largest area of water that two of the lines can hold.",
+    "examples": [
+      {
+        "input": "height = [1, 8, 6, 2, 5, 4, 8, 3, 7]",
+        "output": "49"
+      },
+      {
+        "input": "height = [1, 1]",
+        "output": "1"
+      }
+    ],
+    "function": "maxArea",
+    "starter": "def maxArea(height):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            8,
+            6,
+            2,
+            5,
+            4,
+            8,
+            3,
+            7
+          ]
+        ],
+        "expected": 49
+      },
+      {
+        "args": [
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            4,
+            3,
+            2,
+            1,
+            4
+          ]
+        ],
+        "expected": 16
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "remove-duplicates-sorted",
+    "title": "Remove Duplicates from Sorted Array",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Return the list with duplicates removed, keeping the first copy, in the same order.",
+    "examples": [
+      {
+        "input": "nums = [1, 1, 2]",
+        "output": "[1, 2]"
+      },
+      {
+        "input": "nums = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]",
+        "output": "[0, 1, 2, 3, 4]"
+      }
+    ],
+    "function": "removeDuplicates",
+    "starter": "def removeDuplicates(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      }
+    ]
+  },
+  {
+    "id": "reverse-string",
+    "title": "Reverse String",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Return s reversed.",
+    "examples": [
+      {
+        "input": "s = \"hello\"",
+        "output": "\"olleh\""
+      },
+      {
+        "input": "s = \"Hannah\"",
+        "output": "\"hannaH\""
+      }
+    ],
+    "function": "reverseString",
+    "starter": "def reverseString(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      },
+      {
+        "args": [
+          "Hannah"
+        ],
+        "expected": "hannaH"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      }
+    ]
+  },
+  {
+    "id": "trapping-rain-water",
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Given elevation heights, return how much rain water the bars can trap.",
+    "examples": [
+      {
+        "input": "height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]",
+        "output": "6"
+      },
+      {
+        "input": "height = [4, 2, 0, 3, 2, 5]",
+        "output": "9"
+      }
+    ],
+    "function": "trap",
+    "starter": "def trap(height):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            0,
+            2,
+            1,
+            0,
+            1,
+            3,
+            2,
+            1,
+            2,
+            1
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            4,
+            2,
+            0,
+            3,
+            2,
+            5
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "valid-palindrome-ii",
+    "title": "Valid Palindrome II",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "companies": [],
+    "statement": "Return true if s is a palindrome after deleting at most one character.",
+    "examples": [
+      {
+        "input": "s = \"aba\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"abca\"",
+        "output": "true"
+      }
+    ],
+    "function": "validPalindromeII",
+    "starter": "def validPalindromeII(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "aba"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abca"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abc"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "longest-substring-no-repeat",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "Return the length of the longest substring with no repeated characters.",
+    "examples": [
+      {
+        "input": "s = \"abcabcbb\"",
+        "output": "3"
+      },
+      {
+        "input": "s = \"bbbbb\"",
+        "output": "1"
+      }
+    ],
+    "function": "lengthOfLongestSubstring",
+    "starter": "def lengthOfLongestSubstring(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "abcabcbb"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "bbbbb"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "pwwkew"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "min-size-subarray-sum",
+    "title": "Minimum Size Subarray Sum",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "Return the smallest length of a contiguous subarray whose sum is at least target, or 0 if none exists.",
+    "examples": [
+      {
+        "input": "target = 7, nums = [2, 3, 1, 2, 4, 3]",
+        "output": "2"
+      },
+      {
+        "input": "target = 4, nums = [1, 4, 4]",
+        "output": "1"
+      }
+    ],
+    "function": "minSubArrayLen",
+    "starter": "def minSubArrayLen(target, nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          7,
+          [
+            2,
+            3,
+            1,
+            2,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          [
+            1,
+            4,
+            4
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          11,
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3,
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "sliding-window-maximum",
+    "title": "Sliding Window Maximum",
+    "difficulty": "Hard",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "Return the maximum of each window of size k as the window slides across nums.",
+    "examples": [
+      {
+        "input": "nums = [1, 3, -1, -3, 5, 3, 6, 7], k = 3",
+        "output": "[3, 3, 5, 5, 6, 7]"
+      },
+      {
+        "input": "nums = [1], k = 1",
+        "output": "[1]"
+      }
+    ],
+    "function": "maxSlidingWindow",
+    "starter": "def maxSlidingWindow(nums, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3,
+            -1,
+            -3,
+            5,
+            3,
+            6,
+            7
+          ],
+          3
+        ],
+        "expected": [
+          3,
+          3,
+          5,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            9,
+            11
+          ],
+          2
+        ],
+        "expected": [
+          11
+        ]
+      },
+      {
+        "args": [
+          [
+            4,
+            -2
+          ],
+          1
+        ],
+        "expected": [
+          4,
+          -2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "longest-repeating-replacement",
+    "title": "Longest Repeating Character Replacement",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "Return the length of the longest substring that can be made of one repeated letter after at most k replacements.",
+    "examples": [
+      {
+        "input": "s = \"ABAB\", k = 2",
+        "output": "4"
+      },
+      {
+        "input": "s = \"AABABBA\", k = 1",
+        "output": "4"
+      }
+    ],
+    "function": "characterReplacement",
+    "starter": "def characterReplacement(s, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "ABAB",
+          2
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          "AABABBA",
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          "A",
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "ABCDE",
+          1
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "permutation-in-string",
+    "title": "Permutation in String",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "Return true if some permutation of s1 appears as a substring of s2.",
+    "examples": [
+      {
+        "input": "s1 = \"ab\", s2 = \"eidbaooo\"",
+        "output": "true"
+      },
+      {
+        "input": "s1 = \"ab\", s2 = \"eidboaoo\"",
+        "output": "false"
+      }
+    ],
+    "function": "checkInclusion",
+    "starter": "def checkInclusion(s1, s2):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "ab",
+          "eidbaooo"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "ab",
+          "eidboaoo"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abc",
+          "ab"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "fruit-into-baskets",
+    "title": "Fruit Into Baskets",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "companies": [],
+    "statement": "You may pick fruit from one contiguous run that contains at most 2 kinds of fruit. Return the most fruit you can pick.",
+    "examples": [
+      {
+        "input": "fruits = [1, 2, 1]",
+        "output": "3"
+      },
+      {
+        "input": "fruits = [0, 1, 2, 2]",
+        "output": "3"
+      }
+    ],
+    "function": "totalFruit",
+    "starter": "def totalFruit(fruits):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            0,
+            1,
+            2,
+            2
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            2,
+            2
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            3,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            3,
+            4
+          ]
+        ],
+        "expected": 5
+      }
+    ]
+  },
+  {
+    "id": "evaluate-rpn",
+    "title": "Evaluate Reverse Polish Notation",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "companies": [],
+    "statement": "Evaluate an expression given as a list of string tokens in Reverse Polish notation. Division truncates toward zero.",
+    "examples": [
+      {
+        "input": "tokens = [\"2\", \"1\", \"+\", \"3\", \"*\"]",
+        "output": "9"
+      },
+      {
+        "input": "tokens = [\"4\", \"13\", \"5\", \"/\", \"+\"]",
+        "output": "6"
+      }
+    ],
+    "function": "evalRPN",
+    "starter": "def evalRPN(tokens):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            "2",
+            "1",
+            "+",
+            "3",
+            "*"
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          [
+            "4",
+            "13",
+            "5",
+            "/",
+            "+"
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            "2"
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            "10",
+            "6",
+            "9",
+            "3",
+            "+",
+            "-11",
+            "*",
+            "/",
+            "*",
+            "17",
+            "+",
+            "5",
+            "+"
+          ]
+        ],
+        "expected": 22
+      }
+    ]
+  },
+  {
+    "id": "daily-temperatures",
+    "title": "Daily Temperatures",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "companies": [],
+    "statement": "For each day, return how many days you must wait for a warmer temperature, or 0 if there is none.",
+    "examples": [
+      {
+        "input": "temperatures = [73, 74, 75, 71, 69, 72, 76, 73]",
+        "output": "[1, 1, 4, 2, 1, 1, 0, 0]"
+      },
+      {
+        "input": "temperatures = [30, 40, 50, 60]",
+        "output": "[1, 1, 1, 0]"
+      }
+    ],
+    "function": "dailyTemperatures",
+    "starter": "def dailyTemperatures(temperatures):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            73,
+            74,
+            75,
+            71,
+            69,
+            72,
+            76,
+            73
+          ]
+        ],
+        "expected": [
+          1,
+          1,
+          4,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            30,
+            40,
+            50,
+            60
+          ]
+        ],
+        "expected": [
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            30
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            30,
+            20
+          ]
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "largest-rectangle-histogram",
+    "title": "Largest Rectangle in Histogram",
+    "difficulty": "Hard",
+    "topic": "Stack",
+    "companies": [],
+    "statement": "Given bar heights, return the area of the largest rectangle that fits under the histogram.",
+    "examples": [
+      {
+        "input": "heights = [2, 1, 5, 6, 2, 3]",
+        "output": "10"
+      },
+      {
+        "input": "heights = [2, 4]",
+        "output": "4"
+      }
+    ],
+    "function": "largestRectangleArea",
+    "starter": "def largestRectangleArea(heights):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            5,
+            6,
+            2,
+            3
+          ]
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          [
+            2,
+            4
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "decode-string",
+    "title": "Decode String",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "companies": [],
+    "statement": "Decode a string where k[text] means text repeated k times. Nesting is allowed.",
+    "examples": [
+      {
+        "input": "s = \"3[a]2[bc]\"",
+        "output": "\"aaabcbc\""
+      },
+      {
+        "input": "s = \"3[a2[c]]\"",
+        "output": "\"accaccacc\""
+      }
+    ],
+    "function": "decodeString",
+    "starter": "def decodeString(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "3[a]2[bc]"
+        ],
+        "expected": "aaabcbc"
+      },
+      {
+        "args": [
+          "3[a2[c]]"
+        ],
+        "expected": "accaccacc"
+      },
+      {
+        "args": [
+          "2[abc]3[cd]ef"
+        ],
+        "expected": "abcabccdcdcdef"
+      },
+      {
+        "args": [
+          "abc"
+        ],
+        "expected": "abc"
+      }
+    ]
+  },
+  {
+    "id": "simplify-path",
+    "title": "Simplify Path",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "companies": [],
+    "statement": "Simplify a Unix path: handle '.' and '..' and repeated slashes. The result starts with / and has no trailing slash.",
+    "examples": [
+      {
+        "input": "path = \"/home/\"",
+        "output": "\"/home\""
+      },
+      {
+        "input": "path = \"/../\"",
+        "output": "\"/\""
+      }
+    ],
+    "function": "simplifyPath",
+    "starter": "def simplifyPath(path):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "/home/"
+        ],
+        "expected": "/home"
+      },
+      {
+        "args": [
+          "/../"
+        ],
+        "expected": "/"
+      },
+      {
+        "args": [
+          "/home//foo/"
+        ],
+        "expected": "/home/foo"
+      },
+      {
+        "args": [
+          "/a/./b/../../c/"
+        ],
+        "expected": "/c"
+      }
+    ]
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Return the index of target in the sorted list nums, or -1 if it is not there.",
+    "examples": [
+      {
+        "input": "nums = [-1, 0, 3, 5, 9, 12], target = 9",
+        "output": "4"
+      },
+      {
+        "input": "nums = [-1, 0, 3, 5, 9, 12], target = 2",
+        "output": "-1"
+      }
+    ],
+    "function": "search",
+    "starter": "def search(nums, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            -1,
+            0,
+            3,
+            5,
+            9,
+            12
+          ],
+          9
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            3,
+            5,
+            9,
+            12
+          ],
+          2
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            5
+          ],
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          3
+        ],
+        "expected": -1
+      }
+    ]
+  },
+  {
+    "id": "search-rotated",
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Find target in a rotated sorted list with distinct values. Return its index, or -1.",
+    "examples": [
+      {
+        "input": "nums = [4, 5, 6, 7, 0, 1, 2], target = 0",
+        "output": "4"
+      },
+      {
+        "input": "nums = [4, 5, 6, 7, 0, 1, 2], target = 3",
+        "output": "-1"
+      }
+    ],
+    "function": "searchRotated",
+    "starter": "def searchRotated(nums, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            6,
+            7,
+            0,
+            1,
+            2
+          ],
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            4,
+            5,
+            6,
+            7,
+            0,
+            1,
+            2
+          ],
+          3
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "find-min-rotated",
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Return the smallest value in a rotated sorted list of distinct numbers.",
+    "examples": [
+      {
+        "input": "nums = [3, 4, 5, 1, 2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4, 5, 6, 7, 0, 1, 2]",
+        "output": "0"
+      }
+    ],
+    "function": "findMin",
+    "starter": "def findMin(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            4,
+            5,
+            1,
+            2
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            4,
+            5,
+            6,
+            7,
+            0,
+            1,
+            2
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            11,
+            13,
+            15,
+            17
+          ]
+        ],
+        "expected": 11
+      },
+      {
+        "args": [
+          [
+            2,
+            1
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "search-insert-position",
+    "title": "Search Insert Position",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Return the index of target, or the index where it would go to keep nums sorted.",
+    "examples": [
+      {
+        "input": "nums = [1, 3, 5, 6], target = 5",
+        "output": "2"
+      },
+      {
+        "input": "nums = [1, 3, 5, 6], target = 2",
+        "output": "1"
+      }
+    ],
+    "function": "searchInsert",
+    "starter": "def searchInsert(nums, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          5
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          2
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          7
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "integer-sqrt",
+    "title": "Sqrt(x)",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Return the integer part of the square root of x. Do not use ** 0.5 or math.sqrt.",
+    "examples": [
+      {
+        "input": "x = 4",
+        "output": "2"
+      },
+      {
+        "input": "x = 8",
+        "output": "2"
+      }
+    ],
+    "function": "mySqrt",
+    "starter": "def mySqrt(x):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          4
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          8
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2147395599
+        ],
+        "expected": 46339
+      }
+    ]
+  },
+  {
+    "id": "koko-eating-bananas",
+    "title": "Koko Eating Bananas",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "companies": [],
+    "statement": "Find the smallest eating speed so that Koko can eat every pile within h hours. Each hour she eats from one pile only.",
+    "examples": [
+      {
+        "input": "piles = [3, 6, 7, 11], h = 8",
+        "output": "4"
+      },
+      {
+        "input": "piles = [30, 11, 23, 4, 20], h = 5",
+        "output": "30"
+      }
+    ],
+    "function": "minEatingSpeed",
+    "starter": "def minEatingSpeed(piles, h):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            6,
+            7,
+            11
+          ],
+          8
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            30,
+            11,
+            23,
+            4,
+            20
+          ],
+          5
+        ],
+        "expected": 30
+      },
+      {
+        "args": [
+          [
+            30,
+            11,
+            23,
+            4,
+            20
+          ],
+          6
+        ],
+        "expected": 23
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "merge-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "companies": [],
+    "statement": "Merge two sorted lists into one sorted list.",
+    "examples": [
+      {
+        "input": "list1 = [1, 2, 4], list2 = [1, 3, 4]",
+        "output": "[1, 1, 2, 3, 4, 4]"
+      },
+      {
+        "input": "list1 = [], list2 = []",
+        "output": "[]"
+      }
+    ],
+    "function": "mergeSorted",
+    "starter": "def mergeSorted(list1, list2):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4
+        ]
+      },
+      {
+        "args": [
+          [],
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [],
+          [
+            0
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remove-nth-from-end",
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "companies": [],
+    "statement": "Remove the nth value counting from the end of the list and return the list.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3, 4, 5], n = 2",
+        "output": "[1, 2, 3, 5]"
+      },
+      {
+        "input": "nums = [1], n = 1",
+        "output": "[]"
+      }
+    ],
+    "function": "removeNthFromEnd",
+    "starter": "def removeNthFromEnd(nums, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          2
+        ],
+        "expected": [
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "is-palindrome-list",
+    "title": "Palindrome Linked List",
+    "difficulty": "Easy",
+    "topic": "Linked List",
+    "companies": [],
+    "statement": "Return true if the list reads the same forwards and backwards.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 2, 1]",
+        "output": "true"
+      },
+      {
+        "input": "nums = [1, 2]",
+        "output": "false"
+      }
+    ],
+    "function": "isPalindromeList",
+    "starter": "def isPalindromeList(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "rotate-list",
+    "title": "Rotate List",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "companies": [],
+    "statement": "Rotate the list to the right by k places.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3, 4, 5], k = 2",
+        "output": "[4, 5, 1, 2, 3]"
+      },
+      {
+        "input": "nums = [0, 1, 2], k = 4",
+        "output": "[2, 0, 1]"
+      }
+    ],
+    "function": "rotateRight",
+    "starter": "def rotateRight(nums, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            1,
+            2
+          ],
+          4
+        ],
+        "expected": [
+          2,
+          0,
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          0
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "add-two-numbers",
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "topic": "Linked List",
+    "companies": [],
+    "statement": "Two numbers are stored as lists of digits, least significant digit first. Return their sum in the same form.",
+    "examples": [
+      {
+        "input": "a = [2, 4, 3], b = [5, 6, 4]",
+        "output": "[7, 0, 8]"
+      },
+      {
+        "input": "a = [0], b = [0]",
+        "output": "[0]"
+      }
+    ],
+    "function": "addTwoNumbers",
+    "starter": "def addTwoNumbers(a, b):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            5,
+            6,
+            4
+          ]
+        ],
+        "expected": [
+          7,
+          0,
+          8
+        ]
+      },
+      {
+        "args": [
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ],
+          [
+            9,
+            9,
+            9,
+            9
+          ]
+        ],
+        "expected": [
+          8,
+          9,
+          9,
+          9,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "expected": [
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "max-depth-tree",
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Return its maximum depth.",
+    "examples": [
+      {
+        "input": "root = [3, 9, 20, null, null, 15, 7]",
+        "output": "3"
+      },
+      {
+        "input": "root = [1, null, 2]",
+        "output": "2"
+      }
+    ],
+    "function": "maxDepth",
+    "starter": "def maxDepth(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            9,
+            20,
+            null,
+            null,
+            15,
+            7
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            1,
+            null,
+            2
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "invert-tree",
+    "title": "Invert Binary Tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Mirror it and return it in level order with no trailing None.",
+    "examples": [
+      {
+        "input": "root = [4, 2, 7, 1, 3, 6, 9]",
+        "output": "[4, 7, 2, 9, 6, 3, 1]"
+      },
+      {
+        "input": "root = [2, 1, 3]",
+        "output": "[2, 3, 1]"
+      }
+    ],
+    "function": "invertTree",
+    "starter": "def invertTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            2,
+            7,
+            1,
+            3,
+            6,
+            9
+          ]
+        ],
+        "expected": [
+          4,
+          7,
+          2,
+          9,
+          6,
+          3,
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          2,
+          3,
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          null,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "same-tree",
+    "title": "Same Tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "Two trees are given in level order with None for missing children. Return true if they are identical.",
+    "examples": [
+      {
+        "input": "p = [1, 2, 3], q = [1, 2, 3]",
+        "output": "true"
+      },
+      {
+        "input": "p = [1, 2], q = [1, null, 2]",
+        "output": "false"
+      }
+    ],
+    "function": "isSameTree",
+    "starter": "def isSameTree(p, q):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            null,
+            2
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [],
+          []
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "level-order-traversal",
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Return the values level by level, each level as a list.",
+    "examples": [
+      {
+        "input": "root = [3, 9, 20, null, null, 15, 7]",
+        "output": "[[3], [9, 20], [15, 7]]"
+      },
+      {
+        "input": "root = [1]",
+        "output": "[[1]]"
+      }
+    ],
+    "function": "levelOrder",
+    "starter": "def levelOrder(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            9,
+            20,
+            null,
+            null,
+            15,
+            7
+          ]
+        ],
+        "expected": [
+          [
+            3
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            15,
+            7
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diameter-tree",
+    "title": "Diameter of Binary Tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Return the number of edges on the longest path between any two nodes.",
+    "examples": [
+      {
+        "input": "root = [1, 2, 3, 4, 5]",
+        "output": "3"
+      },
+      {
+        "input": "root = [1, 2]",
+        "output": "1"
+      }
+    ],
+    "function": "diameterOfBinaryTree",
+    "starter": "def diameterOfBinaryTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "validate-bst",
+    "title": "Validate Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Return true if it is a valid binary search tree.",
+    "examples": [
+      {
+        "input": "root = [2, 1, 3]",
+        "output": "true"
+      },
+      {
+        "input": "root = [5, 1, 4, null, null, 3, 6]",
+        "output": "false"
+      }
+    ],
+    "function": "isValidBST",
+    "starter": "def isValidBST(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            5,
+            1,
+            4,
+            null,
+            null,
+            3,
+            6
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "symmetric-tree",
+    "title": "Symmetric Tree",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "companies": [],
+    "statement": "The tree is given in level order with None for missing children. Return true if it is a mirror of itself around its center.",
+    "examples": [
+      {
+        "input": "root = [1, 2, 2, 3, 4, 4, 3]",
+        "output": "true"
+      },
+      {
+        "input": "root = [1, 2, 2, null, 3, null, 3]",
+        "output": "false"
+      }
+    ],
+    "function": "isSymmetric",
+    "starter": "def isSymmetric(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            2,
+            3,
+            4,
+            4,
+            3
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            2,
+            null,
+            3,
+            null,
+            3
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "number-of-islands",
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "companies": [],
+    "statement": "grid holds '1' for land and '0' for water. Return how many islands there are. Land connects up, down, left and right.",
+    "examples": [
+      {
+        "input": "grid = [[\"1\", \"1\", \"0\"], [\"1\", \"1\", \"0\"], [\"0\", \"0\", \"1\"]]",
+        "output": "2"
+      },
+      {
+        "input": "grid = [[\"1\"]]",
+        "output": "1"
+      }
+    ],
+    "function": "numIslands",
+    "starter": "def numIslands(grid):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "1",
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            [
+              "1"
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              "0"
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              "1",
+              "0",
+              "1"
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ]
+  },
+  {
+    "id": "course-schedule",
+    "title": "Course Schedule",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "companies": [],
+    "statement": "Given numCourses and prerequisite pairs [a, b] meaning b must be taken before a, return true if all courses can be finished.",
+    "examples": [
+      {
+        "input": "numCourses = 2, prerequisites = [[1, 0]]",
+        "output": "true"
+      },
+      {
+        "input": "numCourses = 2, prerequisites = [[1, 0], [0, 1]]",
+        "output": "false"
+      }
+    ],
+    "function": "canFinish",
+    "starter": "def canFinish(numCourses, prerequisites):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          3,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "number-of-provinces",
+    "title": "Number of Provinces",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "companies": [],
+    "statement": "isConnected is an n by n matrix where cell [i][j] is 1 if city i and city j are directly connected. Return the number of groups of connected cities.",
+    "examples": [
+      {
+        "input": "isConnected = [[1, 1, 0], [1, 1, 0], [0, 0, 1]]",
+        "output": "2"
+      },
+      {
+        "input": "isConnected = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]",
+        "output": "3"
+      }
+    ],
+    "function": "findCircleNum",
+    "starter": "def findCircleNum(isConnected):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "rotting-oranges",
+    "title": "Rotting Oranges",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "companies": [],
+    "statement": "In grid, 0 is empty, 1 is a fresh orange and 2 is a rotten orange. Each minute, rotten oranges rot their fresh neighbours (up, down, left, right). Return the minutes until no fresh orange is left, or -1 if impossible.",
+    "examples": [
+      {
+        "input": "grid = [[2, 1, 1], [1, 1, 0], [0, 1, 1]]",
+        "output": "4"
+      },
+      {
+        "input": "grid = [[2, 1, 1], [0, 1, 1], [1, 0, 1]]",
+        "output": "-1"
+      }
+    ],
+    "function": "orangesRotting",
+    "starter": "def orangesRotting(grid):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": -1
+      }
+    ]
+  },
+  {
+    "id": "is-bipartite",
+    "title": "Is Graph Bipartite",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "companies": [],
+    "statement": "graph[i] lists the neighbours of node i. Return true if the nodes can be split into two groups with no edge inside a group.",
+    "examples": [
+      {
+        "input": "graph = [[1, 2, 3], [0, 2], [0, 1, 3], [0, 2]]",
+        "output": "false"
+      },
+      {
+        "input": "graph = [[1, 3], [0, 2], [1, 3], [0, 2]]",
+        "output": "true"
+      }
+    ],
+    "function": "isBipartite",
+    "starter": "def isBipartite(graph):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            []
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ]
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Count the distinct ways to climb n stairs when you can take 1 or 2 steps at a time.",
+    "examples": [
+      {
+        "input": "n = 2",
+        "output": "2"
+      },
+      {
+        "input": "n = 3",
+        "output": "3"
+      }
+    ],
+    "function": "climbStairs",
+    "starter": "def climbStairs(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "house-robber",
+    "title": "House Robber",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "You cannot rob two adjacent houses. Return the most money you can rob.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3, 1]",
+        "output": "4"
+      },
+      {
+        "input": "nums = [2, 7, 9, 3, 1]",
+        "output": "12"
+      }
+    ],
+    "function": "rob",
+    "starter": "def rob(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            2,
+            7,
+            9,
+            3,
+            1
+          ]
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          [
+            2,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "coin-change",
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return the fewest coins needed to make amount, or -1 if it is not possible. You have unlimited coins of each type.",
+    "examples": [
+      {
+        "input": "coins = [1, 2, 5], amount = 11",
+        "output": "3"
+      },
+      {
+        "input": "coins = [2], amount = 3",
+        "output": "-1"
+      }
+    ],
+    "function": "coinChange",
+    "starter": "def coinChange(coins, amount):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          11
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            2
+          ],
+          3
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "longest-increasing-subsequence",
+    "title": "Longest Increasing Subsequence",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return the length of the longest strictly increasing subsequence of nums.",
+    "examples": [
+      {
+        "input": "nums = [10, 9, 2, 5, 3, 7, 101, 18]",
+        "output": "4"
+      },
+      {
+        "input": "nums = [0, 1, 0, 3, 2, 3]",
+        "output": "4"
+      }
+    ],
+    "function": "lengthOfLIS",
+    "starter": "def lengthOfLIS(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            10,
+            9,
+            2,
+            5,
+            3,
+            7,
+            101,
+            18
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            0,
+            1,
+            0,
+            3,
+            2,
+            3
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            7,
+            7,
+            7
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            6,
+            7,
+            9,
+            4,
+            10,
+            5,
+            6
+          ]
+        ],
+        "expected": 6
+      }
+    ]
+  },
+  {
+    "id": "longest-common-subsequence",
+    "title": "Longest Common Subsequence",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return the length of the longest subsequence that appears in both strings.",
+    "examples": [
+      {
+        "input": "text1 = \"abcde\", text2 = \"ace\"",
+        "output": "3"
+      },
+      {
+        "input": "text1 = \"abc\", text2 = \"abc\"",
+        "output": "3"
+      }
+    ],
+    "function": "longestCommonSubsequence",
+    "starter": "def longestCommonSubsequence(text1, text2):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "abcde",
+          "ace"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "abc",
+          "abc"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "abc",
+          "def"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "bsbininm",
+          "jmjkbkjkv"
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "edit-distance",
+    "title": "Edit Distance",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return the minimum number of insertions, deletions or replacements needed to turn word1 into word2.",
+    "examples": [
+      {
+        "input": "word1 = \"horse\", word2 = \"ros\"",
+        "output": "3"
+      },
+      {
+        "input": "word1 = \"intention\", word2 = \"execution\"",
+        "output": "5"
+      }
+    ],
+    "function": "minDistance",
+    "starter": "def minDistance(word1, word2):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "horse",
+          "ros"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "intention",
+          "execution"
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          "",
+          "a"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "a",
+          ""
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "unique-paths",
+    "title": "Unique Paths",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Count the paths from the top-left to the bottom-right of an m by n grid, moving only right or down.",
+    "examples": [
+      {
+        "input": "m = 3, n = 7",
+        "output": "28"
+      },
+      {
+        "input": "m = 3, n = 2",
+        "output": "3"
+      }
+    ],
+    "function": "uniquePaths",
+    "starter": "def uniquePaths(m, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          3,
+          7
+        ],
+        "expected": 28
+      },
+      {
+        "args": [
+          3,
+          2
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          1,
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7,
+          3
+        ],
+        "expected": 28
+      }
+    ]
+  },
+  {
+    "id": "word-break",
+    "title": "Word Break",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return true if s can be split into one or more words that all appear in wordDict.",
+    "examples": [
+      {
+        "input": "s = \"leetcode\", wordDict = [\"leet\", \"code\"]",
+        "output": "true"
+      },
+      {
+        "input": "s = \"applepenapple\", wordDict = [\"apple\", \"pen\"]",
+        "output": "true"
+      }
+    ],
+    "function": "wordBreak",
+    "starter": "def wordBreak(s, wordDict):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "leetcode",
+          [
+            "leet",
+            "code"
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "applepenapple",
+          [
+            "apple",
+            "pen"
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "catsandog",
+          [
+            "cats",
+            "dog",
+            "sand",
+            "and",
+            "cat"
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "a",
+          [
+            "b"
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "decode-ways",
+    "title": "Decode Ways",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Letters A to Z map to 1 to 26. Return how many ways the digit string s can be decoded.",
+    "examples": [
+      {
+        "input": "s = \"12\"",
+        "output": "2"
+      },
+      {
+        "input": "s = \"226\"",
+        "output": "3"
+      }
+    ],
+    "function": "numDecodings",
+    "starter": "def numDecodings(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "12"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "226"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "06"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "10"
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return the largest possible sum of a contiguous subarray.",
+    "examples": [
+      {
+        "input": "nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]",
+        "output": "6"
+      },
+      {
+        "input": "nums = [1]",
+        "output": "1"
+      }
+    ],
+    "function": "maxSubArray",
+    "starter": "def maxSubArray(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            -2,
+            1,
+            -3,
+            4,
+            -1,
+            2,
+            1,
+            -5,
+            4
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            -1,
+            7,
+            8
+          ]
+        ],
+        "expected": 23
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": -1
+      }
+    ]
+  },
+  {
+    "id": "partition-equal-subset-sum",
+    "title": "Partition Equal Subset Sum",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "Return true if nums can be split into two subsets that have the same sum.",
+    "examples": [
+      {
+        "input": "nums = [1, 5, 11, 5]",
+        "output": "true"
+      },
+      {
+        "input": "nums = [1, 2, 3, 5]",
+        "output": "false"
+      }
+    ],
+    "function": "canPartition",
+    "starter": "def canPartition(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            5,
+            11,
+            5
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            2
+          ]
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "min-cost-climbing-stairs",
+    "title": "Min Cost Climbing Stairs",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "companies": [],
+    "statement": "cost[i] is paid when you step on stair i. You may start at stair 0 or 1 and climb 1 or 2 steps. Return the minimum cost to reach the top.",
+    "examples": [
+      {
+        "input": "cost = [10, 15, 20]",
+        "output": "15"
+      },
+      {
+        "input": "cost = [1, 100, 1, 1, 1, 100, 1, 1, 100, 1]",
+        "output": "6"
+      }
+    ],
+    "function": "minCostClimbingStairs",
+    "starter": "def minCostClimbingStairs(cost):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            10,
+            15,
+            20
+          ]
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          [
+            1,
+            100,
+            1,
+            1,
+            1,
+            100,
+            1,
+            1,
+            100,
+            1
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "kth-largest-element",
+    "title": "Kth Largest Element in an Array",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Return the kth largest value in nums, counting duplicates.",
+    "examples": [
+      {
+        "input": "nums = [3, 2, 1, 5, 6, 4], k = 2",
+        "output": "5"
+      },
+      {
+        "input": "nums = [3, 2, 3, 1, 2, 4, 5, 5, 6], k = 4",
+        "output": "4"
+      }
+    ],
+    "function": "findKthLargest",
+    "starter": "def findKthLargest(nums, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            2,
+            1,
+            5,
+            6,
+            4
+          ],
+          2
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            3,
+            1,
+            2,
+            4,
+            5,
+            5,
+            6
+          ],
+          4
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            7,
+            6
+          ],
+          2
+        ],
+        "expected": 6
+      }
+    ]
+  },
+  {
+    "id": "last-stone-weight",
+    "title": "Last Stone Weight",
+    "difficulty": "Easy",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Repeatedly smash the two heaviest stones. If they are equal both are removed, otherwise the smaller is removed and the larger shrinks by that amount. Return the weight of the last stone, or 0.",
+    "examples": [
+      {
+        "input": "stones = [2, 7, 4, 1, 8, 1]",
+        "output": "1"
+      },
+      {
+        "input": "stones = [1]",
+        "output": "1"
+      }
+    ],
+    "function": "lastStoneWeight",
+    "starter": "def lastStoneWeight(stones):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            7,
+            4,
+            1,
+            8,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            2,
+            2
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "expected": 3
+      }
+    ]
+  },
+  {
+    "id": "jump-game",
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Each value is the maximum jump length from that index. Return true if you can reach the last index.",
+    "examples": [
+      {
+        "input": "nums = [2, 3, 1, 1, 4]",
+        "output": "true"
+      },
+      {
+        "input": "nums = [3, 2, 1, 0, 4]",
+        "output": "false"
+      }
+    ],
+    "function": "canJump",
+    "starter": "def canJump(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            3,
+            1,
+            1,
+            4
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            1,
+            0,
+            4
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "gas-station",
+    "title": "Gas Station",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Return the starting index from which a circular trip completes, or -1 if it is impossible.",
+    "examples": [
+      {
+        "input": "gas = [1, 2, 3, 4, 5], cost = [3, 4, 5, 1, 2]",
+        "output": "3"
+      },
+      {
+        "input": "gas = [2, 3, 4], cost = [3, 4, 3]",
+        "output": "-1"
+      }
+    ],
+    "function": "canCompleteCircuit",
+    "starter": "def canCompleteCircuit(gas, cost):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            3,
+            4,
+            5,
+            1,
+            2
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            3
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            5
+          ],
+          [
+            4
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "expected": -1
+      }
+    ]
+  },
+  {
+    "id": "task-scheduler",
+    "title": "Task Scheduler",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Each task takes one time unit. The same task must wait at least n units before running again. Return the least time to finish all tasks (idle time allowed).",
+    "examples": [
+      {
+        "input": "tasks = [\"A\", \"A\", \"A\", \"B\", \"B\", \"B\"], n = 2",
+        "output": "8"
+      },
+      {
+        "input": "tasks = [\"A\", \"A\", \"A\", \"B\", \"B\", \"B\"], n = 0",
+        "output": "6"
+      }
+    ],
+    "function": "leastInterval",
+    "starter": "def leastInterval(tasks, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            "A",
+            "A",
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          2
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          [
+            "A",
+            "A",
+            "A",
+            "B",
+            "B",
+            "B"
+          ],
+          0
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            "A",
+            "A",
+            "A",
+            "B",
+            "B",
+            "B",
+            "C",
+            "C",
+            "C",
+            "D",
+            "D",
+            "E"
+          ],
+          2
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          [
+            "A"
+          ],
+          2
+        ],
+        "expected": 1
+      }
+    ]
+  },
+  {
+    "id": "hand-of-straights",
+    "title": "Hand of Straights",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Return true if the cards can be split into groups of groupSize consecutive values.",
+    "examples": [
+      {
+        "input": "hand = [1, 2, 3, 6, 2, 3, 4, 7, 8], groupSize = 3",
+        "output": "true"
+      },
+      {
+        "input": "hand = [1, 2, 3, 4, 5], groupSize = 4",
+        "output": "false"
+      }
+    ],
+    "function": "isNStraightHand",
+    "starter": "def isNStraightHand(hand, groupSize):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            6,
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          3
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          4
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2
+          ],
+          2
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "meeting-rooms",
+    "title": "Meeting Rooms",
+    "difficulty": "Easy",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Each interval is [start, end). Return true if one person can attend all meetings without any overlap.",
+    "examples": [
+      {
+        "input": "intervals = [[0, 30], [5, 10], [15, 20]]",
+        "output": "false"
+      },
+      {
+        "input": "intervals = [[7, 10], [2, 4]]",
+        "output": "true"
+      }
+    ],
+    "function": "canAttendMeetings",
+    "starter": "def canAttendMeetings(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              0,
+              30
+            ],
+            [
+              5,
+              10
+            ],
+            [
+              15,
+              20
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            [
+              7,
+              10
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "merge-intervals",
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "topic": "Heap & Greedy",
+    "companies": [],
+    "statement": "Merge all overlapping intervals and return them sorted by start.",
+    "examples": [
+      {
+        "input": "intervals = [[1, 3], [2, 6], [8, 10], [15, 18]]",
+        "output": "[[1, 6], [8, 10], [15, 18]]"
+      },
+      {
+        "input": "intervals = [[1, 4], [4, 5]]",
+        "output": "[[1, 5]]"
+      }
+    ],
+    "function": "merge",
+    "starter": "def merge(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              6
+            ],
+            [
+              8,
+              10
+            ],
+            [
+              15,
+              18
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            6
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            15,
+            18
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "subsets",
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Return all subsets of nums. Keep each subset in the same order as nums. Any order of subsets is fine.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3]",
+        "output": "[[], [1], [2], [1, 2], [3], [1, 3], [2, 3], [1, 2, 3]]"
+      },
+      {
+        "input": "nums = [0]",
+        "output": "[[], [0]]"
+      }
+    ],
+    "function": "subsets",
+    "starter": "def subsets(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": [
+          [],
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": [
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          [],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "permutations",
+    "title": "Permutations",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Return all permutations of the distinct numbers in nums. Any order of the permutations is fine.",
+    "examples": [
+      {
+        "input": "nums = [1, 2, 3]",
+        "output": "[[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]"
+      },
+      {
+        "input": "nums = [0, 1]",
+        "output": "[[0, 1], [1, 0]]"
+      }
+    ],
+    "function": "permute",
+    "starter": "def permute(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "combination-sum",
+    "title": "Combination Sum",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Return all unique combinations of candidates that add up to target. You may reuse a number. Each combination is in non-decreasing order.",
+    "examples": [
+      {
+        "input": "candidates = [2, 3, 6, 7], target = 7",
+        "output": "[[2, 2, 3], [7]]"
+      },
+      {
+        "input": "candidates = [2, 3, 5], target = 8",
+        "output": "[[2, 2, 2, 2], [2, 3, 3], [3, 5]]"
+      }
+    ],
+    "function": "combinationSum",
+    "starter": "def combinationSum(candidates, target):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            3,
+            6,
+            7
+          ],
+          7
+        ],
+        "expected": [
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            2,
+            3,
+            5
+          ],
+          8
+        ],
+        "expected": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            2
+          ],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3
+          ],
+          3
+        ],
+        "expected": [
+          [
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "letter-combinations",
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Map digits 2 to 9 to phone keypad letters and return every letter combination that the digits can form. Empty input gives [].",
+    "examples": [
+      {
+        "input": "digits = \"23\"",
+        "output": "[\"ad\", \"ae\", \"af\", \"bd\", \"be\", \"bf\", \"cd\", \"ce\", \"cf\"]"
+      },
+      {
+        "input": "digits = \"\"",
+        "output": "[]"
+      }
+    ],
+    "function": "letterCombinations",
+    "starter": "def letterCombinations(digits):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "23"
+        ],
+        "expected": [
+          "ad",
+          "ae",
+          "af",
+          "bd",
+          "be",
+          "bf",
+          "cd",
+          "ce",
+          "cf"
+        ]
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "2"
+        ],
+        "expected": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "args": [
+          "7"
+        ],
+        "expected": [
+          "p",
+          "q",
+          "r",
+          "s"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n-queens-count",
+    "title": "N-Queens II",
+    "difficulty": "Hard",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Return how many ways n queens can be placed on an n by n board so that no two queens attack each other.",
+    "examples": [
+      {
+        "input": "n = 1",
+        "output": "1"
+      },
+      {
+        "input": "n = 4",
+        "output": "2"
+      }
+    ],
+    "function": "totalNQueens",
+    "starter": "def totalNQueens(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          8
+        ],
+        "expected": 92
+      }
+    ]
+  },
+  {
+    "id": "generate-parentheses",
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Return all strings made of n pairs of properly matched parentheses. Any order is fine.",
+    "examples": [
+      {
+        "input": "n = 1",
+        "output": "[\"()\"]"
+      },
+      {
+        "input": "n = 2",
+        "output": "[\"(())\", \"()()\"]"
+      }
+    ],
+    "function": "generateParenthesis",
+    "starter": "def generateParenthesis(n):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": [
+          "()"
+        ]
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": [
+          "(())",
+          "()()"
+        ]
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          "((()))",
+          "(()())",
+          "(())()",
+          "()(())",
+          "()()()"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-search",
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "board is a grid of letters. Return true if word can be traced through adjacent cells (up, down, left, right) without reusing a cell.",
+    "examples": [
+      {
+        "input": "board = [[\"A\", \"B\", \"C\", \"E\"], [\"S\", \"F\", \"C\", \"S\"], [\"A\", \"D\", \"E\", \"E\"]], word = \"ABCCED\"",
+        "output": "true"
+      },
+      {
+        "input": "board = [[\"A\", \"B\", \"C\", \"E\"], [\"S\", \"F\", \"C\", \"S\"], [\"A\", \"D\", \"E\", \"E\"]], word = \"SEE\"",
+        "output": "true"
+      }
+    ],
+    "function": "exist",
+    "starter": "def exist(board, word):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "A",
+              "B",
+              "C",
+              "E"
+            ],
+            [
+              "S",
+              "F",
+              "C",
+              "S"
+            ],
+            [
+              "A",
+              "D",
+              "E",
+              "E"
+            ]
+          ],
+          "ABCCED"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              "A",
+              "B",
+              "C",
+              "E"
+            ],
+            [
+              "S",
+              "F",
+              "C",
+              "S"
+            ],
+            [
+              "A",
+              "D",
+              "E",
+              "E"
+            ]
+          ],
+          "SEE"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              "A",
+              "B",
+              "C",
+              "E"
+            ],
+            [
+              "S",
+              "F",
+              "C",
+              "S"
+            ],
+            [
+              "A",
+              "D",
+              "E",
+              "E"
+            ]
+          ],
+          "ABCB"
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "palindrome-partitioning",
+    "title": "Palindrome Partitioning",
+    "difficulty": "Medium",
+    "topic": "Backtracking",
+    "companies": [],
+    "statement": "Split s so that every part is a palindrome. Return all such splits. Each split keeps the parts in left-to-right order.",
+    "examples": [
+      {
+        "input": "s = \"aab\"",
+        "output": "[[\"a\", \"a\", \"b\"], [\"aa\", \"b\"]]"
+      },
+      {
+        "input": "s = \"a\"",
+        "output": "[[\"a\"]]"
+      }
+    ],
+    "function": "partition",
+    "starter": "def partition(s):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "aab"
+        ],
+        "expected": [
+          [
+            "a",
+            "a",
+            "b"
+          ],
+          [
+            "aa",
+            "b"
+          ]
+        ]
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": [
+          [
+            "a"
+          ]
+        ]
+      },
+      {
+        "args": [
+          "aba"
+        ],
+        "expected": [
+          [
+            "a",
+            "b",
+            "a"
+          ],
+          [
+            "aba"
+          ]
+        ]
+      },
+      {
+        "args": [
+          "abc"
+        ],
+        "expected": [
+          [
+            "a",
+            "b",
+            "c"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "longest-palindromic-substring",
+    "title": "Longest Palindromic Substring",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Return the longest palindromic substring of s. The test inputs have only one longest answer.",
+    "examples": [
+      {
+        "input": "s = \"cbbd\"",
+        "output": "\"bb\""
+      },
+      {
+        "input": "s = \"forgeeksskeegfor\"",
+        "output": "\"geeksskeeg\""
+      }
+    ],
+    "function": "longestPalindrome",
+    "starter": "def longestPalindrome(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "cbbd"
+        ],
+        "expected": "bb"
+      },
+      {
+        "args": [
+          "forgeeksskeegfor"
+        ],
+        "expected": "geeksskeeg"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          "ccc"
+        ],
+        "expected": "ccc"
+      }
+    ]
+  },
+  {
+    "id": "count-and-say",
+    "title": "Count and Say",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "The sequence starts with '1'. Each next term describes the previous one by counting runs of equal digits. Return the nth term.",
+    "examples": [
+      {
+        "input": "n = 1",
+        "output": "\"1\""
+      },
+      {
+        "input": "n = 2",
+        "output": "\"11\""
+      }
+    ],
+    "function": "countAndSay",
+    "starter": "def countAndSay(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": "1"
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": "11"
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": "1211"
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": "111221"
+      }
+    ]
+  },
+  {
+    "id": "roman-to-integer",
+    "title": "Roman to Integer",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Convert a Roman numeral to an integer.",
+    "examples": [
+      {
+        "input": "s = \"III\"",
+        "output": "3"
+      },
+      {
+        "input": "s = \"LVIII\"",
+        "output": "58"
+      }
+    ],
+    "function": "romanToInt",
+    "starter": "def romanToInt(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "III"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "LVIII"
+        ],
+        "expected": 58
+      },
+      {
+        "args": [
+          "MCMXCIV"
+        ],
+        "expected": 1994
+      },
+      {
+        "args": [
+          "IX"
+        ],
+        "expected": 9
+      }
+    ]
+  },
+  {
+    "id": "integer-to-roman",
+    "title": "Integer to Roman",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Convert an integer from 1 to 3999 to a Roman numeral.",
+    "examples": [
+      {
+        "input": "num = 3",
+        "output": "\"III\""
+      },
+      {
+        "input": "num = 58",
+        "output": "\"LVIII\""
+      }
+    ],
+    "function": "intToRoman",
+    "starter": "def intToRoman(num):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": "III"
+      },
+      {
+        "args": [
+          58
+        ],
+        "expected": "LVIII"
+      },
+      {
+        "args": [
+          1994
+        ],
+        "expected": "MCMXCIV"
+      },
+      {
+        "args": [
+          9
+        ],
+        "expected": "IX"
+      }
+    ]
+  },
+  {
+    "id": "longest-common-prefix",
+    "title": "Longest Common Prefix",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Return the longest common prefix of all strings. Return an empty string if there is none.",
+    "examples": [
+      {
+        "input": "strs = [\"flower\", \"flow\", \"flight\"]",
+        "output": "\"fl\""
+      },
+      {
+        "input": "strs = [\"dog\", \"racecar\", \"car\"]",
+        "output": "\"\""
+      }
+    ],
+    "function": "longestCommonPrefix",
+    "starter": "def longestCommonPrefix(strs):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            "flower",
+            "flow",
+            "flight"
+          ]
+        ],
+        "expected": "fl"
+      },
+      {
+        "args": [
+          [
+            "dog",
+            "racecar",
+            "car"
+          ]
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          [
+            "a"
+          ]
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          [
+            "ab",
+            "a"
+          ]
+        ],
+        "expected": "a"
+      }
+    ]
+  },
+  {
+    "id": "reverse-words",
+    "title": "Reverse Words in a String",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Reverse the order of the words in s. Remove extra spaces so words are separated by one space.",
+    "examples": [
+      {
+        "input": "s = \"the sky is blue\"",
+        "output": "\"blue is sky the\""
+      },
+      {
+        "input": "s = \"  hello world  \"",
+        "output": "\"world hello\""
+      }
+    ],
+    "function": "reverseWords",
+    "starter": "def reverseWords(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "the sky is blue"
+        ],
+        "expected": "blue is sky the"
+      },
+      {
+        "args": [
+          "  hello world  "
+        ],
+        "expected": "world hello"
+      },
+      {
+        "args": [
+          "a good   example"
+        ],
+        "expected": "example good a"
+      },
+      {
+        "args": [
+          "x"
+        ],
+        "expected": "x"
+      }
+    ]
+  },
+  {
+    "id": "implement-strstr",
+    "title": "Find the Index of the First Occurrence",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [],
+    "statement": "Return the index of the first occurrence of needle in haystack, or -1 if needle is not part of haystack.",
+    "examples": [
+      {
+        "input": "haystack = \"sadbutsad\", needle = \"sad\"",
+        "output": "0"
+      },
+      {
+        "input": "haystack = \"leetcode\", needle = \"leeto\"",
+        "output": "-1"
+      }
+    ],
+    "function": "strStr",
+    "starter": "def strStr(haystack, needle):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          "sadbutsad",
+          "sad"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "leetcode",
+          "leeto"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          "hello",
+          "ll"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "a",
+          "a"
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "reverse-integer",
+    "title": "Reverse Integer",
+    "difficulty": "Medium",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Reverse the digits of a signed 32-bit integer. Return 0 if the reversed value does not fit in 32 bits.",
+    "examples": [
+      {
+        "input": "x = 123",
+        "output": "321"
+      },
+      {
+        "input": "x = -123",
+        "output": "-321"
+      }
+    ],
+    "function": "reverseInt",
+    "starter": "def reverseInt(x):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          123
+        ],
+        "expected": 321
+      },
+      {
+        "args": [
+          -123
+        ],
+        "expected": -321
+      },
+      {
+        "args": [
+          120
+        ],
+        "expected": 21
+      },
+      {
+        "args": [
+          1534236469
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "palindrome-number",
+    "title": "Palindrome Number",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Return true if the integer x reads the same forwards and backwards.",
+    "examples": [
+      {
+        "input": "x = 121",
+        "output": "true"
+      },
+      {
+        "input": "x = -121",
+        "output": "false"
+      }
+    ],
+    "function": "isPalindromeNumber",
+    "starter": "def isPalindromeNumber(x):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          121
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          -121
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": true
+      }
+    ]
+  },
+  {
+    "id": "single-number",
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Every value appears twice except one. Return the value that appears once.",
+    "examples": [
+      {
+        "input": "nums = [2, 2, 1]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4, 1, 2, 1, 2]",
+        "output": "4"
+      }
+    ],
+    "function": "singleNumber",
+    "starter": "def singleNumber(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            2,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            4,
+            1,
+            2,
+            1,
+            2
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1,
+            -1,
+            5
+          ]
+        ],
+        "expected": 5
+      }
+    ]
+  },
+  {
+    "id": "number-of-one-bits",
+    "title": "Number of 1 Bits",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Return how many 1 bits are in the binary form of n.",
+    "examples": [
+      {
+        "input": "n = 11",
+        "output": "3"
+      },
+      {
+        "input": "n = 128",
+        "output": "1"
+      }
+    ],
+    "function": "hammingWeight",
+    "starter": "def hammingWeight(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          11
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          128
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          4294967293
+        ],
+        "expected": 31
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "counting-bits",
+    "title": "Counting Bits",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "For every i from 0 to n, return how many 1 bits are in i.",
+    "examples": [
+      {
+        "input": "n = 2",
+        "output": "[0, 1, 1]"
+      },
+      {
+        "input": "n = 5",
+        "output": "[0, 1, 1, 2, 1, 2]"
+      }
+    ],
+    "function": "countBits",
+    "starter": "def countBits(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          0,
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pow-x-n",
+    "title": "Power of x to n",
+    "difficulty": "Medium",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Compute x raised to the power n. n can be negative. Do not use the ** operator.",
+    "examples": [
+      {
+        "input": "x = 2.0, n = 10",
+        "output": "1024.0"
+      },
+      {
+        "input": "x = 2.0, n = -2",
+        "output": "0.25"
+      }
+    ],
+    "function": "myPow",
+    "starter": "def myPow(x, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          2.0,
+          10
+        ],
+        "expected": 1024.0
+      },
+      {
+        "args": [
+          2.0,
+          -2
+        ],
+        "expected": 0.25
+      },
+      {
+        "args": [
+          1.0,
+          5
+        ],
+        "expected": 1.0
+      },
+      {
+        "args": [
+          3.0,
+          3
+        ],
+        "expected": 27.0
+      }
+    ]
+  },
+  {
+    "id": "fizz-buzz",
+    "title": "Fizz Buzz",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "For 1 to n, return 'Fizz' for multiples of 3, 'Buzz' for multiples of 5, 'FizzBuzz' for both, and otherwise the number as a string.",
+    "examples": [
+      {
+        "input": "n = 1",
+        "output": "[\"1\"]"
+      },
+      {
+        "input": "n = 3",
+        "output": "[\"1\", \"2\", \"Fizz\"]"
+      }
+    ],
+    "function": "fizzBuzz",
+    "starter": "def fizzBuzz(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": [
+          "1"
+        ]
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          "1",
+          "2",
+          "Fizz"
+        ]
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz"
+        ]
+      },
+      {
+        "args": [
+          15
+        ],
+        "expected": [
+          "1",
+          "2",
+          "Fizz",
+          "4",
+          "Buzz",
+          "Fizz",
+          "7",
+          "8",
+          "Fizz",
+          "Buzz",
+          "11",
+          "Fizz",
+          "13",
+          "14",
+          "FizzBuzz"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plus-one",
+    "title": "Plus One",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "A number is stored as a list of digits, most significant first. Add one and return the digits.",
+    "examples": [
+      {
+        "input": "digits = [1, 2, 3]",
+        "output": "[1, 2, 4]"
+      },
+      {
+        "input": "digits = [9, 9]",
+        "output": "[1, 0, 0]"
+      }
+    ],
+    "function": "plusOne",
+    "starter": "def plusOne(digits):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            9,
+            9
+          ]
+        ],
+        "expected": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            9
+          ]
+        ],
+        "expected": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "power-of-two",
+    "title": "Power of Two",
+    "difficulty": "Easy",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Return true if n is a power of two.",
+    "examples": [
+      {
+        "input": "n = 1",
+        "output": "true"
+      },
+      {
+        "input": "n = 16",
+        "output": "true"
+      }
+    ],
+    "function": "isPowerOfTwo",
+    "starter": "def isPowerOfTwo(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          16
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": false
+      }
+    ]
+  },
+  {
+    "id": "trailing-zeroes",
+    "title": "Factorial Trailing Zeroes",
+    "difficulty": "Medium",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Return the number of trailing zeros in n factorial.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "0"
+      },
+      {
+        "input": "n = 5",
+        "output": "1"
+      }
+    ],
+    "function": "trailingZeroes",
+    "starter": "def trailingZeroes(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          25
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "rotate-matrix",
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Rotate an n by n matrix 90 degrees clockwise and return it.",
+    "examples": [
+      {
+        "input": "matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "output": "[[7, 4, 1], [8, 5, 2], [9, 6, 3]]"
+      },
+      {
+        "input": "matrix = [[1]]",
+        "output": "[[1]]"
+      }
+    ],
+    "function": "rotate",
+    "starter": "def rotate(matrix):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            7,
+            4,
+            1
+          ],
+          [
+            8,
+            5,
+            2
+          ],
+          [
+            9,
+            6,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spiral-matrix",
+    "title": "Spiral Matrix",
+    "difficulty": "Medium",
+    "topic": "Math & Bits",
+    "companies": [],
+    "statement": "Return all values of the matrix in spiral order, starting at the top-left.",
+    "examples": [
+      {
+        "input": "matrix = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "output": "[1, 2, 3, 6, 9, 8, 7, 4, 5]"
+      },
+      {
+        "input": "matrix = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]",
+        "output": "[1, 2, 3, 4, 8, 12, 11, 10, 9, 5, 6, 7]"
+      }
+    ],
+    "function": "spiralOrder",
+    "starter": "def spiralOrder(matrix):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": false,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              7,
+              8,
+              9
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          6,
+          9,
+          8,
+          7,
+          4,
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3,
+              4
+            ],
+            [
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              9,
+              10,
+              11,
+              12
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          12,
+          11,
+          10,
+          9,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      }
+    ]
+  }
+]

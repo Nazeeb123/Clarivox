@@ -1,0 +1,158 @@
+/* Light theme only: each card gets its own colour, cycling through six accents.
+   Loaded after theme-light.css so these rules win. */
+
+:root[data-theme="light"] {
+  --accent-1: #0ea5e9; /* sky */
+  --accent-2: #8b5cf6; /* violet */
+  --accent-3: #14b8a6; /* teal */
+  --accent-4: #f59e0b; /* amber */
+  --accent-5: #f43f5e; /* rose */
+  --accent-6: #10b981; /* emerald */
+}
+
+/* Base: every card takes the accent set on it, with a coloured top edge and a soft tint */
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .settings-card,
+:root[data-theme="light"] .settings-intro,
+:root[data-theme="light"] .settings-security-card,
+:root[data-theme="light"] .settings-delete-card,
+:root[data-theme="light"] .settings-preferences-card {
+  --accent: var(--accent-1);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 14%, #ffffff) 0%, #ffffff 68%);
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  border-top: 4px solid var(--accent);
+}
+
+/* Rotate the accent by position so neighbouring cards differ */
+:root[data-theme="light"] .card:nth-child(6n+2) { --accent: var(--accent-2); }
+:root[data-theme="light"] .card:nth-child(6n+3) { --accent: var(--accent-3); }
+:root[data-theme="light"] .card:nth-child(6n+4) { --accent: var(--accent-4); }
+:root[data-theme="light"] .card:nth-child(6n+5) { --accent: var(--accent-5); }
+:root[data-theme="light"] .card:nth-child(6n+6) { --accent: var(--accent-6); }
+
+/* Highlight cards keep their meaning: coral for weak spots, sky for info, teal for tips */
+:root[data-theme="light"] .card.card-coral { --accent: var(--accent-5); }
+:root[data-theme="light"] .card.card-sky { --accent: var(--accent-1); }
+:root[data-theme="light"] .card.card-teal { --accent: var(--accent-3); }
+
+/* Titles take the card's accent colour */
+:root[data-theme="light"] .card > .label,
+:root[data-theme="light"] .settings-card-heading .settings-eyebrow,
+:root[data-theme="light"] .settings-preferences-heading .settings-eyebrow {
+  color: var(--accent);
+}
+:root[data-theme="light"] .card > .h,
+:root[data-theme="light"] .card > .row > .h {
+  color: color-mix(in srgb, var(--accent) 70%, #03050b);
+}
+
+/* Progress bars and the page's main ring stay in the accent family */
+:root[data-theme="light"] .card .bar > span { background: var(--accent); }
+
+/* Text tones: every coloured word becomes a deep shade of its own colour, so it reads as dark, not bright */
+:root[data-theme="light"] .card > .label,
+:root[data-theme="light"] .settings-card-heading .settings-eyebrow,
+:root[data-theme="light"] .settings-preferences-heading .settings-eyebrow {
+  color: color-mix(in srgb, var(--accent) 45%, #03050b);
+}
+:root[data-theme="light"] .card > .h,
+:root[data-theme="light"] .card > .row > .h {
+  color: color-mix(in srgb, var(--accent) 35%, #03050b);
+}
+:root[data-theme="light"] .profile-dropdown-heading { color: #1e1b4b; }
+:root[data-theme="light"] .notice { color: #0b2f4d; }
+:root[data-theme="light"] .error { color: #6b0f23; }
+:root[data-theme="light"] .card-sky .muted,
+:root[data-theme="light"] .card-teal .muted,
+:root[data-theme="light"] .card-coral .muted { color: #1f2937; }
+
+/* Messages: dark text on light bubbles */
+:root[data-theme="light"] .bubble.assistant { background: #eef2ff; color: #0b1020; }
+:root[data-theme="light"] .bubble.user { background: #dbeafe; color: #0b2545; border: 1px solid #93c5fd; }
+
+/* Dashboard summary row (Weekly, Monthly, Recommendation): bold colour per card in light theme */
+:root[data-theme="light"] .dashboard-summary-row > :nth-child(1) {
+  --accent: var(--accent-1);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent-1) 28%, #ffffff) 0%, color-mix(in srgb, var(--accent-2) 10%, #ffffff) 100%);
+}
+:root[data-theme="light"] .dashboard-summary-row > :nth-child(2) {
+  --accent: var(--accent-2);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent-2) 28%, #ffffff) 0%, color-mix(in srgb, var(--accent-4) 10%, #ffffff) 100%);
+}
+:root[data-theme="light"] .dashboard-summary-row > :nth-child(3) {
+  --accent: var(--accent-3);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--accent-3) 28%, #ffffff) 0%, color-mix(in srgb, var(--accent-6) 10%, #ffffff) 100%);
+}
+:root[data-theme="light"] .dashboard-summary-row > .card {
+  border-top: 4px solid var(--accent);
+  box-shadow: 0 12px 28px -14px color-mix(in srgb, var(--accent) 60%, transparent);
+}
+:root[data-theme="light"] .dashboard-summary-row .label {
+  color: color-mix(in srgb, var(--accent) 55%, #03050b);
+}
+:root[data-theme="light"] .dashboard-summary-row .h {
+  color: color-mix(in srgb, var(--accent) 45%, #03050b);
+}
+:root[data-theme="light"] .dashboard-summary-row .muted {
+  color: #1f2937;
+}
+:root[data-theme="light"] .dashboard-summary-row .btn-small {
+  background: var(--accent);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+/* Dashboard summary row in dark theme: white text, and a colour per card */
+:root:not([data-theme="light"]) .dashboard-summary-row > .card,
+:root[data-theme="dark"] .dashboard-summary-row > .card {
+  color: #ffffff;
+  border-top: 4px solid var(--card-accent);
+  box-shadow: 0 14px 30px -16px color-mix(in srgb, var(--card-accent) 70%, transparent);
+}
+:root:not([data-theme="light"]) .dashboard-summary-row > :nth-child(1),
+:root[data-theme="dark"] .dashboard-summary-row > :nth-child(1) {
+  --card-accent: #38bdf8;
+  background: linear-gradient(160deg, rgba(14, 165, 233, 0.35) 0%, rgba(30, 41, 59, 0.9) 100%);
+}
+:root:not([data-theme="light"]) .dashboard-summary-row > :nth-child(2),
+:root[data-theme="dark"] .dashboard-summary-row > :nth-child(2) {
+  --card-accent: #a78bfa;
+  background: linear-gradient(160deg, rgba(139, 92, 246, 0.38) 0%, rgba(30, 41, 59, 0.9) 100%);
+}
+:root:not([data-theme="light"]) .dashboard-summary-row > :nth-child(3),
+:root[data-theme="dark"] .dashboard-summary-row > :nth-child(3) {
+  --card-accent: #2dd4bf;
+  background: linear-gradient(160deg, rgba(20, 184, 166, 0.35) 0%, rgba(30, 41, 59, 0.9) 100%);
+}
+:root:not([data-theme="light"]) .dashboard-summary-row .label,
+:root[data-theme="dark"] .dashboard-summary-row .label {
+  color: var(--card-accent);
+}
+:root:not([data-theme="light"]) .dashboard-summary-row .h,
+:root:not([data-theme="light"]) .dashboard-summary-row .muted,
+:root[data-theme="dark"] .dashboard-summary-row .h,
+:root[data-theme="dark"] .dashboard-summary-row .muted {
+  color: #ffffff;
+}
+:root:not([data-theme="light"]) .dashboard-summary-row .btn-small,
+:root[data-theme="dark"] .dashboard-summary-row .btn-small {
+  background: var(--card-accent);
+  border-color: transparent;
+  color: #0b1020;
+}
+
+/* Streak notice on the dashboard: light blue box with dark text in light theme */
+:root[data-theme="light"] .dashboard-streak-card .notice,
+:root[data-theme="light"] .notice {
+  background: #dbeafe !important;
+  border-color: #7dd3fc !important;
+  color: #0b2f4d !important;
+}
+
+/* Error messages in light theme: light red box with dark red text (overrides dark crimson from other pages) */
+:root[data-theme="light"] .error,
+:root[data-theme="light"] [role="alert"] {
+  background: #ffe4e6 !important;
+  border-color: #fda4af !important;
+  color: #9f1239 !important;
+}

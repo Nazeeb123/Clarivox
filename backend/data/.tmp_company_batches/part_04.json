@@ -1,0 +1,882 @@
+[
+  {
+    "title": "Is Subsequence",
+    "frequency": 12,
+    "companies": {
+      "Amazon": 4,
+      "Google": 3,
+      "Yandex": 3,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Monotone Increasing Digits",
+    "frequency": 12,
+    "companies": {
+      "SAP": 9,
+      "Microsoft": 2,
+      "Amazon": 1
+    }
+  },
+  {
+    "title": "Paint House",
+    "frequency": 12,
+    "companies": {
+      "LinkedIn": 5,
+      "Twitter": 4,
+      "Amazon": 3
+    }
+  },
+  {
+    "title": "Palindrome Permutation",
+    "frequency": 12,
+    "companies": {
+      "Facebook": 12
+    }
+  },
+  {
+    "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+    "frequency": 12,
+    "companies": {
+      "DRW": 4,
+      "Amazon": 3,
+      "American Express": 3,
+      "Grab": 2
+    }
+  },
+  {
+    "title": "Rotating the Box",
+    "frequency": 12,
+    "companies": {
+      "Netflix": 4,
+      "Uber": 4,
+      "Capital One": 2,
+      "eBay": 2
+    }
+  },
+  {
+    "title": "Spiral Matrix II",
+    "frequency": 12,
+    "companies": {
+      "tiktok": 6,
+      "Apple": 4,
+      "Amazon": 2
+    }
+  },
+  {
+    "title": "Subarray Sums Divisible by K",
+    "frequency": 12,
+    "companies": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Snapchat": 3,
+      "Twilio": 3
+    }
+  },
+  {
+    "title": "Substring with Concatenation of All Words",
+    "frequency": 12,
+    "companies": {
+      "Amazon": 3,
+      "Oracle": 3,
+      "Apple": 2,
+      "Google": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Validate IP Address",
+    "frequency": 12,
+    "companies": {
+      "Cisco": 8,
+      "Amazon": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "All Elements in Two Binary Search Trees",
+    "frequency": 11,
+    "companies": {
+      "Facebook": 5,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Average of Levels in Binary Tree",
+    "frequency": 11,
+    "companies": {
+      "Facebook": 5,
+      "Amazon": 4,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Balance a Binary Search Tree",
+    "frequency": 11,
+    "companies": {
+      "Facebook": 11
+    }
+  },
+  {
+    "title": "Check Completeness of a Binary Tree",
+    "frequency": 11,
+    "companies": {
+      "Facebook": 11
+    }
+  },
+  {
+    "title": "Combination Sum IV",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 4,
+      "Google": 3,
+      "Facebook": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Construct Binary Search Tree from Preorder Traversal",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Bloomberg": 2,
+      "Facebook": 2
+    }
+  },
+  {
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 3,
+      "Apple": 2,
+      "Facebook": 2,
+      "Microsoft": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "Encode and Decode TinyURL",
+    "frequency": 11,
+    "companies": {
+      "Microsoft": 5,
+      "Amazon": 4,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Find the Difference",
+    "frequency": 11,
+    "companies": {
+      "Google": 6,
+      "Amazon": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Jump Game IV",
+    "frequency": 11,
+    "companies": {
+      "Google": 5,
+      "Amazon": 4,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "Largest BST Subtree",
+    "frequency": 11,
+    "companies": {
+      "Facebook": 7,
+      "Cohesity": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "My Calendar I",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 4,
+      "Uber": 4,
+      "Google": 3
+    }
+  },
+  {
+    "title": "Network Delay Time",
+    "frequency": 11,
+    "companies": {
+      "Google": 8,
+      "Amazon": 3
+    }
+  },
+  {
+    "title": "Remove Linked List Elements",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Facebook": 2
+    }
+  },
+  {
+    "title": "Second Minimum Node In a Binary Tree",
+    "frequency": 11,
+    "companies": {
+      "LinkedIn": 11
+    }
+  },
+  {
+    "title": "The Skyline Problem",
+    "frequency": 11,
+    "companies": {
+      "Microsoft": 4,
+      "Cruise Automation": 3,
+      "Google": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Word Pattern",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 4,
+      "Bolt": 3,
+      "Adobe": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "ZigZag Conversion",
+    "frequency": 11,
+    "companies": {
+      "Amazon": 5,
+      "Adobe": 4,
+      "Paypal": 2
+    }
+  },
+  {
+    "title": "Zigzag Iterator",
+    "frequency": 11,
+    "companies": {
+      "Yandex": 6,
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 1
+    }
+  },
+  {
+    "title": "Zuma Game",
+    "frequency": 11,
+    "companies": {
+      "Salesforce": 6,
+      "Bloomberg": 4,
+      "Baidu": 1
+    }
+  },
+  {
+    "title": "Contains Duplicate III",
+    "frequency": 10,
+    "companies": {
+      "Google": 4,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Count Square Submatrices with All Ones",
+    "frequency": 10,
+    "companies": {
+      "Google": 8,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Distribute Coins in Binary Tree",
+    "frequency": 10,
+    "companies": {
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Apple": 2,
+      "PhonePe": 2
+    }
+  },
+  {
+    "title": "Elimination Game",
+    "frequency": 10,
+    "companies": {
+      "Bloomberg": 4,
+      "Goldman Sachs": 4,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Excel Sheet Column Number",
+    "frequency": 10,
+    "companies": {
+      "Microsoft": 6,
+      "Apple": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Finding the Users Active Minutes",
+    "frequency": 10,
+    "companies": {
+      "Twitter": 10
+    }
+  },
+  {
+    "title": "Furthest Building You Can Reach",
+    "frequency": 10,
+    "companies": {
+      "Amazon": 5,
+      "Google": 3,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Increasing Decreasing String",
+    "frequency": 10,
+    "companies": {
+      "Akuna Capital": 8,
+      "Amazon": 2
+    }
+  },
+  {
+    "title": "Kill Process",
+    "frequency": 10,
+    "companies": {
+      "Amazon": 8,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Online Stock Span",
+    "frequency": 10,
+    "companies": {
+      "Amazon": 6,
+      "Adobe": 2,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Rearrange String k Distance Apart",
+    "frequency": 10,
+    "companies": {
+      "Google": 3,
+      "Twitter": 3,
+      "Microsoft": 2,
+      "VMware": 2
+    }
+  },
+  {
+    "title": "Remove Duplicate Letters",
+    "frequency": 10,
+    "companies": {
+      "Apple": 4,
+      "Amazon": 2,
+      "Facebook": 2,
+      "Salesforce": 2
+    }
+  },
+  {
+    "title": "Remove Duplicates from Sorted List II",
+    "frequency": 10,
+    "companies": {
+      "Amazon": 6,
+      "Facebook": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Sort Transformed Array",
+    "frequency": 10,
+    "companies": {
+      "LinkedIn": 10
+    }
+  },
+  {
+    "title": "The Number of Weak Characters in the Game",
+    "frequency": 10,
+    "companies": {
+      "ByteDance": 4,
+      "Google": 3,
+      "tiktok": 3
+    }
+  },
+  {
+    "title": "Trim a Binary Search Tree",
+    "frequency": 10,
+    "companies": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Microsoft": 2,
+      "Yahoo": 2
+    }
+  },
+  {
+    "title": "Binary Tree Upside Down",
+    "frequency": 9,
+    "companies": {
+      "LinkedIn": 9
+    }
+  },
+  {
+    "title": "Distinct Subsequences",
+    "frequency": 9,
+    "companies": {
+      "Amazon": 4,
+      "Mathworks": 3,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Equal Sum Arrays With Minimum Number of Operations",
+    "frequency": 9,
+    "companies": {
+      "HRT": 7,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Flatten 2D Vector",
+    "frequency": 9,
+    "companies": {
+      "Airbnb": 9
+    }
+  },
+  {
+    "title": "Lemonade Change",
+    "frequency": 9,
+    "companies": {
+      "Atlassian": 4,
+      "Amazon": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Linked List Cycle II",
+    "frequency": 9,
+    "companies": {
+      "Amazon": 7,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Longest Absolute File Path",
+    "frequency": 9,
+    "companies": {
+      "Google": 7,
+      "Amazon": 2
+    }
+  },
+  {
+    "title": "Majority Element II",
+    "frequency": 9,
+    "companies": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Maximal Rectangle",
+    "frequency": 9,
+    "companies": {
+      "Google": 4,
+      "Amazon": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Maximum Difference Between Increasing Elements",
+    "frequency": 9,
+    "companies": {
+      "Cisco": 6,
+      "Expedia": 3
+    }
+  },
+  {
+    "title": "Maximum Sum Circular Subarray",
+    "frequency": 9,
+    "companies": {
+      "Amazon": 6,
+      "Google": 3
+    }
+  },
+  {
+    "title": "Range Sum Query - Mutable",
+    "frequency": 9,
+    "companies": {
+      "Google": 6,
+      "Amazon": 3
+    }
+  },
+  {
+    "title": "Remove All Occurrences of a Substring",
+    "frequency": 9,
+    "companies": {
+      "Microsoft": 3,
+      "Amazon": 2,
+      "Google": 2,
+      "MakeMyTrip": 2
+    }
+  },
+  {
+    "title": "Remove Colored Pieces if Both Neighbors are the Same Color",
+    "frequency": 9,
+    "companies": {
+      "Walmart Global Tech": 9
+    }
+  },
+  {
+    "title": "Russian Doll Envelopes",
+    "frequency": 9,
+    "companies": {
+      "Google": 7,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "Shopping Offers",
+    "frequency": 9,
+    "companies": {
+      "Google": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Facebook": 2
+    }
+  },
+  {
+    "title": "Strobogrammatic Number II",
+    "frequency": 9,
+    "companies": {
+      "Facebook": 4,
+      "Uber": 3,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Strong Password Checker",
+    "frequency": 9,
+    "companies": {
+      "Amazon": 6,
+      "Google": 3
+    }
+  },
+  {
+    "title": "Subsets II",
+    "frequency": 9,
+    "companies": {
+      "Facebook": 3,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Transpose Matrix",
+    "frequency": 9,
+    "companies": {
+      "Apple": 3,
+      "Amazon": 2,
+      "Citadel": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Best Meeting Point",
+    "frequency": 8,
+    "companies": {
+      "Expedia": 4,
+      "Facebook": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Candy",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 8
+    }
+  },
+  {
+    "title": "Convert BST to Greater Tree",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Count Odd Numbers in an Interval Range",
+    "frequency": 8,
+    "companies": {
+      "Accenture": 2,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Different Ways to Add Parentheses",
+    "frequency": 8,
+    "companies": {
+      "Bloomberg": 3,
+      "Google": 3,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Employee Importance",
+    "frequency": 8,
+    "companies": {
+      "Google": 6,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Excel Sheet Column Title",
+    "frequency": 8,
+    "companies": {
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Find Duplicate File in System",
+    "frequency": 8,
+    "companies": {
+      "Dropbox": 6,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Find Smallest Letter Greater Than Target",
+    "frequency": 8,
+    "companies": {
+      "LinkedIn": 4,
+      "Amazon": 2,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Find the Town Judge",
+    "frequency": 8,
+    "companies": {
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Friend Circles",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 3,
+      "Apple": 3,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Keys and Rooms",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 6,
+      "Hotstar": 2
+    }
+  },
+  {
+    "title": "Lowest Common Ancestor of a Binary Tree II",
+    "frequency": 8,
+    "companies": {
+      "Facebook": 8
+    }
+  },
+  {
+    "title": "Maximum Difference Between Node and Ancestor",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 4,
+      "Facebook": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Maximum Product of Splitted Binary Tree",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 4,
+      "Two Sigma": 4
+    }
+  },
+  {
+    "title": "Minimum Insertions to Balance a Parentheses String",
+    "frequency": 8,
+    "companies": {
+      "Facebook": 4,
+      "Microsoft": 4
+    }
+  },
+  {
+    "title": "Missing Ranges",
+    "frequency": 8,
+    "companies": {
+      "Facebook": 8
+    }
+  },
+  {
+    "title": "Number of Digit One",
+    "frequency": 8,
+    "companies": {
+      "Google": 4,
+      "Microsoft": 4
+    }
+  },
+  {
+    "title": "Number of Good Pairs",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 3,
+      "Microsoft": 3,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Perfect Squares",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Sentence Screen Fitting",
+    "frequency": 8,
+    "companies": {
+      "Google": 8
+    }
+  },
+  {
+    "title": "Set Intersection Size At Least Two",
+    "frequency": 8,
+    "companies": {
+      "Uber": 7,
+      "Drawbridge": 1
+    }
+  },
+  {
+    "title": "Shortest Palindrome",
+    "frequency": 8,
+    "companies": {
+      "Bloomberg": 3,
+      "Microsoft": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Shortest Unsorted Continuous Subarray",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 5,
+      "Microsoft": 3
+    }
+  },
+  {
+    "title": "Split a String in Balanced Strings",
+    "frequency": 8,
+    "companies": {
+      "Adobe": 2,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Walmart Global Tech": 2
+    }
+  },
+  {
+    "title": "Subarray Product Less Than K",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Goldman Sachs": 2
+    }
+  },
+  {
+    "title": "Summary Ranges",
+    "frequency": 8,
+    "companies": {
+      "Yandex": 6,
+      "Qualtrics": 2
+    }
+  },
+  {
+    "title": "Swapping Nodes in a Linked List",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Valid Square",
+    "frequency": 8,
+    "companies": {
+      "Google": 4,
+      "Microsoft": 2,
+      "Pure Storage": 2
+    }
+  },
+  {
+    "title": "Validate Stack Sequences",
+    "frequency": 8,
+    "companies": {
+      "Amazon": 4,
+      "Microsoft": 2,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "2 Keys Keyboard",
+    "frequency": 7,
+    "companies": {
+      "Amazon": 4,
+      "Microsoft": 3
+    }
+  },
+  {
+    "title": "Arithmetic Slices II - Subsequence",
+    "frequency": 7,
+    "companies": {
+      "Adobe": 2,
+      "Google": 2,
+      "Uber": 2,
+      "Baidu": 1
+    }
+  },
+  {
+    "title": "Binary Tree Longest Consecutive Sequence",
+    "frequency": 7,
+    "companies": {
+      "Facebook": 3,
+      "Amazon": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Bulb Switcher",
+    "frequency": 7,
+    "companies": {
+      "LinkedIn": 4,
+      "Microsoft": 3
+    }
+  }
+]

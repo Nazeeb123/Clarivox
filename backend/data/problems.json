@@ -1,0 +1,219 @@
+[
+  {
+    "id": "two-sum",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": ["Amazon", "Google", "Meta", "Microsoft", "Apple"],
+    "statement": "Given an array of integers nums and an integer target, return the indices of the two numbers that add up to target. Each input has exactly one solution, and you may not use the same element twice. Return the indices in any order.",
+    "examples": [
+      {"input": "nums = [2,7,11,15], target = 9", "output": "[0,1]"},
+      {"input": "nums = [3,2,4], target = 6", "output": "[1,2]"}
+    ],
+    "function": "twoSum",
+    "starter": "def twoSum(nums, target):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[2, 7, 11, 15], 9], "expected": [0, 1]},
+      {"args": [[3, 2, 4], 6], "expected": [1, 2]},
+      {"args": [[3, 3], 6], "expected": [0, 1]},
+      {"args": [[1, 2, 3, 4, 5], 9], "expected": [3, 4]}
+    ]
+  },
+  {
+    "id": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "topic": "Stack",
+    "companies": ["Amazon", "Google", "Microsoft", "Meta"],
+    "statement": "Given a string s containing only the characters ( ) { } [ and ], return true if the brackets are valid. Brackets must close in the correct order.",
+    "examples": [
+      {"input": "s = \"()[]{}\"", "output": "true"},
+      {"input": "s = \"(]\"", "output": "false"}
+    ],
+    "function": "isValid",
+    "starter": "def isValid(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": ["()"], "expected": true},
+      {"args": ["()[]{}"], "expected": true},
+      {"args": ["(]"], "expected": false},
+      {"args": ["([)]"], "expected": false},
+      {"args": ["{[]}"], "expected": true}
+    ]
+  },
+  {
+    "id": "best-time-to-buy-and-sell-stock",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "topic": "Sliding Window",
+    "companies": ["Amazon", "Meta", "Microsoft", "Google"],
+    "statement": "You are given prices, where prices[i] is the price of a stock on day i. Choose one day to buy and a later day to sell. Return the maximum profit you can make. If no profit is possible, return 0.",
+    "examples": [
+      {"input": "prices = [7,1,5,3,6,4]", "output": "5"},
+      {"input": "prices = [7,6,4,3,1]", "output": "0"}
+    ],
+    "function": "maxProfit",
+    "starter": "def maxProfit(prices):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[7, 1, 5, 3, 6, 4]], "expected": 5},
+      {"args": [[7, 6, 4, 3, 1]], "expected": 0},
+      {"args": [[2, 4, 1]], "expected": 2},
+      {"args": [[3, 2, 6, 5, 0, 3]], "expected": 4}
+    ]
+  },
+  {
+    "id": "contains-duplicate",
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": ["Amazon", "Apple", "Microsoft"],
+    "statement": "Given an integer array nums, return true if any value appears at least twice in the array, and false if every element is distinct.",
+    "examples": [
+      {"input": "nums = [1,2,3,1]", "output": "true"},
+      {"input": "nums = [1,2,3,4]", "output": "false"}
+    ],
+    "function": "containsDuplicate",
+    "starter": "def containsDuplicate(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[1, 2, 3, 1]], "expected": true},
+      {"args": [[1, 2, 3, 4]], "expected": false},
+      {"args": [[1, 1, 1, 3, 3, 4, 3, 2, 4, 2]], "expected": true}
+    ]
+  },
+  {
+    "id": "valid-anagram",
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": ["Amazon", "Microsoft", "Google"],
+    "statement": "Given two strings s and t, return true if t is an anagram of s (same letters, same counts, any order), and false otherwise.",
+    "examples": [
+      {"input": "s = \"anagram\", t = \"nagaram\"", "output": "true"},
+      {"input": "s = \"rat\", t = \"car\"", "output": "false"}
+    ],
+    "function": "isAnagram",
+    "starter": "def isAnagram(s, t):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": ["anagram", "nagaram"], "expected": true},
+      {"args": ["rat", "car"], "expected": false},
+      {"args": ["a", "ab"], "expected": false},
+      {"args": ["listen", "silent"], "expected": true}
+    ]
+  },
+  {
+    "id": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": ["Amazon", "Microsoft", "Google"],
+    "statement": "Given an integer array nums, find the contiguous subarray with the largest sum, and return that sum.",
+    "examples": [
+      {"input": "nums = [-2,1,-3,4,-1,2,1,-5,4]", "output": "6"},
+      {"input": "nums = [1]", "output": "1"}
+    ],
+    "function": "maxSubArray",
+    "starter": "def maxSubArray(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[-2, 1, -3, 4, -1, 2, 1, -5, 4]], "expected": 6},
+      {"args": [[1]], "expected": 1},
+      {"args": [[5, 4, -1, 7, 8]], "expected": 23},
+      {"args": [[-3, -1, -2]], "expected": -1}
+    ]
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "companies": ["Amazon", "Google", "Microsoft"],
+    "statement": "Given a sorted array of integers nums and a target, return the index of target if it is in the array, or -1 if it is not. Your solution must run in O(log n) time.",
+    "examples": [
+      {"input": "nums = [-1,0,3,5,9,12], target = 9", "output": "4"},
+      {"input": "nums = [-1,0,3,5,9,12], target = 2", "output": "-1"}
+    ],
+    "function": "search",
+    "starter": "def search(nums, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[-1, 0, 3, 5, 9, 12], 9], "expected": 4},
+      {"args": [[-1, 0, 3, 5, 9, 12], 2], "expected": -1},
+      {"args": [[5], 5], "expected": 0},
+      {"args": [[1, 3, 5, 7], 1], "expected": 0}
+    ]
+  },
+  {
+    "id": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "companies": ["Amazon", "Google", "Adobe"],
+    "statement": "You are climbing a staircase with n steps. Each time you can climb 1 or 2 steps. Return how many distinct ways you can reach the top.",
+    "examples": [
+      {"input": "n = 2", "output": "2"},
+      {"input": "n = 3", "output": "3"}
+    ],
+    "function": "climbStairs",
+    "starter": "def climbStairs(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [2], "expected": 2},
+      {"args": [3], "expected": 3},
+      {"args": [5], "expected": 8},
+      {"args": [10], "expected": 89}
+    ]
+  },
+  {
+    "id": "product-of-array-except-self",
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": ["Amazon", "Meta", "Microsoft"],
+    "statement": "Given an integer array nums, return an array answer where answer[i] is the product of all elements except nums[i]. Do not use division, and aim for O(n) time.",
+    "examples": [
+      {"input": "nums = [1,2,3,4]", "output": "[24,12,8,6]"},
+      {"input": "nums = [-1,1,0,-3,3]", "output": "[0,0,9,0,0]"}
+    ],
+    "function": "productExceptSelf",
+    "starter": "def productExceptSelf(nums):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [[1, 2, 3, 4]], "expected": [24, 12, 8, 6]},
+      {"args": [[-1, 1, 0, -3, 3]], "expected": [0, 0, 9, 0, 0]},
+      {"args": [[2, 3]], "expected": [3, 2]}
+    ]
+  },
+  {
+    "id": "group-anagrams",
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": ["Amazon", "Meta", "Google"],
+    "statement": "Given an array of strings strs, group the anagrams together. You can return the groups in any order, and the words inside each group can be in any order.",
+    "examples": [
+      {"input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]", "output": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]"}
+    ],
+    "function": "groupAnagrams",
+    "starter": "def groupAnagrams(strs):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {"args": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]},
+      {"args": [[""]], "expected": [[""]]},
+      {"args": [["a"]], "expected": [["a"]]}
+    ]
+  }
+]

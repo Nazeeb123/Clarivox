@@ -1,0 +1,18 @@
+/* Styles used by the Jobs page that the shared stylesheet does not define. */
+.link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--sky, #7dd3fc);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.big-num {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}

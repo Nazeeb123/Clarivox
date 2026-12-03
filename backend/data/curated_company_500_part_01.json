@@ -1,0 +1,9094 @@
+[
+  {
+    "id": "cp500-p1-001",
+    "title": "LRU Cache",
+    "company_frequency": 368,
+    "company_counts": {
+      "Amazon": 117,
+      "Facebook": 60,
+      "Microsoft": 52,
+      "Apple": 20,
+      "Bloomberg": 19,
+      "Oracle": 13,
+      "Salesforce": 10,
+      "Google": 9,
+      "Intuit": 8,
+      "Twilio": 7,
+      "Goldman Sachs": 6,
+      "tiktok": 6,
+      "ByteDance": 5,
+      "LinkedIn": 5,
+      "Adobe": 4,
+      "Walmart Global Tech": 4,
+      "Nvidia": 3,
+      "Snapchat": 3,
+      "Yahoo": 3,
+      "Docusign": 2,
+      "GoDaddy": 2,
+      "Morgan Stanley": 2,
+      "Paypal": 2,
+      "Shopee": 2,
+      "Uber": 2,
+      "VMware": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Apple",
+      "Bloomberg",
+      "Oracle",
+      "Salesforce",
+      "Google",
+      "Intuit",
+      "Twilio",
+      "Goldman Sachs",
+      "tiktok",
+      "ByteDance",
+      "LinkedIn",
+      "Adobe",
+      "Walmart Global Tech",
+      "Nvidia",
+      "Snapchat",
+      "Yahoo",
+      "Docusign",
+      "GoDaddy",
+      "Morgan Stanley",
+      "Paypal",
+      "Shopee",
+      "Uber",
+      "VMware"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Use capacity n for an LRU cache. get(key) returns -1 for a missing key. put(key,value) inserts or updates a key and evicts the least recently used key when a new entry exceeds capacity. Operations are [key] or [key,value].",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "lruCache",
+    "starter": "def lruCache(capacity,operations):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "args": [
+          1,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          -1,
+          2
+        ]
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              2
+            ],
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-002",
+    "title": "Minimum Remove to Make Valid Parentheses",
+    "company_frequency": 306,
+    "company_counts": {
+      "Facebook": 282,
+      "Bloomberg": 8,
+      "Amazon": 6,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Google": 2,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Facebook",
+      "Bloomberg",
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Google",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Given s, remove the fewest '(' or ')' characters needed to make the string valid. Preserve the original order of every kept character.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "minimumRemoveToMakeValidParentheses",
+    "starter": "def minimumRemoveToMakeValidParentheses(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-003",
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "company_frequency": 245,
+    "company_counts": {
+      "Facebook": 180,
+      "Amazon": 25,
+      "LinkedIn": 11,
+      "Microsoft": 10,
+      "Google": 8,
+      "Karat": 3,
+      "Oracle": 3,
+      "Sumologic": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "LinkedIn",
+      "Microsoft",
+      "Google",
+      "Karat",
+      "Oracle",
+      "Sumologic",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Given a serialized tree [value,left,right] and values p and q, return the value of their lowest common ancestor. Both values occur exactly once.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "lowestCommonAncestorOfABinaryTree",
+    "starter": "def lowestCommonAncestorOfABinaryTree(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-004",
+    "title": "Pow(x, n)",
+    "company_frequency": 207,
+    "company_counts": {
+      "Facebook": 162,
+      "Amazon": 9,
+      "Bloomberg": 8,
+      "LinkedIn": 7,
+      "Apple": 5,
+      "Google": 5,
+      "Microsoft": 5,
+      "Adobe": 3,
+      "Yahoo": 3
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "LinkedIn",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Adobe",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Compute x raised to integer n. Support negative exponents. Return 1.0 when n is zero.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "powXN",
+    "starter": "def powXN(x,n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          2.0,
+          10
+        ],
+        "expected": 1024.0
+      },
+      {
+        "args": [
+          2.0,
+          -2
+        ],
+        "expected": 0.25
+      },
+      {
+        "args": [
+          2.1,
+          -2
+        ],
+        "expected": 0.22675736961451246
+      },
+      {
+        "args": [
+          0.0,
+          5
+        ],
+        "expected": 0.0
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-005",
+    "title": "Random Pick with Weight",
+    "company_frequency": 205,
+    "company_counts": {
+      "Facebook": 140,
+      "Google": 27,
+      "Uber": 13,
+      "Amazon": 11,
+      "LinkedIn": 8,
+      "Apple": 2,
+      "Microsoft": 2,
+      "Twitter": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Uber",
+      "Amazon",
+      "LinkedIn",
+      "Apple",
+      "Microsoft",
+      "Twitter"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Given positive weights and r from 1 through sum(weights), return the first index whose cumulative weight is at least r.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "randomPickWithWeight",
+    "starter": "def randomPickWithWeight(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-006",
+    "title": "Binary Tree Vertical Order Traversal",
+    "company_frequency": 203,
+    "company_counts": {
+      "Facebook": 188,
+      "Bloomberg": 8,
+      "Amazon": 4,
+      "Microsoft": 3
+    },
+    "companies": [
+      "Facebook",
+      "Bloomberg",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Group a serialized tree [value,left,right] by horizontal column. Return columns left-to-right, with values in level-order within each column.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "binaryTreeVerticalOrderTraversal",
+    "starter": "def binaryTreeVerticalOrderTraversal(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-007",
+    "title": "K Closest Points to Origin",
+    "company_frequency": 194,
+    "company_counts": {
+      "Facebook": 127,
+      "Amazon": 49,
+      "Microsoft": 6,
+      "Asana": 5,
+      "Google": 3,
+      "LinkedIn": 2,
+      "Sumologic": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Asana",
+      "Google",
+      "LinkedIn",
+      "Sumologic"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given [x,y] points and k, return k points with the smallest squared distance x*x+y*y. Ties may appear in input order.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "kClosestPointsToOrigin",
+    "starter": "def kClosestPointsToOrigin(nums):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-008",
+    "title": "Merge k Sorted Lists",
+    "company_frequency": 179,
+    "company_counts": {
+      "Facebook": 59,
+      "Amazon": 47,
+      "Microsoft": 17,
+      "Apple": 8,
+      "ByteDance": 8,
+      "Google": 8,
+      "Adobe": 4,
+      "VMware": 4,
+      "Indeed": 3,
+      "LinkedIn": 3,
+      "Oracle": 3,
+      "Yandex": 3,
+      "Bloomberg": 2,
+      "Shopee": 2,
+      "Sprinklr": 2,
+      "TuSimple": 2,
+      "Walmart Global Tech": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Apple",
+      "ByteDance",
+      "Google",
+      "Adobe",
+      "VMware",
+      "Indeed",
+      "LinkedIn",
+      "Oracle",
+      "Yandex",
+      "Bloomberg",
+      "Shopee",
+      "Sprinklr",
+      "TuSimple",
+      "Walmart Global Tech",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "statement": "Given k ascending integer lists, return one ascending list containing every value, including duplicates.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "mergeKSortedLists",
+    "starter": "def mergeKSortedLists(lists):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              6
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              5
+            ],
+            [
+              -1,
+              0
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          -1,
+          0,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-009",
+    "title": "3Sum",
+    "company_frequency": 178,
+    "company_counts": {
+      "Amazon": 44,
+      "Facebook": 28,
+      "Microsoft": 20,
+      "Apple": 10,
+      "Adobe": 9,
+      "Google": 8,
+      "Walmart Global Tech": 7,
+      "Bloomberg": 6,
+      "Uber": 6,
+      "Qualtrics": 5,
+      "Yahoo": 5,
+      "Goldman Sachs": 4,
+      "tiktok": 4,
+      "ByteDance": 3,
+      "Morgan Stanley": 3,
+      "Salesforce": 3,
+      "VMware": 3,
+      "American Express": 2,
+      "Cisco": 2,
+      "Infosys": 2,
+      "Oracle": 2,
+      "Tesla": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Apple",
+      "Adobe",
+      "Google",
+      "Walmart Global Tech",
+      "Bloomberg",
+      "Uber",
+      "Qualtrics",
+      "Yahoo",
+      "Goldman Sachs",
+      "tiktok",
+      "ByteDance",
+      "Morgan Stanley",
+      "Salesforce",
+      "VMware",
+      "American Express",
+      "Cisco",
+      "Infosys",
+      "Oracle",
+      "Tesla"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given nums, return all unique triples of distinct index positions whose values sum to zero. Sort each triple ascending and return triples in ascending order.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "threeSum",
+    "starter": "def threeSum(nums):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1,
+            2,
+            -1,
+            -4
+          ]
+        ],
+        "expected": [
+          [
+            -1,
+            -1,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            -2,
+            -1,
+            0,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          [
+            -2,
+            -1,
+            3
+          ],
+          [
+            -2,
+            0,
+            2
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-010",
+    "title": "Lowest Common Ancestor of a Binary Tree III",
+    "company_frequency": 176,
+    "company_counts": {
+      "Facebook": 156,
+      "LinkedIn": 5,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Google": 3,
+      "Spotify": 2,
+      "Sumologic": 2
+    },
+    "companies": [
+      "Facebook",
+      "LinkedIn",
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "Spotify",
+      "Sumologic"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Given parent-linked nodes [value,parent_index] and node indices p and q, return the value of their lowest common ancestor.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "lowestCommonAncestorOfABinaryTreeIii",
+    "starter": "def lowestCommonAncestorOfABinaryTreeIii(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-011",
+    "title": "Basic Calculator II",
+    "company_frequency": 160,
+    "company_counts": {
+      "Facebook": 118,
+      "Amazon": 13,
+      "Microsoft": 11,
+      "ByteDance": 4,
+      "Oracle": 3,
+      "Snapchat": 3,
+      "Apple": 2,
+      "Tesla": 2,
+      "Uber": 2,
+      "Yahoo": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "ByteDance",
+      "Oracle",
+      "Snapchat",
+      "Apple",
+      "Tesla",
+      "Uber",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Evaluate s containing non-negative integers and operators +, -, *, /. Use normal precedence and truncate division toward zero.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "basicCalculatorIi",
+    "starter": "def basicCalculatorIi(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-012",
+    "title": "Meeting Rooms II",
+    "company_frequency": 157,
+    "company_counts": {
+      "Amazon": 48,
+      "Facebook": 33,
+      "Google": 22,
+      "Bloomberg": 20,
+      "Microsoft": 14,
+      "Oracle": 13,
+      "Visa": 3,
+      "Snapchat": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Google",
+      "Bloomberg",
+      "Microsoft",
+      "Oracle",
+      "Visa",
+      "Snapchat",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given half-open intervals [start,end], return the minimum number of simultaneous intervals needed.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "meetingRoomsIi",
+    "starter": "def meetingRoomsIi(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-013",
+    "title": "Range Sum of BST",
+    "company_frequency": 156,
+    "company_counts": {
+      "Facebook": 149,
+      "Amazon": 4,
+      "Apple": 3
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Trees",
+    "statement": "Given serialized BST [value,left,right] and inclusive low/high, return the sum of all node values in [low,high].",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "rangeSumOfBST",
+    "starter": "def rangeSumOfBST(root,low,high):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            10,
+            [
+              5,
+              [
+                3,
+                [],
+                []
+              ],
+              [
+                7,
+                [],
+                []
+              ]
+            ],
+            [
+              15,
+              [],
+              [
+                18,
+                [],
+                []
+              ]
+            ]
+          ],
+          7,
+          15
+        ],
+        "expected": 32
+      },
+      {
+        "args": [
+          [],
+          2,
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            5,
+            [
+              3,
+              [],
+              []
+            ],
+            [
+              7,
+              [],
+              []
+            ]
+          ],
+          3,
+          7
+        ],
+        "expected": 15
+      },
+      {
+        "args": [
+          [
+            10,
+            [
+              5,
+              [],
+              []
+            ],
+            [
+              15,
+              [],
+              []
+            ]
+          ],
+          15,
+          15
+        ],
+        "expected": 15
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-014",
+    "title": "Median of Two Sorted Arrays",
+    "company_frequency": 145,
+    "company_counts": {
+      "Amazon": 40,
+      "Adobe": 19,
+      "Goldman Sachs": 18,
+      "Apple": 15,
+      "Microsoft": 15,
+      "Google": 14,
+      "Facebook": 7,
+      "ServiceNow": 4,
+      "Paypal": 3,
+      "Bloomberg": 2,
+      "LinkedIn": 2,
+      "VMware": 2,
+      "Walmart Global Tech": 2,
+      "Yandex": 2
+    },
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Goldman Sachs",
+      "Apple",
+      "Microsoft",
+      "Google",
+      "Facebook",
+      "ServiceNow",
+      "Paypal",
+      "Bloomberg",
+      "LinkedIn",
+      "VMware",
+      "Walmart Global Tech",
+      "Yandex"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Arrays & Searching",
+    "statement": "Return the median of two sorted arrays combined. Return a float when the combined size is even.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "medianOfTwoSortedArrays",
+    "starter": "def medianOfTwoSortedArrays(nums1,nums2):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "expected": 2.0
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "expected": 2.5
+      },
+      {
+        "args": [
+          [],
+          [
+            1
+          ]
+        ],
+        "expected": 1.0
+      },
+      {
+        "args": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "expected": 2.5
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-015",
+    "title": "Nested List Weight Sum",
+    "company_frequency": 138,
+    "company_counts": {
+      "Facebook": 100,
+      "LinkedIn": 34,
+      "Amazon": 4
+    },
+    "companies": [
+      "Facebook",
+      "LinkedIn",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "statement": "Each item is an integer or a nested list. Multiply every integer by its depth, starting at 1, and return the sum.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "nestedListWeightSum",
+    "starter": "def nestedListWeightSum(head):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": [
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          -1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-016",
+    "title": "Binary Tree Right Side View",
+    "company_frequency": 137,
+    "company_counts": {
+      "Facebook": 108,
+      "Amazon": 10,
+      "Bloomberg": 4,
+      "Qualtrics": 4,
+      "Oracle": 3,
+      "Apple": 2,
+      "DoorDash": 2,
+      "Microsoft": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Qualtrics",
+      "Oracle",
+      "Apple",
+      "DoorDash",
+      "Microsoft",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Given [value,left,right], return the rightmost node value visible at each depth.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "binaryTreeRightSideView",
+    "starter": "def binaryTreeRightSideView(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-017",
+    "title": "Dot Product of Two Sparse Vectors",
+    "company_frequency": 131,
+    "company_counts": {
+      "Facebook": 121,
+      "Google": 4,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Amazon",
+      "Bloomberg",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given two numeric vectors of equal length, return sum(nums1[i]*nums2[i]).",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "dotProductOfTwoSparseVectors",
+    "starter": "def dotProductOfTwoSparseVectors(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-018",
+    "title": "Merge Sorted Array",
+    "company_frequency": 131,
+    "company_counts": {
+      "Facebook": 89,
+      "Microsoft": 10,
+      "Apple": 8,
+      "Amazon": 5,
+      "LinkedIn": 5,
+      "Bloomberg": 4,
+      "Shopee": 4,
+      "Indeed": 2,
+      "Oracle": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Apple",
+      "Amazon",
+      "LinkedIn",
+      "Bloomberg",
+      "Shopee",
+      "Indeed",
+      "Oracle",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Merge the first m values of ascending nums1 and the first n values of ascending nums2 into one ascending list.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "mergeSortedArray",
+    "starter": "def mergeSortedArray(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-019",
+    "title": "Word Search II",
+    "company_frequency": 119,
+    "company_counts": {
+      "Uber": 36,
+      "Amazon": 31,
+      "Cisco": 16,
+      "Microsoft": 7,
+      "Facebook": 5,
+      "Google": 5,
+      "Karat": 5,
+      "Snapchat": 5,
+      "Twitter": 5,
+      "Apple": 4
+    },
+    "companies": [
+      "Uber",
+      "Amazon",
+      "Cisco",
+      "Microsoft",
+      "Facebook",
+      "Google",
+      "Karat",
+      "Snapchat",
+      "Twitter",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Given a letter board and words, return for each word whether it can be formed by adjacent cells (up/down/left/right) without reuse.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "wordSearchIi",
+    "starter": "def wordSearchIi(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-020",
+    "title": "Valid Word Abbreviation",
+    "company_frequency": 117,
+    "company_counts": {
+      "Facebook": 114,
+      "Google": 3
+    },
+    "companies": [
+      "Facebook",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "statement": "word matches abbr if digits skip that many characters and digits do not contain leading zeros. Return true or false.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "validWordAbbreviation",
+    "starter": "def validWordAbbreviation(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-021",
+    "title": "Insert Delete GetRandom O(1)",
+    "company_frequency": 116,
+    "company_counts": {
+      "Bloomberg": 23,
+      "Facebook": 23,
+      "Amazon": 17,
+      "LinkedIn": 15,
+      "Microsoft": 12,
+      "Affirm": 10,
+      "Uber": 7,
+      "Twitter": 5,
+      "Google": 4
+    },
+    "companies": [
+      "Bloomberg",
+      "Facebook",
+      "Amazon",
+      "LinkedIn",
+      "Microsoft",
+      "Affirm",
+      "Uber",
+      "Twitter",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Support insert(value), remove(value), and getRandom(). Operations are [\"insert\",x], [\"remove\",x], or [\"get\"]; getRandom returns a present value.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "insertDeleteGetrandomO1",
+    "starter": "def insertDeleteGetrandomO1(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-022",
+    "title": "Find Peak Element",
+    "company_frequency": 115,
+    "company_counts": {
+      "Facebook": 82,
+      "Amazon": 8,
+      "Google": 7,
+      "Uber": 5,
+      "Snapchat": 4,
+      "HRT": 3,
+      "Apple": 2,
+      "Microsoft": 2,
+      "Roblox": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Google",
+      "Uber",
+      "Snapchat",
+      "HRT",
+      "Apple",
+      "Microsoft",
+      "Roblox"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return an index i for which nums[i] is greater than any adjacent value. Do not assume every value is unique.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findPeakElement",
+    "starter": "def findPeakElement(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            1,
+            3,
+            5,
+            6,
+            4
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-023",
+    "title": "Minimum Add to Make Parentheses Valid",
+    "company_frequency": 108,
+    "company_counts": {
+      "Facebook": 100,
+      "Amazon": 3,
+      "Microsoft": 3,
+      "Twitter": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Twitter"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Return the minimum number of '(' or ')' characters to insert so s is valid.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "minimumAddToMakeParenthesesValid",
+    "starter": "def minimumAddToMakeParenthesesValid(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-024",
+    "title": "Vertical Order Traversal of a Binary Tree",
+    "company_frequency": 107,
+    "company_counts": {
+      "Facebook": 82,
+      "Amazon": 10,
+      "Bloomberg": 7,
+      "Microsoft": 6,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Microsoft",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Group serialized tree values by column, sort each column by row then value, and return columns left-to-right.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "verticalOrderTraversalOfABinaryTree",
+    "starter": "def verticalOrderTraversalOfABinaryTree(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-025",
+    "title": "Course Schedule II",
+    "company_frequency": 104,
+    "company_counts": {
+      "Amazon": 34,
+      "Google": 11,
+      "Microsoft": 10,
+      "Robinhood": 7,
+      "Apple": 5,
+      "Facebook": 5,
+      "Roblox": 5,
+      "Twilio": 5,
+      "Karat": 4,
+      "VMware": 4,
+      "Wayfair": 4,
+      "ByteDance": 3,
+      "Salesforce": 3,
+      "Uber": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Robinhood",
+      "Apple",
+      "Facebook",
+      "Roblox",
+      "Twilio",
+      "Karat",
+      "VMware",
+      "Wayfair",
+      "ByteDance",
+      "Salesforce",
+      "Uber",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "statement": "Given numCourses and [course,prerequisite] pairs, return one valid course order or [] if a cycle prevents completion.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "courseScheduleIi",
+    "starter": "def courseScheduleIi(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-026",
+    "title": "Copy List with Random Pointer",
+    "company_frequency": 103,
+    "company_counts": {
+      "Facebook": 64,
+      "Amazon": 19,
+      "Microsoft": 12,
+      "Bloomberg": 3,
+      "Google": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "Google",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Given [value,next_index,random_index] nodes with -1 for no link, return an equal deep-copied serialization.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "copyListWithRandomPointer",
+    "starter": "def copyListWithRandomPointer(head):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": [
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          -1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-027",
+    "title": "Shortest Path in Binary Matrix",
+    "company_frequency": 103,
+    "company_counts": {
+      "Facebook": 76,
+      "Amazon": 9,
+      "Microsoft": 8,
+      "Google": 5,
+      "Snapchat": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Snapchat",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "For a 0/1 grid, return the shortest 8-direction path length from (0,0) to (n-1,n-1), or -1 if none exists.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "shortestPathInBinaryMatrix",
+    "starter": "def shortestPathInBinaryMatrix(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-028",
+    "title": "Add Strings",
+    "company_frequency": 100,
+    "company_counts": {
+      "Facebook": 54,
+      "Wayfair": 20,
+      "Microsoft": 9,
+      "Google": 5,
+      "Oracle": 4,
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Facebook",
+      "Wayfair",
+      "Microsoft",
+      "Google",
+      "Oracle",
+      "Amazon",
+      "Bloomberg",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "statement": "Return a decimal string representing the sum of non-negative integer strings a and b.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "addStrings",
+    "starter": "def addStrings(a,b):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "11",
+          "123"
+        ],
+        "expected": "134"
+      },
+      {
+        "args": [
+          "456",
+          "77"
+        ],
+        "expected": "533"
+      },
+      {
+        "args": [
+          "0",
+          "0"
+        ],
+        "expected": "0"
+      },
+      {
+        "args": [
+          "999",
+          "1"
+        ],
+        "expected": "1000"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-029",
+    "title": "Find Leaves of Binary Tree",
+    "company_frequency": 96,
+    "company_counts": {
+      "Google": 75,
+      "LinkedIn": 13,
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Google",
+      "LinkedIn",
+      "Microsoft",
+      "Amazon",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Repeatedly remove leaves and group removed values by depth, with depth 0 containing the first removed leaves.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findLeavesOfBinaryTree",
+    "starter": "def findLeavesOfBinaryTree(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-030",
+    "title": "Binary Tree Maximum Path Sum",
+    "company_frequency": 94,
+    "company_counts": {
+      "DoorDash": 18,
+      "Amazon": 17,
+      "Facebook": 16,
+      "Microsoft": 7,
+      "ByteDance": 6,
+      "Google": 6,
+      "tiktok": 6,
+      "Oracle": 3,
+      "Snapchat": 3,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Sprinklr": 2,
+      "TuSimple": 2,
+      "Twilio": 2,
+      "Twitter": 2
+    },
+    "companies": [
+      "DoorDash",
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "ByteDance",
+      "Google",
+      "tiktok",
+      "Oracle",
+      "Snapchat",
+      "Adobe",
+      "Bloomberg",
+      "Sprinklr",
+      "TuSimple",
+      "Twilio",
+      "Twitter"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "statement": "Return the largest sum of a connected path in a serialized tree [value,left,right]. A one-node path is allowed.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "binaryTreeMaximumPathSum",
+    "starter": "def binaryTreeMaximumPathSum(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-031",
+    "title": "Word Ladder",
+    "company_frequency": 90,
+    "company_counts": {
+      "Amazon": 41,
+      "Facebook": 13,
+      "LinkedIn": 7,
+      "Microsoft": 6,
+      "Qualtrics": 6,
+      "Apple": 5,
+      "Adobe": 4,
+      "Lyft": 4,
+      "Snapchat": 4
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "LinkedIn",
+      "Microsoft",
+      "Qualtrics",
+      "Apple",
+      "Adobe",
+      "Lyft",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Return the minimum word count in a transformation from beginWord to endWord, changing one letter at a time using wordList.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "wordLadder",
+    "starter": "def wordLadder(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-032",
+    "title": "Serialize and Deserialize Binary Tree",
+    "company_frequency": 84,
+    "company_counts": {
+      "Amazon": 21,
+      "Microsoft": 20,
+      "LinkedIn": 18,
+      "DoorDash": 7,
+      "Nvidia": 4,
+      "Uber": 4,
+      "tiktok": 4,
+      "Google": 3,
+      "Oracle": 3
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "LinkedIn",
+      "DoorDash",
+      "Nvidia",
+      "Uber",
+      "tiktok",
+      "Google",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "statement": "Given nested [value,left,right], return a preorder string; deserialize must reconstruct the nested representation.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "serializeAndDeserializeBinaryTree",
+    "starter": "def serializeAndDeserializeBinaryTree(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-033",
+    "title": "Search Suggestions System",
+    "company_frequency": 81,
+    "company_counts": {
+      "Amazon": 68,
+      "Facebook": 3,
+      "Google": 3,
+      "Oracle": 3,
+      "Adobe": 2,
+      "Apple": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Google",
+      "Oracle",
+      "Adobe",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "For every prefix of searchWord, return up to three lexicographically smallest products beginning with that prefix.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "searchSuggestionsSystem",
+    "starter": "def searchSuggestionsSystem(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-034",
+    "title": "String to Integer (atoi)",
+    "company_frequency": 80,
+    "company_counts": {
+      "Facebook": 32,
+      "Microsoft": 16,
+      "Amazon": 9,
+      "Google": 6,
+      "Bloomberg": 5,
+      "Adobe": 4,
+      "Goldman Sachs": 3,
+      "Redfin": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "Bloomberg",
+      "Adobe",
+      "Goldman Sachs",
+      "Redfin",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Skip leading whitespace, read an optional sign and digits, stop at the first non-digit, and clamp to signed 32-bit limits.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "stringToIntegerAtoi",
+    "starter": "def stringToIntegerAtoi(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-035",
+    "title": "Subdomain Visit Count",
+    "company_frequency": 78,
+    "company_counts": {
+      "Karat": 40,
+      "Indeed": 25,
+      "Wayfair": 9,
+      "Intuit": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies": [
+      "Karat",
+      "Indeed",
+      "Wayfair",
+      "Intuit",
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "statement": "Aggregate \"count domain\" entries across exact domains and each parent subdomain, including com.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "subdomainVisitCount",
+    "starter": "def subdomainVisitCount(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-036",
+    "title": "Text Justification",
+    "company_frequency": 77,
+    "company_counts": {
+      "Google": 24,
+      "LinkedIn": 18,
+      "Karat": 10,
+      "Uber": 6,
+      "Facebook": 4,
+      "Apple": 3,
+      "Indeed": 3,
+      "Reddit": 3,
+      "Square": 3,
+      "Twilio": 3
+    },
+    "companies": [
+      "Google",
+      "LinkedIn",
+      "Karat",
+      "Uber",
+      "Facebook",
+      "Apple",
+      "Indeed",
+      "Reddit",
+      "Square",
+      "Twilio"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Pack words into at most maxWidth-character lines, distribute extra spaces evenly, and left-justify the last line.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "textJustification",
+    "starter": "def textJustification(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-037",
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "company_frequency": 75,
+    "company_counts": {
+      "Amazon": 28,
+      "Facebook": 18,
+      "Microsoft": 13,
+      "Bloomberg": 5,
+      "Google": 3,
+      "Adobe": 2,
+      "Apple": 2,
+      "LinkedIn": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Bloomberg",
+      "Google",
+      "Adobe",
+      "Apple",
+      "LinkedIn",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Return serialized tree values level by level, alternating left-to-right and right-to-left.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "binaryTreeZigzagLevelOrderTraversal",
+    "starter": "def binaryTreeZigzagLevelOrderTraversal(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-038",
+    "title": "First Unique Character in a String",
+    "company_frequency": 74,
+    "company_counts": {
+      "Amazon": 30,
+      "Bloomberg": 13,
+      "Apple": 6,
+      "Microsoft": 6,
+      "Oracle": 5,
+      "Facebook": 4,
+      "Goldman Sachs": 4,
+      "Qualtrics": 3,
+      "Yahoo": 3
+    },
+    "companies": [
+      "Amazon",
+      "Bloomberg",
+      "Apple",
+      "Microsoft",
+      "Oracle",
+      "Facebook",
+      "Goldman Sachs",
+      "Qualtrics",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "statement": "Return the first index whose character occurs exactly once in s, or -1 if none exists.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "firstUniqueCharacterInAString",
+    "starter": "def firstUniqueCharacterInAString(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-039",
+    "title": "Minimum Window Substring",
+    "company_frequency": 74,
+    "company_counts": {
+      "Facebook": 20,
+      "Amazon": 11,
+      "LinkedIn": 10,
+      "Lyft": 9,
+      "Microsoft": 7,
+      "Airbnb": 6,
+      "Apple": 4,
+      "Adobe": 3,
+      "Oracle": 2,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "LinkedIn",
+      "Lyft",
+      "Microsoft",
+      "Airbnb",
+      "Apple",
+      "Adobe",
+      "Oracle",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "statement": "Return the shortest substring of s containing every character of t with at least the required frequency, or \"\".",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "minimumWindowSubstring",
+    "starter": "def minimumWindowSubstring(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-040",
+    "title": "Binary Search Tree Iterator",
+    "company_frequency": 72,
+    "company_counts": {
+      "Facebook": 50,
+      "Microsoft": 9,
+      "Amazon": 4,
+      "Bloomberg": 4,
+      "Salesforce": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Bloomberg",
+      "Salesforce",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Given serialized BST [value,left,right], return values in ascending order with an exact next/count interface.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "binarySearchTreeIterator",
+    "starter": "def binarySearchTreeIterator(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-041",
+    "title": "Continuous Subarray Sum",
+    "company_frequency": 72,
+    "company_counts": {
+      "Facebook": 56,
+      "Amazon": 5,
+      "ByteDance": 3,
+      "Apple": 2,
+      "Google": 2,
+      "Walmart Global Tech": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "ByteDance",
+      "Apple",
+      "Google",
+      "Walmart Global Tech",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return true if nums has a contiguous subarray of length at least 2 with sum divisible by k.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "continuousSubarraySum",
+    "starter": "def continuousSubarraySum(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-042",
+    "title": "Shortest Word Distance II",
+    "company_frequency": 71,
+    "company_counts": {
+      "LinkedIn": 71
+    },
+    "companies": [
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Given words and queries [word1,word2], return the shortest index distance between those words for each query.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "shortestWordDistanceIi",
+    "starter": "def shortestWordDistanceIi(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-043",
+    "title": "Max Area of Island",
+    "company_frequency": 70,
+    "company_counts": {
+      "Amazon": 19,
+      "Facebook": 18,
+      "Microsoft": 10,
+      "Google": 9,
+      "Qualtrics": 4,
+      "Apple": 3,
+      "LinkedIn": 3,
+      "Dropbox": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Google",
+      "Qualtrics",
+      "Apple",
+      "LinkedIn",
+      "Dropbox",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "statement": "Return the largest 4-directionally connected area of 1-cells in a binary grid.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "maxAreaOfIsland",
+    "starter": "def maxAreaOfIsland(grid):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 4
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-044",
+    "title": "Custom Sort String",
+    "company_frequency": 69,
+    "company_counts": {
+      "Facebook": 67,
+      "tiktok": 2
+    },
+    "companies": [
+      "Facebook",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Reorder s so characters in order keep the relative order; characters absent from order follow in original relative order.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "customSortString",
+    "starter": "def customSortString(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-045",
+    "title": "Reconstruct Original Digits from English",
+    "company_frequency": 69,
+    "company_counts": {
+      "JPMorgan": 69
+    },
+    "companies": [
+      "JPMorgan"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Given lowercase English word letters, reconstruct the digits represented by all letters and return digits in ascending order.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "reconstructOriginalDigitsFromEnglish",
+    "starter": "def reconstructOriginalDigitsFromEnglish(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-046",
+    "title": "Moving Average from Data Stream",
+    "company_frequency": 67,
+    "company_counts": {
+      "Facebook": 43,
+      "Spotify": 16,
+      "Amazon": 4,
+      "Google": 4
+    },
+    "companies": [
+      "Facebook",
+      "Spotify",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Design & Stack",
+    "statement": "Given window size and values, return the average of the latest size values after each insertion.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "movingAverageFromDataStream",
+    "starter": "def movingAverageFromDataStream(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-047",
+    "title": "Design Underground System",
+    "company_frequency": 64,
+    "company_counts": {
+      "Bloomberg": 64
+    },
+    "companies": [
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Check in riders, check out with a destination and time, and return the average duration for a start-end route.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "designUndergroundSystem",
+    "starter": "def designUndergroundSystem(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-048",
+    "title": "Clone Graph",
+    "company_frequency": 63,
+    "company_counts": {
+      "Facebook": 38,
+      "Amazon": 8,
+      "Bloomberg": 6,
+      "Google": 5,
+      "Microsoft": 4,
+      "Pinterest": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Google",
+      "Microsoft",
+      "Pinterest"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "statement": "Given an undirected graph by adjacency list, return a deep copy preserving all edges.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "cloneGraph",
+    "starter": "def cloneGraph(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-049",
+    "title": "Valid Number",
+    "company_frequency": 63,
+    "company_counts": {
+      "Facebook": 53,
+      "LinkedIn": 10
+    },
+    "companies": [
+      "Facebook",
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Return true only if s uses a valid decimal or scientific-notation syntax, with optional sign, decimal, exponent, and no other characters.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "validNumber",
+    "starter": "def validNumber(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-050",
+    "title": "Alien Dictionary",
+    "company_frequency": 61,
+    "company_counts": {
+      "Facebook": 16,
+      "Airbnb": 14,
+      "Amazon": 10,
+      "Google": 7,
+      "Bloomberg": 4,
+      "Microsoft": 3,
+      "Uber": 3,
+      "Pinterest": 2,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Facebook",
+      "Airbnb",
+      "Amazon",
+      "Google",
+      "Bloomberg",
+      "Microsoft",
+      "Uber",
+      "Pinterest",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Graphs",
+    "statement": "Given alien-sorted words, infer a valid ordering of distinct letters or return \"\" for no consistent ordering.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "alienDictionary",
+    "starter": "def alienDictionary(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-051",
+    "title": "Top K Frequent Words",
+    "company_frequency": 61,
+    "company_counts": {
+      "Uber": 17,
+      "Amazon": 12,
+      "Microsoft": 8,
+      "Google": 7,
+      "Bloomberg": 4,
+      "Facebook": 4,
+      "Yahoo": 4,
+      "Apple": 3,
+      "Two Sigma": 2
+    },
+    "companies": [
+      "Uber",
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Bloomberg",
+      "Facebook",
+      "Yahoo",
+      "Apple",
+      "Two Sigma"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Return k words with highest frequency, breaking ties alphabetically.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "topKFrequentWords",
+    "starter": "def topKFrequentWords(words,k):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "i",
+            "love",
+            "leetcode",
+            "i",
+            "love",
+            "coding"
+          ],
+          2
+        ],
+        "expected": [
+          "i",
+          "love"
+        ]
+      },
+      {
+        "args": [
+          [
+            "the",
+            "day",
+            "is",
+            "sunny",
+            "the",
+            "the",
+            "sunny",
+            "is",
+            "is"
+          ],
+          4
+        ],
+        "expected": [
+          "the",
+          "is",
+          "sunny",
+          "day"
+        ]
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            "b",
+            "a",
+            "b",
+            "a"
+          ],
+          2
+        ],
+        "expected": [
+          "a",
+          "b"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-052",
+    "title": "Integer to English Words",
+    "company_frequency": 60,
+    "company_counts": {
+      "Facebook": 20,
+      "Amazon": 19,
+      "Microsoft": 7,
+      "DoorDash": 4,
+      "Expedia": 3,
+      "Salesforce": 3,
+      "Apple": 2,
+      "Booking.com": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "DoorDash",
+      "Expedia",
+      "Salesforce",
+      "Apple",
+      "Booking.com"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Convert a non-negative integer below 1 billion to lower-case English words.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "integerToEnglishWords",
+    "starter": "def integerToEnglishWords(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-053",
+    "title": "Regular Expression Matching",
+    "company_frequency": 60,
+    "company_counts": {
+      "Facebook": 19,
+      "Microsoft": 11,
+      "Google": 9,
+      "Amazon": 8,
+      "Nvidia": 4,
+      "Bloomberg": 3,
+      "Adobe": 2,
+      "Apple": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "Nvidia",
+      "Bloomberg",
+      "Adobe",
+      "Apple",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Return whether p matches all of s, where '.' matches one character and '*' repeats the previous character zero or more times.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "regularExpressionMatching",
+    "starter": "def regularExpressionMatching(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-054",
+    "title": "First Missing Positive",
+    "company_frequency": 59,
+    "company_counts": {
+      "Amazon": 20,
+      "Microsoft": 16,
+      "Adobe": 8,
+      "Google": 5,
+      "Facebook": 4,
+      "Databricks": 2,
+      "Grab": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Google",
+      "Facebook",
+      "Databricks",
+      "Grab",
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return the smallest positive integer not present in nums.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "firstMissingPositive",
+    "starter": "def firstMissingPositive(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-055",
+    "title": "Maximum Product Subarray",
+    "company_frequency": 59,
+    "company_counts": {
+      "LinkedIn": 29,
+      "Amazon": 17,
+      "Bloomberg": 3,
+      "Infosys": 3,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Google": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Bloomberg",
+      "Infosys",
+      "Microsoft",
+      "Adobe",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return the largest product of a contiguous non-empty subarray.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "maximumProductSubarray",
+    "starter": "def maximumProductSubarray(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            3,
+            -2,
+            4
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -2,
+            3,
+            -4
+          ]
+        ],
+        "expected": 24
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 7
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-056",
+    "title": "Word Break II",
+    "company_frequency": 57,
+    "company_counts": {
+      "Facebook": 22,
+      "Amazon": 11,
+      "Bloomberg": 7,
+      "Adobe": 4,
+      "Apple": 4,
+      "Google": 3,
+      "Microsoft": 3,
+      "Snapchat": 3
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Adobe",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "statement": "Return all strings formed by inserting spaces in s so every resulting word appears in wordDict.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "wordBreakIi",
+    "starter": "def wordBreakIi(s):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-057",
+    "title": "Analyze User Website Visit Pattern",
+    "company_frequency": 56,
+    "company_counts": {
+      "Amazon": 50,
+      "Spotify": 6
+    },
+    "companies": [
+      "Amazon",
+      "Spotify"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given [user,time,website] visits, find the lexicographically smallest 3-site sequence visited by the maximum number of users.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "analyzeUserWebsiteVisitPattern",
+    "starter": "def analyzeUserWebsiteVisitPattern(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-058",
+    "title": "Diagonal Traverse",
+    "company_frequency": 56,
+    "company_counts": {
+      "Facebook": 48,
+      "Microsoft": 6,
+      "Google": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return all matrix values in diagonal zigzag order, alternating up-right and down-left.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "diagonalTraverse",
+    "starter": "def diagonalTraverse(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-059",
+    "title": "Evaluate Division",
+    "company_frequency": 56,
+    "company_counts": {
+      "Uber": 14,
+      "Amazon": 10,
+      "Facebook": 8,
+      "Google": 8,
+      "Snapchat": 5,
+      "tiktok": 4,
+      "Adobe": 3,
+      "BlackRock": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Uber",
+      "Amazon",
+      "Facebook",
+      "Google",
+      "Snapchat",
+      "tiktok",
+      "Adobe",
+      "BlackRock",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "statement": "Given equation pairs and values, answer each [a,b] query with a/b or -1.0 if no relation is known.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "evaluateDivision",
+    "starter": "def evaluateDivision(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-060",
+    "title": "3Sum Closest",
+    "company_frequency": 55,
+    "company_counts": {
+      "Facebook": 25,
+      "Amazon": 15,
+      "Adobe": 4,
+      "Apple": 3,
+      "Google": 3,
+      "Microsoft": 3,
+      "Goldman Sachs": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Adobe",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "Goldman Sachs"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given nums and target, return the sum of three distinct values with minimum absolute difference from target.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "threeSumClosest",
+    "starter": "def threeSumClosest(nums, target):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            -1,
+            2,
+            1,
+            -4
+          ],
+          1
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            0
+          ],
+          1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          -100
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            4,
+            0,
+            5,
+            1,
+            3
+          ],
+          8
+        ],
+        "expected": 8
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-061",
+    "title": "First Bad Version",
+    "company_frequency": 55,
+    "company_counts": {
+      "Google": 19,
+      "Amazon": 12,
+      "Facebook": 7,
+      "Microsoft": 6,
+      "Apple": 5,
+      "Adobe": 4,
+      "Cisco": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Apple",
+      "Adobe",
+      "Cisco"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Arrays & Searching",
+    "statement": "Given n and a predicate bad(v), return the first bad version. Calls to bad are not counted by the implementation's custom function args.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "firstBadVersion",
+    "starter": "def firstBadVersion(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-062",
+    "title": "Reverse Nodes in k-Group",
+    "company_frequency": 55,
+    "company_counts": {
+      "Amazon": 14,
+      "Capital One": 13,
+      "Microsoft": 13,
+      "Facebook": 5,
+      "Bloomberg": 2,
+      "ByteDance": 2,
+      "Google": 2,
+      "Yahoo": 2,
+      "Zoom": 2
+    },
+    "companies": [
+      "Amazon",
+      "Capital One",
+      "Microsoft",
+      "Facebook",
+      "Bloomberg",
+      "ByteDance",
+      "Google",
+      "Yahoo",
+      "Zoom"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Linked Lists",
+    "statement": "Reverse every complete consecutive group of k values; preserve a final incomplete group unchanged.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "reverseNodesInKGroup",
+    "starter": "def reverseNodesInKGroup(head):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": [
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          -1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-063",
+    "title": "Squares of a Sorted Array",
+    "company_frequency": 54,
+    "company_counts": {
+      "Facebook": 29,
+      "Amazon": 13,
+      "Google": 5,
+      "Microsoft": 5,
+      "Paypal": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Paypal"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Arrays & Searching",
+    "statement": "Return the squares of nums in ascending order, even when nums contains negatives.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "squaresOfASortedArray",
+    "starter": "def squaresOfASortedArray(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            -4,
+            -1,
+            0,
+            3,
+            10
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          9,
+          16,
+          100
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          4,
+          9
+        ]
+      },
+      {
+        "args": [
+          [
+            -7,
+            -3,
+            2,
+            3,
+            11
+          ]
+        ],
+        "expected": [
+          4,
+          9,
+          9,
+          49,
+          121
+        ]
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-064",
+    "title": "Valid Sudoku",
+    "company_frequency": 54,
+    "company_counts": {
+      "Amazon": 19,
+      "Microsoft": 8,
+      "Cruise Automation": 5,
+      "Uber": 5,
+      "Apple": 4,
+      "Facebook": 4,
+      "Karat": 3,
+      "Nvidia": 3,
+      "Wayfair": 3
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Cruise Automation",
+      "Uber",
+      "Apple",
+      "Facebook",
+      "Karat",
+      "Nvidia",
+      "Wayfair"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Simulation",
+    "statement": "Given 9x9 board values with '.' empty, return false if a digit 1-9 repeats in any row, column, or 3x3 box.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "validSudoku",
+    "starter": "def validSudoku(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-065",
+    "title": "Asteroid Collision",
+    "company_frequency": 53,
+    "company_counts": {
+      "Amazon": 14,
+      "Facebook": 10,
+      "DoorDash": 7,
+      "tiktok": 5,
+      "Lyft": 4,
+      "Microsoft": 4,
+      "Goldman Sachs": 3,
+      "Hotstar": 3,
+      "Oracle": 3
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "DoorDash",
+      "tiktok",
+      "Lyft",
+      "Microsoft",
+      "Goldman Sachs",
+      "Hotstar",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Simulate asteroids moving horizontally (positive right, negative left); equal opposite sizes destroy both and larger remains.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "asteroidCollision",
+    "starter": "def asteroidCollision(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-066",
+    "title": "Find All Anagrams in a String",
+    "company_frequency": 53,
+    "company_counts": {
+      "Amazon": 15,
+      "Microsoft": 11,
+      "Facebook": 5,
+      "Adobe": 4,
+      "Apple": 4,
+      "Bloomberg": 3,
+      "Oracle": 3,
+      "Uber": 3,
+      "Yahoo": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Facebook",
+      "Adobe",
+      "Apple",
+      "Bloomberg",
+      "Oracle",
+      "Uber",
+      "Yahoo",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Return all start indices of s substrings whose character counts exactly equal p's counts.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findAllAnagramsInAString",
+    "starter": "def findAllAnagramsInAString(s,p):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "cbaebabacd",
+          "abc"
+        ],
+        "expected": [
+          0,
+          6
+        ]
+      },
+      {
+        "args": [
+          "abab",
+          "ab"
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          "a",
+          "ba"
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "aaaa",
+          "aa"
+        ],
+        "expected": [
+          0,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-067",
+    "title": "Search a 2D Matrix",
+    "company_frequency": 53,
+    "company_counts": {
+      "Facebook": 14,
+      "Amazon": 12,
+      "Microsoft": 7,
+      "Bloomberg": 5,
+      "Apple": 4,
+      "Adobe": 3,
+      "Goldman Sachs": 2,
+      "Nvidia": 2,
+      "Oracle": 2,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "Apple",
+      "Adobe",
+      "Goldman Sachs",
+      "Nvidia",
+      "Oracle",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return true if target occurs in a matrix sorted left-to-right and top-to-bottom.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "searchA2dMatrix",
+    "starter": "def searchA2dMatrix(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-068",
+    "title": "Basic Calculator",
+    "company_frequency": 52,
+    "company_counts": {
+      "Google": 12,
+      "Facebook": 10,
+      "Amazon": 7,
+      "DoorDash": 6,
+      "Microsoft": 5,
+      "Uber": 5,
+      "ByteDance": 3,
+      "Adobe": 2,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Google",
+      "Facebook",
+      "Amazon",
+      "DoorDash",
+      "Microsoft",
+      "Uber",
+      "ByteDance",
+      "Adobe",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Design & Stack",
+    "statement": "Evaluate s containing non-negative integers, +, -, parentheses, and whitespace.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "basicCalculator",
+    "starter": "def basicCalculator(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-069",
+    "title": "Remove All Adjacent Duplicates in String II",
+    "company_frequency": 52,
+    "company_counts": {
+      "Bloomberg": 26,
+      "Amazon": 8,
+      "Facebook": 7,
+      "Apple": 3,
+      "Goldman Sachs": 2,
+      "Microsoft": 2,
+      "Spotify": 2,
+      "Visa": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Amazon",
+      "Facebook",
+      "Apple",
+      "Goldman Sachs",
+      "Microsoft",
+      "Spotify",
+      "Visa"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Repeatedly delete runs of exactly k adjacent equal characters and return the final string.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "removeAllAdjacentDuplicatesInStringIi",
+    "starter": "def removeAllAdjacentDuplicatesInStringIi(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-070",
+    "title": "Accounts Merge",
+    "company_frequency": 50,
+    "company_counts": {
+      "Facebook": 34,
+      "Apple": 4,
+      "Google": 3,
+      "Twitter": 3,
+      "Amazon": 2,
+      "LinkedIn": 2,
+      "Pinterest": 2
+    },
+    "companies": [
+      "Facebook",
+      "Apple",
+      "Google",
+      "Twitter",
+      "Amazon",
+      "LinkedIn",
+      "Pinterest"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Merge account records connected by shared email, return sorted emails for each name, and sort owners by name.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "accountsMerge",
+    "starter": "def accountsMerge(nums):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-071",
+    "title": "Max Stack",
+    "company_frequency": 50,
+    "company_counts": {
+      "LinkedIn": 33,
+      "Amazon": 3,
+      "Facebook": 3,
+      "Microsoft": 3,
+      "VMware": 3,
+      "Yandex": 3,
+      "Lyft": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "VMware",
+      "Yandex",
+      "Lyft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Implement push(x), pop(), top(), peekMax(), and popMax(); popMax removes one occurrence of the maximum.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "maxStack",
+    "starter": "def maxStack(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-072",
+    "title": "Maximum Swap",
+    "company_frequency": 50,
+    "company_counts": {
+      "Facebook": 36,
+      "tiktok": 8,
+      "Amazon": 4,
+      "ByteDance": 2
+    },
+    "companies": [
+      "Facebook",
+      "tiktok",
+      "Amazon",
+      "ByteDance"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Swap at most one pair of decimal digits to produce the maximum possible integer.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "maximumSwap",
+    "starter": "def maximumSwap(nums):\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-073",
+    "title": "Exclusive Time of Functions",
+    "company_frequency": 49,
+    "company_counts": {
+      "Facebook": 33,
+      "LinkedIn": 8,
+      "Google": 3,
+      "Microsoft": 3,
+      "DoorDash": 2
+    },
+    "companies": [
+      "Facebook",
+      "LinkedIn",
+      "Google",
+      "Microsoft",
+      "DoorDash"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given start/end logs, return each function's execution time excluding nested function execution.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "exclusiveTimeOfFunctions",
+    "starter": "def exclusiveTimeOfFunctions(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-074",
+    "title": "Min Stack",
+    "company_frequency": 49,
+    "company_counts": {
+      "Amazon": 18,
+      "Microsoft": 10,
+      "Bloomberg": 7,
+      "Facebook": 4,
+      "Google": 3,
+      "Salesforce": 3,
+      "Adobe": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "Facebook",
+      "Google",
+      "Salesforce",
+      "Adobe",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Design & Stack",
+    "statement": "Implement push, pop, top, and getMin so getMin reports the minimum present value in constant time.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "minStack",
+    "starter": "def minStack(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-075",
+    "title": "String Compression",
+    "company_frequency": 49,
+    "company_counts": {
+      "Amazon": 8,
+      "Expedia": 8,
+      "Apple": 6,
+      "Goldman Sachs": 6,
+      "Microsoft": 6,
+      "Facebook": 5,
+      "Visa": 4,
+      "Redfin": 3,
+      "Yandex": 3
+    },
+    "companies": [
+      "Amazon",
+      "Expedia",
+      "Apple",
+      "Goldman Sachs",
+      "Microsoft",
+      "Facebook",
+      "Visa",
+      "Redfin",
+      "Yandex"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Encode maximal character runs as character followed by count; include the count even for length one.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "stringCompression",
+    "starter": "def stringCompression(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-076",
+    "title": "Implement Trie",
+    "company_frequency": 48,
+    "company_counts": {
+      "Amazon": 15,
+      "Google": 9,
+      "Twitter": 6,
+      "Microsoft": 5,
+      "Snapchat": 4,
+      "Apple": 3,
+      "ByteDance": 2,
+      "Facebook": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Twitter",
+      "Microsoft",
+      "Snapchat",
+      "Apple",
+      "ByteDance",
+      "Facebook",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Support insert(word), search(word), and startsWith(prefix), returning booleans or no result for insert.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "implementTrie",
+    "starter": "def implementTrie(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-077",
+    "title": "Nested List Weight Sum II",
+    "company_frequency": 48,
+    "company_counts": {
+      "LinkedIn": 48
+    },
+    "companies": [
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "statement": "Weight integers by depth from maxDepth downward: deepest integers receive 1, each shallower level adds 1.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "nestedListWeightSumIi",
+    "starter": "def nestedListWeightSumIi(head):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": [
+          5
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "expected": [
+          -1,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-078",
+    "title": "Reverse Linked List",
+    "company_frequency": 46,
+    "company_counts": {
+      "Amazon": 12,
+      "Microsoft": 10,
+      "Apple": 6,
+      "Bloomberg": 4,
+      "Facebook": 4,
+      "Google": 3,
+      "Yandex": 3,
+      "Intuit": 2,
+      "Nvidia": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Apple",
+      "Bloomberg",
+      "Facebook",
+      "Google",
+      "Yandex",
+      "Intuit",
+      "Nvidia"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Linked Lists",
+    "statement": "Reverse the order of values and return the resulting list.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "reverseLinkedList",
+    "starter": "def reverseLinkedList(head):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "expected": [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": [
+          7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-079",
+    "title": "Sudoku Solver",
+    "company_frequency": 46,
+    "company_counts": {
+      "Amazon": 7,
+      "Apple": 6,
+      "Google": 5,
+      "Microsoft": 5,
+      "DoorDash": 4,
+      "Intuit": 4,
+      "Adobe": 3,
+      "Uber": 3,
+      "tiktok": 3,
+      "Facebook": 2,
+      "Nutanix": 2,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Google",
+      "Microsoft",
+      "DoorDash",
+      "Intuit",
+      "Adobe",
+      "Uber",
+      "tiktok",
+      "Facebook",
+      "Nutanix",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Simulation",
+    "statement": "Fill every '.' in board with 1-9 so each row, column, and 3x3 box has unique digits; return the solved board.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "sudokuSolver",
+    "starter": "def sudokuSolver(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-080",
+    "title": "Design Hit Counter",
+    "company_frequency": 45,
+    "company_counts": {
+      "Amazon": 9,
+      "Databricks": 9,
+      "Microsoft": 8,
+      "Twitter": 7,
+      "Affirm": 6,
+      "Apple": 2,
+      "Google": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Amazon",
+      "Databricks",
+      "Microsoft",
+      "Twitter",
+      "Affirm",
+      "Apple",
+      "Google",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Record a hit at timestamp and return hitCount(timestamp), counting the inclusive preceding 300 seconds.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "designHitCounter",
+    "starter": "def designHitCounter(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-081",
+    "title": "Logger Rate Limiter",
+    "company_frequency": 45,
+    "company_counts": {
+      "Google": 22,
+      "Atlassian": 10,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Netflix": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Google",
+      "Atlassian",
+      "Microsoft",
+      "Amazon",
+      "Netflix",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Allow a message once when it first appears or when at least 10 seconds have passed since its last allowed time.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "loggerRateLimiter",
+    "starter": "def loggerRateLimiter(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-082",
+    "title": "Sign of the Product of an Array",
+    "company_frequency": 45,
+    "company_counts": {
+      "Microsoft": 45
+    },
+    "companies": [
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Arrays & Searching",
+    "statement": "Return 1 if the product is positive, -1 if negative, and 0 if zero occurs.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "signOfTheProductOfAnArray",
+    "starter": "def signOfTheProductOfAnArray(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-083",
+    "title": "Walls and Gates",
+    "company_frequency": 45,
+    "company_counts": {
+      "Facebook": 15,
+      "DoorDash": 11,
+      "Google": 5,
+      "tiktok": 5,
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Facebook",
+      "DoorDash",
+      "Google",
+      "tiktok",
+      "Amazon",
+      "Microsoft",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "statement": "Replace INF grid cells with their distance to the nearest gate in four directions; gates remain 0 and walls remain -1.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "wallsAndGates",
+    "starter": "def wallsAndGates(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-084",
+    "title": "Remove All Adjacent Duplicates In String",
+    "company_frequency": 44,
+    "company_counts": {
+      "Facebook": 40,
+      "Amazon": 4
+    },
+    "companies": [
+      "Facebook",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Repeatedly remove adjacent equal pairs and return the final string.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "removeAllAdjacentDuplicatesInString",
+    "starter": "def removeAllAdjacentDuplicatesInString(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-085",
+    "title": "Design Tic-Tac-Toe",
+    "company_frequency": 43,
+    "company_counts": {
+      "Amazon": 15,
+      "Facebook": 15,
+      "Microsoft": 7,
+      "Google": 4,
+      "Adobe": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Google",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Apply [row,column,player] moves to an n x n board and return the winning player after a move, or 0.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "designTicTacToe",
+    "starter": "def designTicTacToe(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-086",
+    "title": "Snapshot Array",
+    "company_frequency": 43,
+    "company_counts": {
+      "Google": 36,
+      "Rubrik": 5,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Google",
+      "Rubrik",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Support set(index,value), snap(), and get(index,snapId) for a length n array.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "snapshotArray",
+    "starter": "def snapshotArray(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-087",
+    "title": "Can Place Flowers",
+    "company_frequency": 42,
+    "company_counts": {
+      "LinkedIn": 21,
+      "Facebook": 13,
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Yahoo": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Arrays & Searching",
+    "statement": "Return true if n flowers can be placed in 0-cells so no two flowers occupy adjacent cells.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "canPlaceFlowers",
+    "starter": "def canPlaceFlowers(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-088",
+    "title": "Multiply Strings",
+    "company_frequency": 42,
+    "company_counts": {
+      "Facebook": 14,
+      "Microsoft": 12,
+      "Amazon": 5,
+      "Google": 5,
+      "Two Sigma": 4,
+      "Adobe": 2
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "Two Sigma",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "Return the decimal string product of non-negative integer strings num1 and num2.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "multiplyStrings",
+    "starter": "def multiplyStrings(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "hello"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": "A1"
+      },
+      {
+        "args": [
+          "practice"
+        ],
+        "expected": "practice"
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-089",
+    "title": "Find the Duplicate Number",
+    "company_frequency": 41,
+    "company_counts": {
+      "Amazon": 16,
+      "Microsoft": 11,
+      "Facebook": 4,
+      "Apple": 3,
+      "Uber": 3,
+      "Google": 2,
+      "Qualcomm": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Facebook",
+      "Apple",
+      "Uber",
+      "Google",
+      "Qualcomm"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "statement": "nums contains n+1 values selected from 1..n. Return the one repeated value.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findTheDuplicateNumber",
+    "starter": "def findTheDuplicateNumber(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-090",
+    "title": "Find Winner on a Tic Tac Toe Game",
+    "company_frequency": 41,
+    "company_counts": {
+      "Amazon": 14,
+      "Google": 11,
+      "Microsoft": 10,
+      "Facebook": 4,
+      "Tesla": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Facebook",
+      "Tesla"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Simulation",
+    "statement": "Given A then B moves [row,column], return \"A\", \"B\", \"Draw\", or \"Pending\" for the final state.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findWinnerOnATicTacToeGame",
+    "starter": "def findWinnerOnATicTacToeGame(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-091",
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "company_frequency": 40,
+    "company_counts": {
+      "Facebook": 18,
+      "Amazon": 6,
+      "Google": 4,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "ByteDance": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Adobe",
+      "Bloomberg",
+      "ByteDance",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return the kth smallest value in an n x n matrix whose rows and columns are ascending.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "kthSmallestElementInASortedMatrix",
+    "starter": "def kthSmallestElementInASortedMatrix(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-092",
+    "title": "Max Consecutive Ones III",
+    "company_frequency": 40,
+    "company_counts": {
+      "Facebook": 26,
+      "Google": 3,
+      "Microsoft": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Bloomberg": 2,
+      "ByteDance": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Apple",
+      "Bloomberg",
+      "ByteDance"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Return the longest number of consecutive 1-cells obtainable by flipping at most k zeros.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "maxConsecutiveOnesIii",
+    "starter": "def maxConsecutiveOnesIii(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-093",
+    "title": "Shortest Distance from All Buildings",
+    "company_frequency": 40,
+    "company_counts": {
+      "Facebook": 22,
+      "Microsoft": 7,
+      "Google": 6,
+      "DoorDash": 5
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Google",
+      "DoorDash"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Arrays & Searching",
+    "statement": "Return the minimum 4-direction distance sum to all buildings from a 0-cell, or -1 if none exists.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "shortestDistanceFromAllBuildings",
+    "starter": "def shortestDistanceFromAllBuildings(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-094",
+    "title": "Find Pivot Index",
+    "company_frequency": 39,
+    "company_counts": {
+      "Facebook": 14,
+      "Goldman Sachs": 9,
+      "Amazon": 3,
+      "Apple": 3,
+      "Adobe": 2,
+      "Cisco": 2,
+      "Expedia": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Goldman Sachs",
+      "Amazon",
+      "Apple",
+      "Adobe",
+      "Cisco",
+      "Expedia",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Easy",
+    "topic": "Arrays & Searching",
+    "statement": "Return the earliest index whose left sum equals its right sum, or -1 if no pivot exists.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findPivotIndex",
+    "starter": "def findPivotIndex(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-095",
+    "title": "Game of Life",
+    "company_frequency": 39,
+    "company_counts": {
+      "Opendoor": 10,
+      "Amazon": 6,
+      "Dropbox": 5,
+      "Adobe": 4,
+      "Bloomberg": 4,
+      "Google": 3,
+      "Microsoft": 3,
+      "Apple": 2,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Opendoor",
+      "Amazon",
+      "Dropbox",
+      "Adobe",
+      "Bloomberg",
+      "Google",
+      "Microsoft",
+      "Apple",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Simulation",
+    "statement": "Apply one simultaneous Conway update to a 0/1 board: 2 or 3 neighbors sustains 1, 3 births 1, otherwise 0.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "gameOfLife",
+    "starter": "def gameOfLife(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-096",
+    "title": "Design In-Memory File System",
+    "company_frequency": 38,
+    "company_counts": {
+      "Amazon": 16,
+      "Microsoft": 10,
+      "DoorDash": 4,
+      "Google": 3,
+      "Salesforce": 3,
+      "Goldman Sachs": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "DoorDash",
+      "Google",
+      "Salesforce",
+      "Goldman Sachs"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Design & Stack",
+    "statement": "Execute ls, mkdir, addContentToFile, and readContentFromFile operations on a virtual hierarchy.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "designInMemoryFileSystem",
+    "starter": "def designInMemoryFileSystem(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-097",
+    "title": "Find K Closest Elements",
+    "company_frequency": 38,
+    "company_counts": {
+      "Facebook": 21,
+      "Google": 4,
+      "tiktok": 4,
+      "Amazon": 3,
+      "Bloomberg": 2,
+      "Oracle": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "tiktok",
+      "Amazon",
+      "Bloomberg",
+      "Oracle",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Arrays & Searching",
+    "statement": "Given sorted nums, k, and x, return k values closest to x, with the final list sorted ascending.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "findKClosestElements",
+    "starter": "def findKClosestElements(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-098",
+    "title": "Remove Invalid Parentheses",
+    "company_frequency": 38,
+    "company_counts": {
+      "Facebook": 36,
+      "Amazon": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Hard",
+    "topic": "Design & Stack",
+    "statement": "Remove the minimum number of '(' or ')' characters and return every distinct valid remaining string.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "removeInvalidParentheses",
+    "starter": "def removeInvalidParentheses(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-099",
+    "title": "Sum Root to Leaf Numbers",
+    "company_frequency": 38,
+    "company_counts": {
+      "Facebook": 31,
+      "Microsoft": 4,
+      "Amazon": 3
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "statement": "Sum base-10 numbers formed by digits on every root-to-leaf path of serialized [value,left,right].",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "sumRootToLeafNumbers",
+    "starter": "def sumRootToLeafNumbers(root):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            [
+              3,
+              [],
+              []
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          [
+            3,
+            [],
+            []
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            5,
+            [],
+            []
+          ]
+        ],
+        "expected": [
+          5,
+          [],
+          []
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            [
+              2,
+              [],
+              []
+            ],
+            []
+          ]
+        ],
+        "expected": [
+          1,
+          [
+            2,
+            [],
+            []
+          ],
+          []
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cp500-p1-100",
+    "title": "Unique Paths II",
+    "company_frequency": 38,
+    "company_counts": {
+      "Cruise Automation": 9,
+      "Facebook": 8,
+      "Amazon": 7,
+      "Qualtrics": 4,
+      "Cisco": 3,
+      "Google": 3,
+      "Microsoft": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Cruise Automation",
+      "Facebook",
+      "Amazon",
+      "Qualtrics",
+      "Cisco",
+      "Google",
+      "Microsoft",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "difficulty": "Medium",
+    "topic": "Simulation",
+    "statement": "Count down/right paths in a grid to bottom-right. A 1 is blocked; the start and end must be open.",
+    "examples": [
+      {
+        "input": "The first visible test",
+        "output": "The expected value shown by the test runner"
+      },
+      {
+        "input": "A minimal or empty valid input",
+        "output": "The edge-case result shown by the test runner"
+      }
+    ],
+    "function": "uniquePathsIi",
+    "starter": "def uniquePathsIi(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2,
+            0,
+            -1
+          ]
+        ],
+        "expected": [
+          -2,
+          -1,
+          0
+        ]
+      }
+    ]
+  }
+]

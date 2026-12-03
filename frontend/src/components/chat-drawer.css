@@ -1,0 +1,118 @@
+/* The AI drawer opens as a right-side panel, without pushing the page downward. */
+.app-body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.app-body > .content {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-drawer {
+  position: sticky;
+  top: 16px;
+  align-self: flex-start;
+  z-index: 31;
+  flex: 0 0 clamp(340px, 28vw, 420px);
+  width: clamp(340px, 28vw, 420px);
+  height: calc(100vh - 116px);
+  max-height: calc(100vh - 32px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 20px;
+  margin: 24px 28px 24px 0;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 22px;
+  background: rgba(8, 8, 10, 0.94);
+  backdrop-filter: blur(24px);
+}
+
+.chat-drawer .chat-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chat-drawer .chat-form .input {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-drawer .chat-form .btn {
+  flex: none;
+}
+
+.chat-drawer .chat-list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.chat-history {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  max-height: 116px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+.chat-history-item { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: rgba(255,255,255,0.025); }
+.chat-history-item.on { border-color: rgba(125, 211, 252, 0.48); background: rgba(125, 211, 252, 0.08); }
+.chat-history-title { min-width: 0; flex: 1; border: 0; background: transparent; color: var(--fg); padding: 7px 10px; text-align: left; font: inherit; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+.chat-history-delete { border: 0; border-left: 1px solid var(--line); background: transparent; color: var(--muted); width: 31px; height: 30px; font-size: 18px; line-height: 1; cursor: pointer; }
+.chat-history-delete:hover { color: #fecaca; background: rgba(248,113,113,0.12); }
+
+.chat-drawer .bubble {
+  max-width: 88%;
+  padding: 10px 13px;
+  border-radius: 14px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.chat-drawer .bubble.assistant {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e4e4e7;
+}
+
+.chat-drawer .bubble.user {
+  align-self: flex-end;
+  background: rgba(125, 211, 252, 0.16);
+  color: #e0f2fe;
+}
+
+/* On smaller screens there isn't room for two columns, so the drawer opens as a right overlay instead. */
+@media (max-width: 1120px) {
+  .chat-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    height: auto;
+    max-height: none;
+    flex: none;
+    width: min(440px, 100vw);
+    margin: 0;
+    border-radius: 22px 0 0 22px;
+    z-index: 40;
+  }
+}
+
+@media (max-width: 560px) {
+  .chat-drawer {
+    width: 100vw;
+    border-radius: 0;
+  }
+}

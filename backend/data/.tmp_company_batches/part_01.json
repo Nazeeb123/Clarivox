@@ -1,0 +1,1335 @@
+[
+  {
+    "title": "LRU Cache",
+    "frequency": 368,
+    "companies": {
+      "Amazon": 117,
+      "Facebook": 60,
+      "Microsoft": 52,
+      "Apple": 20,
+      "Bloomberg": 19,
+      "Oracle": 13,
+      "Salesforce": 10,
+      "Google": 9,
+      "Intuit": 8,
+      "Twilio": 7,
+      "Goldman Sachs": 6,
+      "tiktok": 6,
+      "ByteDance": 5,
+      "LinkedIn": 5,
+      "Adobe": 4,
+      "Walmart Global Tech": 4,
+      "Nvidia": 3,
+      "Snapchat": 3,
+      "Yahoo": 3,
+      "Docusign": 2,
+      "GoDaddy": 2,
+      "Morgan Stanley": 2,
+      "Paypal": 2,
+      "Shopee": 2,
+      "Uber": 2,
+      "VMware": 2
+    }
+  },
+  {
+    "title": "Minimum Remove to Make Valid Parentheses",
+    "frequency": 306,
+    "companies": {
+      "Facebook": 282,
+      "Bloomberg": 8,
+      "Amazon": 6,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Google": 2,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "frequency": 245,
+    "companies": {
+      "Facebook": 180,
+      "Amazon": 25,
+      "LinkedIn": 11,
+      "Microsoft": 10,
+      "Google": 8,
+      "Karat": 3,
+      "Oracle": 3,
+      "Sumologic": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Pow(x, n)",
+    "frequency": 207,
+    "companies": {
+      "Facebook": 162,
+      "Amazon": 9,
+      "Bloomberg": 8,
+      "LinkedIn": 7,
+      "Apple": 5,
+      "Google": 5,
+      "Microsoft": 5,
+      "Adobe": 3,
+      "Yahoo": 3
+    }
+  },
+  {
+    "title": "Random Pick with Weight",
+    "frequency": 205,
+    "companies": {
+      "Facebook": 140,
+      "Google": 27,
+      "Uber": 13,
+      "Amazon": 11,
+      "LinkedIn": 8,
+      "Apple": 2,
+      "Microsoft": 2,
+      "Twitter": 2
+    }
+  },
+  {
+    "title": "Binary Tree Vertical Order Traversal",
+    "frequency": 203,
+    "companies": {
+      "Facebook": 188,
+      "Bloomberg": 8,
+      "Amazon": 4,
+      "Microsoft": 3
+    }
+  },
+  {
+    "title": "K Closest Points to Origin",
+    "frequency": 194,
+    "companies": {
+      "Facebook": 127,
+      "Amazon": 49,
+      "Microsoft": 6,
+      "Asana": 5,
+      "Google": 3,
+      "LinkedIn": 2,
+      "Sumologic": 2
+    }
+  },
+  {
+    "title": "Merge k Sorted Lists",
+    "frequency": 179,
+    "companies": {
+      "Facebook": 59,
+      "Amazon": 47,
+      "Microsoft": 17,
+      "Apple": 8,
+      "ByteDance": 8,
+      "Google": 8,
+      "Adobe": 4,
+      "VMware": 4,
+      "Indeed": 3,
+      "LinkedIn": 3,
+      "Oracle": 3,
+      "Yandex": 3,
+      "Bloomberg": 2,
+      "Shopee": 2,
+      "Sprinklr": 2,
+      "TuSimple": 2,
+      "Walmart Global Tech": 2,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "3Sum",
+    "frequency": 178,
+    "companies": {
+      "Amazon": 44,
+      "Facebook": 28,
+      "Microsoft": 20,
+      "Apple": 10,
+      "Adobe": 9,
+      "Google": 8,
+      "Walmart Global Tech": 7,
+      "Bloomberg": 6,
+      "Uber": 6,
+      "Qualtrics": 5,
+      "Yahoo": 5,
+      "Goldman Sachs": 4,
+      "tiktok": 4,
+      "ByteDance": 3,
+      "Morgan Stanley": 3,
+      "Salesforce": 3,
+      "VMware": 3,
+      "American Express": 2,
+      "Cisco": 2,
+      "Infosys": 2,
+      "Oracle": 2,
+      "Tesla": 2
+    }
+  },
+  {
+    "title": "Lowest Common Ancestor of a Binary Tree III",
+    "frequency": 176,
+    "companies": {
+      "Facebook": 156,
+      "LinkedIn": 5,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Google": 3,
+      "Spotify": 2,
+      "Sumologic": 2
+    }
+  },
+  {
+    "title": "Basic Calculator II",
+    "frequency": 160,
+    "companies": {
+      "Facebook": 118,
+      "Amazon": 13,
+      "Microsoft": 11,
+      "ByteDance": 4,
+      "Oracle": 3,
+      "Snapchat": 3,
+      "Apple": 2,
+      "Tesla": 2,
+      "Uber": 2,
+      "Yahoo": 2
+    }
+  },
+  {
+    "title": "Meeting Rooms II",
+    "frequency": 157,
+    "companies": {
+      "Amazon": 48,
+      "Facebook": 33,
+      "Google": 22,
+      "Bloomberg": 20,
+      "Microsoft": 14,
+      "Oracle": 13,
+      "Visa": 3,
+      "Snapchat": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Range Sum of BST",
+    "frequency": 156,
+    "companies": {
+      "Facebook": 149,
+      "Amazon": 4,
+      "Apple": 3
+    }
+  },
+  {
+    "title": "Median of Two Sorted Arrays",
+    "frequency": 145,
+    "companies": {
+      "Amazon": 40,
+      "Adobe": 19,
+      "Goldman Sachs": 18,
+      "Apple": 15,
+      "Microsoft": 15,
+      "Google": 14,
+      "Facebook": 7,
+      "ServiceNow": 4,
+      "Paypal": 3,
+      "Bloomberg": 2,
+      "LinkedIn": 2,
+      "VMware": 2,
+      "Walmart Global Tech": 2,
+      "Yandex": 2
+    }
+  },
+  {
+    "title": "Nested List Weight Sum",
+    "frequency": 138,
+    "companies": {
+      "Facebook": 100,
+      "LinkedIn": 34,
+      "Amazon": 4
+    }
+  },
+  {
+    "title": "Binary Tree Right Side View",
+    "frequency": 137,
+    "companies": {
+      "Facebook": 108,
+      "Amazon": 10,
+      "Bloomberg": 4,
+      "Qualtrics": 4,
+      "Oracle": 3,
+      "Apple": 2,
+      "DoorDash": 2,
+      "Microsoft": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Dot Product of Two Sparse Vectors",
+    "frequency": 131,
+    "companies": {
+      "Facebook": 121,
+      "Google": 4,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Merge Sorted Array",
+    "frequency": 131,
+    "companies": {
+      "Facebook": 89,
+      "Microsoft": 10,
+      "Apple": 8,
+      "Amazon": 5,
+      "LinkedIn": 5,
+      "Bloomberg": 4,
+      "Shopee": 4,
+      "Indeed": 2,
+      "Oracle": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Word Search II",
+    "frequency": 119,
+    "companies": {
+      "Uber": 36,
+      "Amazon": 31,
+      "Cisco": 16,
+      "Microsoft": 7,
+      "Facebook": 5,
+      "Google": 5,
+      "Karat": 5,
+      "Snapchat": 5,
+      "Twitter": 5,
+      "Apple": 4
+    }
+  },
+  {
+    "title": "Valid Word Abbreviation",
+    "frequency": 117,
+    "companies": {
+      "Facebook": 114,
+      "Google": 3
+    }
+  },
+  {
+    "title": "Insert Delete GetRandom O(1)",
+    "frequency": 116,
+    "companies": {
+      "Bloomberg": 23,
+      "Facebook": 23,
+      "Amazon": 17,
+      "LinkedIn": 15,
+      "Microsoft": 12,
+      "Affirm": 10,
+      "Uber": 7,
+      "Twitter": 5,
+      "Google": 4
+    }
+  },
+  {
+    "title": "Find Peak Element",
+    "frequency": 115,
+    "companies": {
+      "Facebook": 82,
+      "Amazon": 8,
+      "Google": 7,
+      "Uber": 5,
+      "Snapchat": 4,
+      "HRT": 3,
+      "Apple": 2,
+      "Microsoft": 2,
+      "Roblox": 2
+    }
+  },
+  {
+    "title": "Minimum Add to Make Parentheses Valid",
+    "frequency": 108,
+    "companies": {
+      "Facebook": 100,
+      "Amazon": 3,
+      "Microsoft": 3,
+      "Twitter": 2
+    }
+  },
+  {
+    "title": "Vertical Order Traversal of a Binary Tree",
+    "frequency": 107,
+    "companies": {
+      "Facebook": 82,
+      "Amazon": 10,
+      "Bloomberg": 7,
+      "Microsoft": 6,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Course Schedule II",
+    "frequency": 104,
+    "companies": {
+      "Amazon": 34,
+      "Google": 11,
+      "Microsoft": 10,
+      "Robinhood": 7,
+      "Apple": 5,
+      "Facebook": 5,
+      "Roblox": 5,
+      "Twilio": 5,
+      "Karat": 4,
+      "VMware": 4,
+      "Wayfair": 4,
+      "ByteDance": 3,
+      "Salesforce": 3,
+      "Uber": 2,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "Copy List with Random Pointer",
+    "frequency": 103,
+    "companies": {
+      "Facebook": 64,
+      "Amazon": 19,
+      "Microsoft": 12,
+      "Bloomberg": 3,
+      "Google": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Shortest Path in Binary Matrix",
+    "frequency": 103,
+    "companies": {
+      "Facebook": 76,
+      "Amazon": 9,
+      "Microsoft": 8,
+      "Google": 5,
+      "Snapchat": 3,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Add Strings",
+    "frequency": 100,
+    "companies": {
+      "Facebook": 54,
+      "Wayfair": 20,
+      "Microsoft": 9,
+      "Google": 5,
+      "Oracle": 4,
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Find Leaves of Binary Tree",
+    "frequency": 96,
+    "companies": {
+      "Google": 75,
+      "LinkedIn": 13,
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Facebook": 2
+    }
+  },
+  {
+    "title": "Binary Tree Maximum Path Sum",
+    "frequency": 94,
+    "companies": {
+      "DoorDash": 18,
+      "Amazon": 17,
+      "Facebook": 16,
+      "Microsoft": 7,
+      "ByteDance": 6,
+      "Google": 6,
+      "tiktok": 6,
+      "Oracle": 3,
+      "Snapchat": 3,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Sprinklr": 2,
+      "TuSimple": 2,
+      "Twilio": 2,
+      "Twitter": 2
+    }
+  },
+  {
+    "title": "Word Ladder",
+    "frequency": 90,
+    "companies": {
+      "Amazon": 41,
+      "Facebook": 13,
+      "LinkedIn": 7,
+      "Microsoft": 6,
+      "Qualtrics": 6,
+      "Apple": 5,
+      "Adobe": 4,
+      "Lyft": 4,
+      "Snapchat": 4
+    }
+  },
+  {
+    "title": "Serialize and Deserialize Binary Tree",
+    "frequency": 84,
+    "companies": {
+      "Amazon": 21,
+      "Microsoft": 20,
+      "LinkedIn": 18,
+      "DoorDash": 7,
+      "Nvidia": 4,
+      "Uber": 4,
+      "tiktok": 4,
+      "Google": 3,
+      "Oracle": 3
+    }
+  },
+  {
+    "title": "Search Suggestions System",
+    "frequency": 81,
+    "companies": {
+      "Amazon": 68,
+      "Facebook": 3,
+      "Google": 3,
+      "Oracle": 3,
+      "Adobe": 2,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "String to Integer (atoi)",
+    "frequency": 80,
+    "companies": {
+      "Facebook": 32,
+      "Microsoft": 16,
+      "Amazon": 9,
+      "Google": 6,
+      "Bloomberg": 5,
+      "Adobe": 4,
+      "Goldman Sachs": 3,
+      "Redfin": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Subdomain Visit Count",
+    "frequency": 78,
+    "companies": {
+      "Karat": 40,
+      "Indeed": 25,
+      "Wayfair": 9,
+      "Intuit": 2,
+      "Walmart Global Tech": 2
+    }
+  },
+  {
+    "title": "Text Justification",
+    "frequency": 77,
+    "companies": {
+      "Google": 24,
+      "LinkedIn": 18,
+      "Karat": 10,
+      "Uber": 6,
+      "Facebook": 4,
+      "Apple": 3,
+      "Indeed": 3,
+      "Reddit": 3,
+      "Square": 3,
+      "Twilio": 3
+    }
+  },
+  {
+    "title": "Binary Tree Zigzag Level Order Traversal",
+    "frequency": 75,
+    "companies": {
+      "Amazon": 28,
+      "Facebook": 18,
+      "Microsoft": 13,
+      "Bloomberg": 5,
+      "Google": 3,
+      "Adobe": 2,
+      "Apple": 2,
+      "LinkedIn": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "First Unique Character in a String",
+    "frequency": 74,
+    "companies": {
+      "Amazon": 30,
+      "Bloomberg": 13,
+      "Apple": 6,
+      "Microsoft": 6,
+      "Oracle": 5,
+      "Facebook": 4,
+      "Goldman Sachs": 4,
+      "Qualtrics": 3,
+      "Yahoo": 3
+    }
+  },
+  {
+    "title": "Minimum Window Substring",
+    "frequency": 74,
+    "companies": {
+      "Facebook": 20,
+      "Amazon": 11,
+      "LinkedIn": 10,
+      "Lyft": 9,
+      "Microsoft": 7,
+      "Airbnb": 6,
+      "Apple": 4,
+      "Adobe": 3,
+      "Oracle": 2,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Binary Search Tree Iterator",
+    "frequency": 72,
+    "companies": {
+      "Facebook": 50,
+      "Microsoft": 9,
+      "Amazon": 4,
+      "Bloomberg": 4,
+      "Salesforce": 3,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Continuous Subarray Sum",
+    "frequency": 72,
+    "companies": {
+      "Facebook": 56,
+      "Amazon": 5,
+      "ByteDance": 3,
+      "Apple": 2,
+      "Google": 2,
+      "Walmart Global Tech": 2,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "Shortest Word Distance II",
+    "frequency": 71,
+    "companies": {
+      "LinkedIn": 71
+    }
+  },
+  {
+    "title": "Max Area of Island",
+    "frequency": 70,
+    "companies": {
+      "Amazon": 19,
+      "Facebook": 18,
+      "Microsoft": 10,
+      "Google": 9,
+      "Qualtrics": 4,
+      "Apple": 3,
+      "LinkedIn": 3,
+      "Dropbox": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "Custom Sort String",
+    "frequency": 69,
+    "companies": {
+      "Facebook": 67,
+      "tiktok": 2
+    }
+  },
+  {
+    "title": "Reconstruct Original Digits from English",
+    "frequency": 69,
+    "companies": {
+      "JPMorgan": 69
+    }
+  },
+  {
+    "title": "Moving Average from Data Stream",
+    "frequency": 67,
+    "companies": {
+      "Facebook": 43,
+      "Spotify": 16,
+      "Amazon": 4,
+      "Google": 4
+    }
+  },
+  {
+    "title": "Design Underground System",
+    "frequency": 64,
+    "companies": {
+      "Bloomberg": 64
+    }
+  },
+  {
+    "title": "Clone Graph",
+    "frequency": 63,
+    "companies": {
+      "Facebook": 38,
+      "Amazon": 8,
+      "Bloomberg": 6,
+      "Google": 5,
+      "Microsoft": 4,
+      "Pinterest": 2
+    }
+  },
+  {
+    "title": "Valid Number",
+    "frequency": 63,
+    "companies": {
+      "Facebook": 53,
+      "LinkedIn": 10
+    }
+  },
+  {
+    "title": "Alien Dictionary",
+    "frequency": 61,
+    "companies": {
+      "Facebook": 16,
+      "Airbnb": 14,
+      "Amazon": 10,
+      "Google": 7,
+      "Bloomberg": 4,
+      "Microsoft": 3,
+      "Uber": 3,
+      "Pinterest": 2,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Top K Frequent Words",
+    "frequency": 61,
+    "companies": {
+      "Uber": 17,
+      "Amazon": 12,
+      "Microsoft": 8,
+      "Google": 7,
+      "Bloomberg": 4,
+      "Facebook": 4,
+      "Yahoo": 4,
+      "Apple": 3,
+      "Two Sigma": 2
+    }
+  },
+  {
+    "title": "Integer to English Words",
+    "frequency": 60,
+    "companies": {
+      "Facebook": 20,
+      "Amazon": 19,
+      "Microsoft": 7,
+      "DoorDash": 4,
+      "Expedia": 3,
+      "Salesforce": 3,
+      "Apple": 2,
+      "Booking.com": 2
+    }
+  },
+  {
+    "title": "Regular Expression Matching",
+    "frequency": 60,
+    "companies": {
+      "Facebook": 19,
+      "Microsoft": 11,
+      "Google": 9,
+      "Amazon": 8,
+      "Nvidia": 4,
+      "Bloomberg": 3,
+      "Adobe": 2,
+      "Apple": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "First Missing Positive",
+    "frequency": 59,
+    "companies": {
+      "Amazon": 20,
+      "Microsoft": 16,
+      "Adobe": 8,
+      "Google": 5,
+      "Facebook": 4,
+      "Databricks": 2,
+      "Grab": 2,
+      "Walmart Global Tech": 2
+    }
+  },
+  {
+    "title": "Maximum Product Subarray",
+    "frequency": 59,
+    "companies": {
+      "LinkedIn": 29,
+      "Amazon": 17,
+      "Bloomberg": 3,
+      "Infosys": 3,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Word Break II",
+    "frequency": 57,
+    "companies": {
+      "Facebook": 22,
+      "Amazon": 11,
+      "Bloomberg": 7,
+      "Adobe": 4,
+      "Apple": 4,
+      "Google": 3,
+      "Microsoft": 3,
+      "Snapchat": 3
+    }
+  },
+  {
+    "title": "Analyze User Website Visit Pattern",
+    "frequency": 56,
+    "companies": {
+      "Amazon": 50,
+      "Spotify": 6
+    }
+  },
+  {
+    "title": "Diagonal Traverse",
+    "frequency": 56,
+    "companies": {
+      "Facebook": 48,
+      "Microsoft": 6,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Evaluate Division",
+    "frequency": 56,
+    "companies": {
+      "Uber": 14,
+      "Amazon": 10,
+      "Facebook": 8,
+      "Google": 8,
+      "Snapchat": 5,
+      "tiktok": 4,
+      "Adobe": 3,
+      "BlackRock": 2,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "3Sum Closest",
+    "frequency": 55,
+    "companies": {
+      "Facebook": 25,
+      "Amazon": 15,
+      "Adobe": 4,
+      "Apple": 3,
+      "Google": 3,
+      "Microsoft": 3,
+      "Goldman Sachs": 2
+    }
+  },
+  {
+    "title": "First Bad Version",
+    "frequency": 55,
+    "companies": {
+      "Google": 19,
+      "Amazon": 12,
+      "Facebook": 7,
+      "Microsoft": 6,
+      "Apple": 5,
+      "Adobe": 4,
+      "Cisco": 2
+    }
+  },
+  {
+    "title": "Reverse Nodes in k-Group",
+    "frequency": 55,
+    "companies": {
+      "Amazon": 14,
+      "Capital One": 13,
+      "Microsoft": 13,
+      "Facebook": 5,
+      "Bloomberg": 2,
+      "ByteDance": 2,
+      "Google": 2,
+      "Yahoo": 2,
+      "Zoom": 2
+    }
+  },
+  {
+    "title": "Squares of a Sorted Array",
+    "frequency": 54,
+    "companies": {
+      "Facebook": 29,
+      "Amazon": 13,
+      "Google": 5,
+      "Microsoft": 5,
+      "Paypal": 2
+    }
+  },
+  {
+    "title": "Valid Sudoku",
+    "frequency": 54,
+    "companies": {
+      "Amazon": 19,
+      "Microsoft": 8,
+      "Cruise Automation": 5,
+      "Uber": 5,
+      "Apple": 4,
+      "Facebook": 4,
+      "Karat": 3,
+      "Nvidia": 3,
+      "Wayfair": 3
+    }
+  },
+  {
+    "title": "Asteroid Collision",
+    "frequency": 53,
+    "companies": {
+      "Amazon": 14,
+      "Facebook": 10,
+      "DoorDash": 7,
+      "tiktok": 5,
+      "Lyft": 4,
+      "Microsoft": 4,
+      "Goldman Sachs": 3,
+      "Hotstar": 3,
+      "Oracle": 3
+    }
+  },
+  {
+    "title": "Find All Anagrams in a String",
+    "frequency": 53,
+    "companies": {
+      "Amazon": 15,
+      "Microsoft": 11,
+      "Facebook": 5,
+      "Adobe": 4,
+      "Apple": 4,
+      "Bloomberg": 3,
+      "Oracle": 3,
+      "Uber": 3,
+      "Yahoo": 3,
+      "Google": 2
+    }
+  },
+  {
+    "title": "Search a 2D Matrix",
+    "frequency": 53,
+    "companies": {
+      "Facebook": 14,
+      "Amazon": 12,
+      "Microsoft": 7,
+      "Bloomberg": 5,
+      "Apple": 4,
+      "Adobe": 3,
+      "Goldman Sachs": 2,
+      "Nvidia": 2,
+      "Oracle": 2,
+      "Salesforce": 2
+    }
+  },
+  {
+    "title": "Basic Calculator",
+    "frequency": 52,
+    "companies": {
+      "Google": 12,
+      "Facebook": 10,
+      "Amazon": 7,
+      "DoorDash": 6,
+      "Microsoft": 5,
+      "Uber": 5,
+      "ByteDance": 3,
+      "Adobe": 2,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Remove All Adjacent Duplicates in String II",
+    "frequency": 52,
+    "companies": {
+      "Bloomberg": 26,
+      "Amazon": 8,
+      "Facebook": 7,
+      "Apple": 3,
+      "Goldman Sachs": 2,
+      "Microsoft": 2,
+      "Spotify": 2,
+      "Visa": 2
+    }
+  },
+  {
+    "title": "Accounts Merge",
+    "frequency": 50,
+    "companies": {
+      "Facebook": 34,
+      "Apple": 4,
+      "Google": 3,
+      "Twitter": 3,
+      "Amazon": 2,
+      "LinkedIn": 2,
+      "Pinterest": 2
+    }
+  },
+  {
+    "title": "Max Stack",
+    "frequency": 50,
+    "companies": {
+      "LinkedIn": 33,
+      "Amazon": 3,
+      "Facebook": 3,
+      "Microsoft": 3,
+      "VMware": 3,
+      "Yandex": 3,
+      "Lyft": 2
+    }
+  },
+  {
+    "title": "Maximum Swap",
+    "frequency": 50,
+    "companies": {
+      "Facebook": 36,
+      "tiktok": 8,
+      "Amazon": 4,
+      "ByteDance": 2
+    }
+  },
+  {
+    "title": "Exclusive Time of Functions",
+    "frequency": 49,
+    "companies": {
+      "Facebook": 33,
+      "LinkedIn": 8,
+      "Google": 3,
+      "Microsoft": 3,
+      "DoorDash": 2
+    }
+  },
+  {
+    "title": "Min Stack",
+    "frequency": 49,
+    "companies": {
+      "Amazon": 18,
+      "Microsoft": 10,
+      "Bloomberg": 7,
+      "Facebook": 4,
+      "Google": 3,
+      "Salesforce": 3,
+      "Adobe": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "String Compression",
+    "frequency": 49,
+    "companies": {
+      "Amazon": 8,
+      "Expedia": 8,
+      "Apple": 6,
+      "Goldman Sachs": 6,
+      "Microsoft": 6,
+      "Facebook": 5,
+      "Visa": 4,
+      "Redfin": 3,
+      "Yandex": 3
+    }
+  },
+  {
+    "title": "Implement Trie",
+    "frequency": 48,
+    "companies": {
+      "Amazon": 15,
+      "Google": 9,
+      "Twitter": 6,
+      "Microsoft": 5,
+      "Snapchat": 4,
+      "Apple": 3,
+      "ByteDance": 2,
+      "Facebook": 2,
+      "Oracle": 2
+    }
+  },
+  {
+    "title": "Nested List Weight Sum II",
+    "frequency": 48,
+    "companies": {
+      "LinkedIn": 48
+    }
+  },
+  {
+    "title": "Reverse Linked List",
+    "frequency": 46,
+    "companies": {
+      "Amazon": 12,
+      "Microsoft": 10,
+      "Apple": 6,
+      "Bloomberg": 4,
+      "Facebook": 4,
+      "Google": 3,
+      "Yandex": 3,
+      "Intuit": 2,
+      "Nvidia": 2
+    }
+  },
+  {
+    "title": "Sudoku Solver",
+    "frequency": 46,
+    "companies": {
+      "Amazon": 7,
+      "Apple": 6,
+      "Google": 5,
+      "Microsoft": 5,
+      "DoorDash": 4,
+      "Intuit": 4,
+      "Adobe": 3,
+      "Uber": 3,
+      "tiktok": 3,
+      "Facebook": 2,
+      "Nutanix": 2,
+      "Salesforce": 2
+    }
+  },
+  {
+    "title": "Design Hit Counter",
+    "frequency": 45,
+    "companies": {
+      "Amazon": 9,
+      "Databricks": 9,
+      "Microsoft": 8,
+      "Twitter": 7,
+      "Affirm": 6,
+      "Apple": 2,
+      "Google": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Logger Rate Limiter",
+    "frequency": 45,
+    "companies": {
+      "Google": 22,
+      "Atlassian": 10,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Netflix": 3,
+      "Apple": 2
+    }
+  },
+  {
+    "title": "Sign of the Product of an Array",
+    "frequency": 45,
+    "companies": {
+      "Microsoft": 45
+    }
+  },
+  {
+    "title": "Walls and Gates",
+    "frequency": 45,
+    "companies": {
+      "Facebook": 15,
+      "DoorDash": 11,
+      "Google": 5,
+      "tiktok": 5,
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Bloomberg": 2
+    }
+  },
+  {
+    "title": "Remove All Adjacent Duplicates In String",
+    "frequency": 44,
+    "companies": {
+      "Facebook": 40,
+      "Amazon": 4
+    }
+  },
+  {
+    "title": "Design Tic-Tac-Toe",
+    "frequency": 43,
+    "companies": {
+      "Amazon": 15,
+      "Facebook": 15,
+      "Microsoft": 7,
+      "Google": 4,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Snapshot Array",
+    "frequency": 43,
+    "companies": {
+      "Google": 36,
+      "Rubrik": 5,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Can Place Flowers",
+    "frequency": 42,
+    "companies": {
+      "LinkedIn": 21,
+      "Facebook": 13,
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Yahoo": 2
+    }
+  },
+  {
+    "title": "Multiply Strings",
+    "frequency": 42,
+    "companies": {
+      "Facebook": 14,
+      "Microsoft": 12,
+      "Amazon": 5,
+      "Google": 5,
+      "Two Sigma": 4,
+      "Adobe": 2
+    }
+  },
+  {
+    "title": "Find the Duplicate Number",
+    "frequency": 41,
+    "companies": {
+      "Amazon": 16,
+      "Microsoft": 11,
+      "Facebook": 4,
+      "Apple": 3,
+      "Uber": 3,
+      "Google": 2,
+      "Qualcomm": 2
+    }
+  },
+  {
+    "title": "Find Winner on a Tic Tac Toe Game",
+    "frequency": 41,
+    "companies": {
+      "Amazon": 14,
+      "Google": 11,
+      "Microsoft": 10,
+      "Facebook": 4,
+      "Tesla": 2
+    }
+  },
+  {
+    "title": "Kth Smallest Element in a Sorted Matrix",
+    "frequency": 40,
+    "companies": {
+      "Facebook": 18,
+      "Amazon": 6,
+      "Google": 4,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "ByteDance": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Max Consecutive Ones III",
+    "frequency": 40,
+    "companies": {
+      "Facebook": 26,
+      "Google": 3,
+      "Microsoft": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Bloomberg": 2,
+      "ByteDance": 2
+    }
+  },
+  {
+    "title": "Shortest Distance from All Buildings",
+    "frequency": 40,
+    "companies": {
+      "Facebook": 22,
+      "Microsoft": 7,
+      "Google": 6,
+      "DoorDash": 5
+    }
+  },
+  {
+    "title": "Find Pivot Index",
+    "frequency": 39,
+    "companies": {
+      "Facebook": 14,
+      "Goldman Sachs": 9,
+      "Amazon": 3,
+      "Apple": 3,
+      "Adobe": 2,
+      "Cisco": 2,
+      "Expedia": 2,
+      "Google": 2,
+      "Microsoft": 2
+    }
+  },
+  {
+    "title": "Game of Life",
+    "frequency": 39,
+    "companies": {
+      "Opendoor": 10,
+      "Amazon": 6,
+      "Dropbox": 5,
+      "Adobe": 4,
+      "Bloomberg": 4,
+      "Google": 3,
+      "Microsoft": 3,
+      "Apple": 2,
+      "Snapchat": 2
+    }
+  },
+  {
+    "title": "Design In-Memory File System",
+    "frequency": 38,
+    "companies": {
+      "Amazon": 16,
+      "Microsoft": 10,
+      "DoorDash": 4,
+      "Google": 3,
+      "Salesforce": 3,
+      "Goldman Sachs": 2
+    }
+  },
+  {
+    "title": "Find K Closest Elements",
+    "frequency": 38,
+    "companies": {
+      "Facebook": 21,
+      "Google": 4,
+      "tiktok": 4,
+      "Amazon": 3,
+      "Bloomberg": 2,
+      "Oracle": 2,
+      "Uber": 2
+    }
+  },
+  {
+    "title": "Remove Invalid Parentheses",
+    "frequency": 38,
+    "companies": {
+      "Facebook": 36,
+      "Amazon": 2
+    }
+  },
+  {
+    "title": "Sum Root to Leaf Numbers",
+    "frequency": 38,
+    "companies": {
+      "Facebook": 31,
+      "Microsoft": 4,
+      "Amazon": 3
+    }
+  },
+  {
+    "title": "Unique Paths II",
+    "frequency": 38,
+    "companies": {
+      "Cruise Automation": 9,
+      "Facebook": 8,
+      "Amazon": 7,
+      "Qualtrics": 4,
+      "Cisco": 3,
+      "Google": 3,
+      "Microsoft": 2,
+      "Oracle": 2
+    }
+  }
+]

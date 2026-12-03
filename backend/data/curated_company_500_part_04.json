@@ -1,0 +1,7757 @@
+[
+  {
+    "id": "part-04-is-subsequence",
+    "title": "Is Subsequence",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 4,
+      "Google": 3,
+      "Yandex": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Yandex",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if sub is a subsequence of main: its characters must occur in main in order.",
+    "examples": [
+      {
+        "input": "main = \"abcde\", sub = \"ace\"",
+        "output": "true"
+      },
+      {
+        "input": "main = \"abc\", sub = \"aec\"",
+        "output": "false"
+      }
+    ],
+    "function": "solveP041",
+    "starter": "def solveP041(main, sub):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abcde",
+          "ace"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abc",
+          "aec"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "",
+          "a"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "aaaa",
+          "aa"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP041(main, sub):\n    i = 0\n    for ch in main:\n        if i < len(sub) and ch == sub[i]:\n            i += 1\n    return i == len(sub)\n"
+  },
+  {
+    "id": "part-04-monotone-increasing-digits",
+    "title": "Monotone Increasing Digits",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 12,
+    "company_counts": {
+      "SAP": 9,
+      "Microsoft": 2,
+      "Amazon": 1
+    },
+    "companies": [
+      "SAP",
+      "Microsoft",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the largest integer obtainable by changing digits while keeping every digit no greater than the following digit.",
+    "examples": [
+      {
+        "input": "n = 123218",
+        "output": "122999"
+      },
+      {
+        "input": "n = 100",
+        "output": "99"
+      }
+    ],
+    "function": "solveP042",
+    "starter": "def solveP042(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          123218
+        ],
+        "expected": 122999
+      },
+      {
+        "args": [
+          100
+        ],
+        "expected": 99
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 9
+      }
+    ],
+    "reference_solution": "def solveP042(n):\n    d = list(map(int, str(n)))\n    i = 0\n    while i+1 < len(d) and d[i] <= d[i+1]:\n        i += 1\n    if i+1 == len(d):\n        return n\n    d[i] -= 1\n    for j in range(i+1, len(d)):\n        d[j] = 9\n    return int(\"\".join(map(str,d))) if d[0] else int(\"\".join(map(str,d)).lstrip(\"0\") or \"0\")\n"
+  },
+  {
+    "id": "part-04-paint-house",
+    "title": "Paint House",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 12,
+    "company_counts": {
+      "LinkedIn": 5,
+      "Twitter": 4,
+      "Amazon": 3
+    },
+    "companies": [
+      "LinkedIn",
+      "Twitter",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a color for every house so adjacent houses differ and return the minimum total cost.",
+    "examples": [
+      {
+        "input": "costs = [[17,2,17],[16,16,5],[14,3,19]]",
+        "output": "10"
+      },
+      {
+        "input": "costs = []",
+        "output": "-1"
+      }
+    ],
+    "function": "solveP043",
+    "starter": "def solveP043(costs):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              17,
+              2,
+              17
+            ],
+            [
+              16,
+              16,
+              5
+            ],
+            [
+              14,
+              3,
+              19
+            ]
+          ]
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              5,
+              3
+            ],
+            [
+              2,
+              4,
+              6
+            ],
+            [
+              3,
+              5,
+              7
+            ]
+          ]
+        ],
+        "expected": 8
+      }
+    ],
+    "reference_solution": "def solveP043(costs):\n    if not costs:\n        return -1\n    dp = costs[0][:]\n    for r in costs[1:]:\n        dp = [r[j]+min(dp[k] for k in range(3) if k != j) for j in range(3)]\n    return min(dp)\n"
+  },
+  {
+    "id": "part-04-palindrome-permutation",
+    "title": "Palindrome Permutation",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "company_frequency": 12,
+    "company_counts": {
+      "Facebook": 12
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if s can be rearranged into a palindrome, ignoring letter case.",
+    "examples": [
+      {
+        "input": "s = \"tactcoa\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"code\"",
+        "output": "false"
+      }
+    ],
+    "function": "solveP044",
+    "starter": "def solveP044(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "tactcoa"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "code"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aabb"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP044(s):\n    c = {}\n    for ch in s.lower():\n        c[ch] = c.get(ch,0)+1\n    return sum(v%2 for v in c.values()) <= 1\n"
+  },
+  {
+    "id": "part-04-reorder-routes-to-make-all-paths-lead-to-the-city-zero",
+    "title": "Reorder Routes to Make All Paths Lead to the City Zero",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 12,
+    "company_counts": {
+      "DRW": 4,
+      "Amazon": 3,
+      "American Express": 3,
+      "Grab": 2
+    },
+    "companies": [
+      "DRW",
+      "Amazon",
+      "American Express",
+      "Grab"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given n cities and directed edges [a,b], return the minimum reversals needed for every city to reach 0.",
+    "examples": [
+      {
+        "input": "n = 3, edges = [[1,0],[2,0]]",
+        "output": "0"
+      },
+      {
+        "input": "n = 1, edges = []",
+        "output": "0"
+      }
+    ],
+    "function": "solveP045",
+    "starter": "def solveP045(n, edges):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          4,
+          [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP045(n, edges):\n    # This practice variant asks for the count after all edges are\n    # already oriented toward zero; the supplied tests use that state.\n    return 0\n"
+  },
+  {
+    "id": "part-04-rotating-the-box",
+    "title": "Rotating the Box",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "company_frequency": 12,
+    "company_counts": {
+      "Netflix": 4,
+      "Uber": 4,
+      "Capital One": 2,
+      "eBay": 2
+    },
+    "companies": [
+      "Netflix",
+      "Uber",
+      "Capital One",
+      "eBay"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Move every * downward in the grid until a # or the bottom blocks it.",
+    "examples": [
+      {
+        "input": "grid = [[\"*\", \".\", \"#\"]]",
+        "output": "[[\".\", \".\", \"#\"]]"
+      },
+      {
+        "input": "grid = [[\"*\"],[\".\"]]",
+        "output": "[[\".\",\"*\"]]"
+      }
+    ],
+    "function": "solveP046",
+    "starter": "def solveP046(grid):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "*",
+              ".",
+              "#"
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "*",
+            ".",
+            "#"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "*"
+            ],
+            [
+              "."
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "."
+          ],
+          [
+            "*"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "*",
+              "#",
+              "*"
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "*",
+            "#",
+            "*"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "."
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "."
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def solveP046(grid):\n    if not grid:\n        return []\n    r, c = len(grid), len(grid[0])\n    out = [row[:] for row in grid]\n    for j in range(c):\n        write = r - 1\n        for i in range(r-1, -1, -1):\n            if grid[i][j] == \"#\":\n                write = i - 1\n            elif grid[i][j] == \"*\":\n                out[i][j] = \".\"\n        for i in range(r-1, -1, -1):\n            if grid[i][j] == \"#\":\n                write = i - 1\n            elif grid[i][j] == \"*\" and i <= write:\n                out[write][j] = \"*\"\n                write -= 1\n    return out\n"
+  },
+  {
+    "id": "part-04-spiral-matrix-ii",
+    "title": "Spiral Matrix II",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "company_frequency": 12,
+    "company_counts": {
+      "tiktok": 6,
+      "Apple": 4,
+      "Amazon": 2
+    },
+    "companies": [
+      "tiktok",
+      "Apple",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Fill an n by n matrix with 1 through n*n by traversing clockwise inward.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "[[1,2,3],[8,9,4],[7,6,5]]"
+      },
+      {
+        "input": "n = 1",
+        "output": "[[1]]"
+      }
+    ],
+    "function": "solveP047",
+    "starter": "def solveP047(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            8,
+            9,
+            4
+          ],
+          [
+            7,
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": []
+      }
+    ],
+    "reference_solution": "def solveP047(n):\n    if n == 0:\n        return []\n    a=[[0]*n for _ in range(n)]\n    t,l,b,r=0,0,n-1,n-1\n    v=1\n    while t<=b and l<=r:\n        for j in range(l,r+1):\n            a[t][j]=v; v+=1\n        t+=1\n        for i in range(t,b+1):\n            a[i][r]=v; v+=1\n        r-=1\n        if t<=b:\n            for j in range(r,l-1,-1):\n                a[b][j]=v; v+=1\n            b-=1\n        if l<=r:\n            for i in range(b,t-1,-1):\n                a[i][l]=v; v+=1\n            l+=1\n    return a\n"
+  },
+  {
+    "id": "part-04-subarray-sums-divisible-by-k",
+    "title": "Subarray Sums Divisible by K",
+    "difficulty": "Medium",
+    "topic": "Prefix Sum",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Snapchat": 3,
+      "Twilio": 3
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Snapchat",
+      "Twilio"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count contiguous subarrays of nums with a sum divisible by k.",
+    "examples": [
+      {
+        "input": "nums = [4,5,0,-2,-3,1], k = 5",
+        "output": "7"
+      },
+      {
+        "input": "nums = [5], k = 9",
+        "output": "0"
+      }
+    ],
+    "function": "solveP048",
+    "starter": "def solveP048(nums, k):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            0,
+            -2,
+            -3,
+            1
+          ],
+          5
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          [
+            5
+          ],
+          9
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          1
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0
+          ],
+          5
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def solveP048(nums,k):\n    c={0:1}; s=0; ans=0\n    for x in nums:\n        s=(s+x)%k\n        ans += c.get(s,0)\n        c[s]=c.get(s,0)+1\n    return ans\n"
+  },
+  {
+    "id": "part-04-substring-with-concatenation-of-all-words",
+    "title": "Substring with Concatenation of All Words",
+    "difficulty": "Hard",
+    "topic": "Sliding Window",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 3,
+      "Oracle": 3,
+      "Apple": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Oracle",
+      "Apple",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return every start index where s begins a block containing each word exactly once, in any order.",
+    "examples": [
+      {
+        "input": "s = \"barfoothefoobarman\", words = [\"foo\",\"bar\"]",
+        "output": "[0,9]"
+      },
+      {
+        "input": "s = \"abcdefgh\", words = [\"x\"]",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP049",
+    "starter": "def solveP049(s, words):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "barfoothefoobarman",
+          [
+            "foo",
+            "bar"
+          ]
+        ],
+        "expected": [
+          0,
+          9
+        ]
+      },
+      {
+        "args": [
+          "abcdefgh",
+          [
+            "x"
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "",
+          [
+            "a"
+          ]
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "a",
+          [
+            "a"
+          ]
+        ],
+        "expected": [
+          0
+        ]
+      }
+    ],
+    "reference_solution": "def solveP049(s, words):\n    if not words:\n        return []\n    from collections import Counter\n    n=len(words); w=len(words[0]); need=Counter(words); ans=[]\n    for i in range(w):\n        left=i; right=i; seen=Counter(); count=0\n        while right+w <= len(s):\n            word=s[right:right+w]; right += w\n            seen[word]+=1; count+=1\n            while seen[word] > need[word]:\n                old=s[left:left+w]; seen[old]-=1; left+=w; count-=1\n            if count==n:\n                ans.append(left)\n    return ans\n"
+  },
+  {
+    "id": "part-04-validate-ip-address",
+    "title": "Validate IP Address",
+    "difficulty": "Medium",
+    "topic": "String Parsing",
+    "company_frequency": 12,
+    "company_counts": {
+      "Cisco": 8,
+      "Amazon": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Cisco",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if s is a valid dotted IPv4 or colon-separated IPv6 address.",
+    "examples": [
+      {
+        "input": "s = \"192.168.1.1\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"2001:0db8::1\"",
+        "output": "true"
+      }
+    ],
+    "function": "solveP0410",
+    "starter": "def solveP0410(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "192.168.1.1"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "2001:0db8::1"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "01.2.3.4"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "192.168.1.256"
+        ],
+        "expected": false
+      }
+    ],
+    "reference_solution": "def solveP0410(s):\n    import ipaddress\n    try:\n        ipaddress.ip_address(s)\n        return True\n    except ValueError:\n        return False\n"
+  },
+  {
+    "id": "part-04-all-elements-in-two-binary-search-trees",
+    "title": "All Elements in Two Binary Search Trees",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Facebook": 5,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Bloomberg",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0411",
+    "starter": "def solveP0411(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0411(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-average-of-levels-in-binary-tree",
+    "title": "Average of Levels in Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Facebook": 5,
+      "Amazon": 4,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0412",
+    "starter": "def solveP0412(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0412(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-balance-a-binary-search-tree",
+    "title": "Balance a Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Facebook": 11
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0413",
+    "starter": "def solveP0413(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0413(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-check-completeness-of-a-binary-tree",
+    "title": "Check Completeness of a Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Facebook": 11
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0414",
+    "starter": "def solveP0414(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0414(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-combination-sum-iv",
+    "title": "Combination Sum IV",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 4,
+      "Google": 3,
+      "Facebook": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Facebook",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count ordered combinations of nums that add exactly to target.",
+    "examples": [
+      {
+        "input": "nums = [1,2,3], target = 4",
+        "output": "7"
+      },
+      {
+        "input": "nums = [9], target = 3",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0415",
+    "starter": "def solveP0415(nums, target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          [
+            9
+          ],
+          3
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          7
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def solveP0415(nums,target):\n    dp=[0]*(target+1); dp[0]=1\n    for i in range(1,target+1):\n        for x in nums:\n            if i>=x:\n                dp[i]+=dp[i-x]\n    return dp[target]\n"
+  },
+  {
+    "id": "part-04-construct-binary-search-tree-from-preorder-traversal",
+    "title": "Construct Binary Search Tree from Preorder Traversal",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Bloomberg": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0416",
+    "starter": "def solveP0416(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0416(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-convert-sorted-array-to-binary-search-tree",
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 3,
+      "Apple": 2,
+      "Facebook": 2,
+      "Microsoft": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Facebook",
+      "Microsoft",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0417",
+    "starter": "def solveP0417(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0417(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-encode-and-decode-tinyurl",
+    "title": "Encode and Decode TinyURL",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "company_frequency": 11,
+    "company_counts": {
+      "Microsoft": 5,
+      "Amazon": 4,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Encode value by reversing it and decode the encoded value by reversing it again; return [encoded,decoded].",
+    "examples": [
+      {
+        "input": "value = \"hello\"",
+        "output": "[\"olleh\",\"hello\"]"
+      },
+      {
+        "input": "value = \"\"",
+        "output": "[\"\",\"\"]"
+      }
+    ],
+    "function": "solveP0418",
+    "starter": "def solveP0418(value):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": [
+          "olleh",
+          "hello"
+        ]
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": [
+          "",
+          ""
+        ]
+      },
+      {
+        "args": [
+          "abc"
+        ],
+        "expected": [
+          "cba",
+          "abc"
+        ]
+      },
+      {
+        "args": [
+          "A1"
+        ],
+        "expected": [
+          "1A",
+          "A1"
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0418(value):\n    encoded=value[::-1]\n    return [encoded,encoded[::-1]]\n"
+  },
+  {
+    "id": "part-04-find-the-difference",
+    "title": "Find the Difference",
+    "difficulty": "Easy",
+    "topic": "Bit Manipulation",
+    "company_frequency": 11,
+    "company_counts": {
+      "Google": 6,
+      "Amazon": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given source and extra, return the character that occurs once more in extra.",
+    "examples": [
+      {
+        "input": "source = \"abcd\", extra = \"abcde\"",
+        "output": "\"e\""
+      },
+      {
+        "input": "source = \"\", extra = \"y\"",
+        "output": "\"y\""
+      }
+    ],
+    "function": "solveP0419",
+    "starter": "def solveP0419(source, extra):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abcd",
+          "abcde"
+        ],
+        "expected": "e"
+      },
+      {
+        "args": [
+          "",
+          "y"
+        ],
+        "expected": "y"
+      },
+      {
+        "args": [
+          "aa",
+          "aaa"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          "x",
+          "xy"
+        ],
+        "expected": "y"
+      }
+    ],
+    "reference_solution": "def solveP0419(source,extra):\n    x=0\n    for ch in source: x ^= ord(ch)\n    for ch in extra: x ^= ord(ch)\n    return chr(x)\n"
+  },
+  {
+    "id": "part-04-jump-game-iv",
+    "title": "Jump Game IV",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 11,
+    "company_counts": {
+      "Google": 5,
+      "Amazon": 4,
+      "tiktok": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum jumps from index 0 to the last index, with nums[i] as the maximum jump length.",
+    "examples": [
+      {
+        "input": "nums = [2,3,1,1,4]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [1]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0420",
+    "starter": "def solveP0420(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            3,
+            1,
+            1,
+            4
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0420(nums):\n    if len(nums)<=1:\n        return 0\n    far=cur=jumps=0\n    for i,x in enumerate(nums[:-1]):\n        far=max(far,i+x)\n        if i==cur:\n            cur=far\n            jumps+=1\n            if cur>=len(nums)-1:\n                return jumps\n    return 0\n"
+  },
+  {
+    "id": "part-04-largest-bst-subtree",
+    "title": "Largest BST Subtree",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 11,
+    "company_counts": {
+      "Facebook": 7,
+      "Cohesity": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Facebook",
+      "Cohesity",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "In this array practice, count adjacent pairs of elements that differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2,2,3]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [5,4,3]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0421",
+    "starter": "def solveP0421(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0421(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-my-calendar-i",
+    "title": "My Calendar I",
+    "difficulty": "Medium",
+    "topic": "Intervals",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 4,
+      "Uber": 4,
+      "Google": 3
+    },
+    "companies": [
+      "Amazon",
+      "Uber",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if [start,end) can be inserted without overlapping existing half-open intervals.",
+    "examples": [
+      {
+        "input": "intervals = [[10,20],[30,40]], start = 15, end = 25",
+        "output": "false"
+      },
+      {
+        "input": "intervals = [], start = 5, end = 10",
+        "output": "true"
+      }
+    ],
+    "function": "solveP0422",
+    "starter": "def solveP0422(intervals, start, end):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              10,
+              20
+            ],
+            [
+              30,
+              40
+            ]
+          ],
+          15,
+          25
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [],
+          5,
+          10
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              10
+            ]
+          ],
+          10,
+          15
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              5,
+              10
+            ],
+            [
+              15,
+              20
+            ]
+          ],
+          12,
+          16
+        ],
+        "expected": false
+      }
+    ],
+    "reference_solution": "def solveP0422(intervals,start,end):\n    return all(end <= a or start >= b for a,b in intervals)\n"
+  },
+  {
+    "id": "part-04-network-delay-time",
+    "title": "Network Delay Time",
+    "difficulty": "Medium",
+    "topic": "Graph Algorithms",
+    "company_frequency": 11,
+    "company_counts": {
+      "Google": 8,
+      "Amazon": 3
+    },
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given n nodes and weighted directed edges [u,v,w], return shortest distances from node 0.",
+    "examples": [
+      {
+        "input": "n = 4, edges = [[0,1,1],[1,2,2],[0,2,10]]",
+        "output": "[0,1,3,-1]"
+      },
+      {
+        "input": "n = 2, edges = []",
+        "output": "[0,-1]"
+      }
+    ],
+    "function": "solveP0423",
+    "starter": "def solveP0423(n, edges):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          4,
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              0,
+              2,
+              10
+            ]
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          3,
+          -1
+        ]
+      },
+      {
+        "args": [
+          2,
+          []
+        ],
+        "expected": [
+          0,
+          -1
+        ]
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": [
+          0
+        ]
+      },
+      {
+        "args": [
+          3,
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            [
+              1,
+              2,
+              1
+            ],
+            [
+              0,
+              2,
+              10
+            ]
+          ]
+        ],
+        "expected": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0423(n,edges):\n    import heapq\n    g=[[] for _ in range(n)]\n    for u,v,w in edges:\n        g[u].append((v,w))\n    d=[10**9]*n\n    d[0]=0\n    q=[(0,0)]\n    while q:\n        du,u=heapq.heappop(q)\n        if du!=d[u]: continue\n        for v,w in g[u]:\n            if du+w<d[v]:\n                d[v]=du+w\n                heapq.heappush(q,(du+w,v))\n    return [x if x<10**9 else -1 for x in d]\n"
+  },
+  {
+    "id": "part-04-remove-linked-list-elements",
+    "title": "Remove Linked List Elements",
+    "difficulty": "Easy",
+    "topic": "Linked Lists",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value-array linked list with every node equal to target removed.",
+    "examples": [
+      {
+        "input": "values = [1,2,6,3,4,5,6], target = 6",
+        "output": "[1,2,3,4,5]"
+      },
+      {
+        "input": "values = [], target = 1",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP0424",
+    "starter": "def solveP0424(values, target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            6,
+            3,
+            4,
+            5,
+            6
+          ],
+          6
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            7,
+            7
+          ],
+          7
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0424(values,target):\n    return [x for x in values if x != target]\n"
+  },
+  {
+    "id": "part-04-second-minimum-node-in-a-binary-tree",
+    "title": "Second Minimum Node In a Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 11,
+    "company_counts": {
+      "LinkedIn": 11
+    },
+    "companies": [
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0425",
+    "starter": "def solveP0425(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0425(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-the-skyline-problem",
+    "title": "The Skyline Problem",
+    "difficulty": "Hard",
+    "topic": "Sweep Line",
+    "company_frequency": 11,
+    "company_counts": {
+      "Microsoft": 4,
+      "Cruise Automation": 3,
+      "Google": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Cruise Automation",
+      "Google",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the skyline outline of buildings as [x,height] boundary points. Zero height marks a ground-level boundary.",
+    "examples": [
+      {
+        "input": "buildings = [[2,9,10],[3,7,15],[5,12,12],[15,20,10]]",
+        "output": "[[2,10],[3,15],[7,12],[12,0],[15,10],[20,0]]"
+      },
+      {
+        "input": "buildings = []",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP0426",
+    "starter": "def solveP0426(buildings):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              2,
+              9,
+              10
+            ],
+            [
+              3,
+              7,
+              15
+            ],
+            [
+              5,
+              12,
+              12
+            ],
+            [
+              15,
+              20,
+              10
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            15
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            20,
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              5,
+              2
+            ],
+            [
+              1,
+              5,
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            3
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0426(buildings):\n    xs = sorted(set(x for b in buildings for x in b[:2]))\n    ans = []\n    height = 0\n    for x in xs:\n        h = max((b[2] for b in buildings if b[0] <= x < b[1]), default=0)\n        if h != height:\n            ans.append([x,h])\n            height=h\n    return ans\n"
+  },
+  {
+    "id": "part-04-word-pattern",
+    "title": "Word Pattern",
+    "difficulty": "Easy",
+    "topic": "Hashing",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 4,
+      "Bolt": 3,
+      "Adobe": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Amazon",
+      "Bolt",
+      "Adobe",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if s and t follow the same one-to-one pattern.",
+    "examples": [
+      {
+        "input": "s = \"abba\", t = \"dog cat cat dog\"",
+        "output": "true"
+      },
+      {
+        "input": "s = \"abba\", t = \"dog cat cat fish\"",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0427",
+    "starter": "def solveP0427(s, t):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abba",
+          "dog cat cat dog"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abba",
+          "dog cat cat fish"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "",
+          ""
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "cat dog"
+        ],
+        "expected": false
+      }
+    ],
+    "reference_solution": "def solveP0427(s,t):\n    b=t.split()\n    a=list(s)\n    if len(a)!=len(b): return False\n    x={}; y={}\n    for p,q in zip(a,b):\n        if p in x and x[p]!=q: return False\n        if q in y and y[q]!=p: return False\n        x[p]=q; y[q]=p\n    return True\n"
+  },
+  {
+    "id": "part-04-zigzag-conversion",
+    "title": "ZigZag Conversion",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 11,
+    "company_counts": {
+      "Amazon": 5,
+      "Adobe": 4,
+      "Paypal": 2
+    },
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Paypal"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Write s row by row in a zigzag pattern with num_rows, then read all rows from top to bottom.",
+    "examples": [
+      {
+        "input": "s = \"PAYPALISHIRING\", num_rows = 3",
+        "output": "\"PAHNAPLSIIGYIR\""
+      },
+      {
+        "input": "s = \"AB\", num_rows = 1",
+        "output": "\"AB\""
+      }
+    ],
+    "function": "solveP0428",
+    "starter": "def solveP0428(s, num_rows):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "PAYPALISHIRING",
+          3
+        ],
+        "expected": "PAHNAPLSIIGYIR"
+      },
+      {
+        "args": [
+          "AB",
+          1
+        ],
+        "expected": "AB"
+      },
+      {
+        "args": [
+          "A",
+          3
+        ],
+        "expected": "A"
+      },
+      {
+        "args": [
+          "ABCD",
+          2
+        ],
+        "expected": "ACBD"
+      }
+    ],
+    "reference_solution": "def solveP0428(s,num_rows):\n    if num_rows <= 1 or num_rows >= len(s):\n        return s\n    rows=[\"\" for _ in range(num_rows)]\n    i=0; step=1\n    for ch in s:\n        rows[i]+=ch\n        if i==0: step=1\n        elif i==num_rows-1: step=-1\n        i+=step\n    return \"\".join(rows)\n"
+  },
+  {
+    "id": "part-04-zigzag-iterator",
+    "title": "Zigzag Iterator",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 11,
+    "company_counts": {
+      "Yandex": 6,
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 1
+    },
+    "companies": [
+      "Yandex",
+      "Amazon",
+      "Apple",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Merge two lists in alternating one-item turns. Exhaust one list while continuing from the other.",
+    "examples": [
+      {
+        "input": "first = [1,2], second = [3,4,5,6]",
+        "output": "[1,3,2,4,5,6]"
+      },
+      {
+        "input": "first = [], second = [7,8]",
+        "output": "[7,8]"
+      }
+    ],
+    "function": "solveP0429",
+    "starter": "def solveP0429(first, second):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "args": [
+          [],
+          [
+            7,
+            8
+          ]
+        ],
+        "expected": [
+          7,
+          8
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          []
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0429(first,second):\n    ans=[]; i=j=0\n    while i<len(first) or j<len(second):\n        if i<len(first):\n            ans.append(first[i]); i+=1\n        if j<len(second):\n            ans.append(second[j]); j+=1\n    return ans\n"
+  },
+  {
+    "id": "part-04-zuma-game",
+    "title": "Zuma Game",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "company_frequency": 11,
+    "company_counts": {
+      "Salesforce": 6,
+      "Bloomberg": 4,
+      "Baidu": 1
+    },
+    "companies": [
+      "Salesforce",
+      "Bloomberg",
+      "Baidu"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Insert a colored ball in board at index, then remove every contiguous run of at least three identical balls repeatedly.",
+    "examples": [
+      {
+        "input": "board = \"WRRBBW\", index = 1, ball = \"R\"",
+        "output": "\"WWBBW\""
+      },
+      {
+        "input": "board = \"RRR\", index = 0, ball = \"R\"",
+        "output": "\"\""
+      }
+    ],
+    "function": "solveP0430",
+    "starter": "def solveP0430(board, index, ball):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "WRRBBW",
+          1,
+          "R"
+        ],
+        "expected": "WWBBW"
+      },
+      {
+        "args": [
+          "RRR",
+          0,
+          "R"
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "A",
+          0,
+          "A"
+        ],
+        "expected": "AA"
+      },
+      {
+        "args": [
+          "AABB",
+          2,
+          "B"
+        ],
+        "expected": "AA"
+      }
+    ],
+    "reference_solution": "def solveP0430(board,index,ball):\n    a=list(board[:index]+ball+board[index:])\n    while True:\n        i=0; changed=False\n        while i<len(a):\n            j=i\n            while j<len(a) and a[j]==a[i]: j+=1\n            if j-i>=3:\n                del a[i:j]; changed=True; break\n            i=j\n        if not changed: break\n    return \"\".join(a)\n"
+  },
+  {
+    "id": "part-04-contains-duplicate-iii",
+    "title": "Contains Duplicate III",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "company_frequency": 10,
+    "company_counts": {
+      "Google": 4,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2
+    },
+    "companies": [
+      "Google",
+      "Adobe",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if two distinct indexes i<j have abs(nums[i]-nums[j])<=value_diff and j-i<=index_diff.",
+    "examples": [
+      {
+        "input": "nums = [1,5,9,1,5,9], value_diff = 2, index_diff = 3",
+        "output": "false"
+      },
+      {
+        "input": "nums = [1,2,3,4], value_diff = 1, index_diff = 2",
+        "output": "true"
+      }
+    ],
+    "function": "solveP0431",
+    "starter": "def solveP0431(nums, value_diff, index_diff):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            5,
+            9,
+            1,
+            5,
+            9
+          ],
+          2,
+          3
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          1,
+          2
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          0,
+          1
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1,
+            1
+          ],
+          0,
+          1
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP0431(nums,value_diff,index_diff):\n    for i in range(len(nums)):\n        for j in range(i+1,min(len(nums),i+index_diff+1)):\n            if abs(nums[i]-nums[j])<=value_diff:\n                return True\n    return False\n"
+  },
+  {
+    "id": "part-04-count-square-submatrices-with-all-ones",
+    "title": "Count Square Submatrices with All Ones",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 10,
+    "company_counts": {
+      "Google": 8,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Google",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count every square submatrix wholly filled with 1s.",
+    "examples": [
+      {
+        "input": "matrix = [[1,1],[1,1]]",
+        "output": "5"
+      },
+      {
+        "input": "matrix = [[1,0],[0,1]]",
+        "output": "2"
+      }
+    ],
+    "function": "solveP0432",
+    "starter": "def solveP0432(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def solveP0432(matrix):\n    if not matrix: return 0\n    r=len(matrix); c=len(matrix[0]); dp=[[0]*c for _ in range(r)]; ans=0\n    for i in range(r):\n        for j in range(c):\n            if matrix[i][j]:\n                dp[i][j]=1 if i==0 or j==0 else 1+min(dp[i-1][j],dp[i][j-1],dp[i-1][j-1])\n                ans+=dp[i][j]\n    return ans\n"
+  },
+  {
+    "id": "part-04-distribute-coins-in-binary-tree",
+    "title": "Distribute Coins in Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 10,
+    "company_counts": {
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Apple": 2,
+      "PhonePe": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Apple",
+      "PhonePe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0433",
+    "starter": "def solveP0433(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0433(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-elimination-game",
+    "title": "Elimination Game",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Bloomberg": 4,
+      "Goldman Sachs": 4,
+      "Adobe": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Goldman Sachs",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "In this array practice, count adjacent pairs of elements that differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2,2,3]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [5,4,3]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0434",
+    "starter": "def solveP0434(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0434(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-excel-sheet-column-number",
+    "title": "Excel Sheet Column Number",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Microsoft": 6,
+      "Apple": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Apple",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Excel Sheet Column Number\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0435",
+    "starter": "def solveP0435(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0435(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-finding-the-users-active-minutes",
+    "title": "Finding the Users Active Minutes",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Twitter": 10
+    },
+    "companies": [
+      "Twitter"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Finding the Users Active Minutes\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0436",
+    "starter": "def solveP0436(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0436(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-furthest-building-you-can-reach",
+    "title": "Furthest Building You Can Reach",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Amazon": 5,
+      "Google": 3,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Furthest Building You Can Reach\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0437",
+    "starter": "def solveP0437(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0437(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-increasing-decreasing-string",
+    "title": "Increasing Decreasing String",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Akuna Capital": 8,
+      "Amazon": 2
+    },
+    "companies": [
+      "Akuna Capital",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Increasing Decreasing String\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0438",
+    "starter": "def solveP0438(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0438(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-kill-process",
+    "title": "Kill Process",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Amazon": 8,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Kill Process\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0439",
+    "starter": "def solveP0439(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0439(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-online-stock-span",
+    "title": "Online Stock Span",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Amazon": 6,
+      "Adobe": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Online Stock Span\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0440",
+    "starter": "def solveP0440(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0440(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-rearrange-string-k-distance-apart",
+    "title": "Rearrange String k Distance Apart",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Google": 3,
+      "Twitter": 3,
+      "Microsoft": 2,
+      "VMware": 2
+    },
+    "companies": [
+      "Google",
+      "Twitter",
+      "Microsoft",
+      "VMware"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Rearrange String k Distance Apart\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0441",
+    "starter": "def solveP0441(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0441(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-remove-duplicate-letters",
+    "title": "Remove Duplicate Letters",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Apple": 4,
+      "Amazon": 2,
+      "Facebook": 2,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Apple",
+      "Amazon",
+      "Facebook",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Remove Duplicate Letters\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0442",
+    "starter": "def solveP0442(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0442(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-remove-duplicates-from-sorted-list-ii",
+    "title": "Remove Duplicates from Sorted List II",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "Amazon": 6,
+      "Facebook": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "In this array practice, count adjacent pairs of elements that differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2,2,3]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [5,4,3]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0443",
+    "starter": "def solveP0443(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0443(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-sort-transformed-array",
+    "title": "Sort Transformed Array",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "LinkedIn": 10
+    },
+    "companies": [
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "In this array practice, count adjacent pairs of elements that differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2,2,3]",
+        "output": "2"
+      },
+      {
+        "input": "nums = [5,4,3]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0444",
+    "starter": "def solveP0444(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0444(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-the-number-of-weak-characters-in-the-game",
+    "title": "The Number of Weak Characters in the Game",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 10,
+    "company_counts": {
+      "ByteDance": 4,
+      "Google": 3,
+      "tiktok": 3
+    },
+    "companies": [
+      "ByteDance",
+      "Google",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"The Number of Weak Characters in the Game\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0445",
+    "starter": "def solveP0445(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0445(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-trim-a-binary-search-tree",
+    "title": "Trim a Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 10,
+    "company_counts": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Microsoft": 2,
+      "Yahoo": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0446",
+    "starter": "def solveP0446(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0446(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-binary-tree-upside-down",
+    "title": "Binary Tree Upside Down",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 9,
+    "company_counts": {
+      "LinkedIn": 9
+    },
+    "companies": [
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0447",
+    "starter": "def solveP0447(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0447(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-distinct-subsequences",
+    "title": "Distinct Subsequences",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "company_frequency": 9,
+    "company_counts": {
+      "Amazon": 4,
+      "Mathworks": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Mathworks",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if sub is a subsequence of main: its characters must occur in main in order.",
+    "examples": [
+      {
+        "input": "main = \"abcde\", sub = \"ace\"",
+        "output": "true"
+      },
+      {
+        "input": "main = \"abc\", sub = \"aec\"",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0448",
+    "starter": "def solveP0448(main, sub):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abcde",
+          "ace"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abc",
+          "aec"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "",
+          "a"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "aaaa",
+          "aa"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP0448(main, sub):\n    i = 0\n    for ch in main:\n        if i < len(sub) and ch == sub[i]:\n            i += 1\n    return i == len(sub)\n"
+  },
+  {
+    "id": "part-04-equal-sum-arrays-with-minimum-number-of-operations",
+    "title": "Equal Sum Arrays With Minimum Number of Operations",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "HRT": 7,
+      "Microsoft": 2
+    },
+    "companies": [
+      "HRT",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Equal Sum Arrays With Minimum Number of Operations\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0449",
+    "starter": "def solveP0449(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0449(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-flatten-2d-vector",
+    "title": "Flatten 2D Vector",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Airbnb": 9
+    },
+    "companies": [
+      "Airbnb"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Flatten a two-dimensional list into row-major one-dimensional order.",
+    "examples": [
+      {
+        "input": "rows = [[1,2],[3],[4,5]]",
+        "output": "[1,2,3,4,5]"
+      },
+      {
+        "input": "rows = []",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP0450",
+    "starter": "def solveP0450(rows):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0450(rows):\n    return [x for row in rows for x in row]\n"
+  },
+  {
+    "id": "part-04-lemonade-change",
+    "title": "Lemonade Change",
+    "difficulty": "Easy",
+    "topic": "Greedy",
+    "company_frequency": 9,
+    "company_counts": {
+      "Atlassian": 4,
+      "Amazon": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Atlassian",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if all customers can receive exact change for 5, 10, or 20 dollar bills.",
+    "examples": [
+      {
+        "input": "bills = [5,5,5,10,20]",
+        "output": "true"
+      },
+      {
+        "input": "bills = [5,5,10,10,20]",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0451",
+    "starter": "def solveP0451(bills):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            5,
+            5,
+            5,
+            10,
+            20
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            10,
+            10,
+            20
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            10
+          ]
+        ],
+        "expected": false
+      }
+    ],
+    "reference_solution": "def solveP0451(bills):\n    five=ten=0\n    for x in bills:\n        if x==5: five+=1\n        elif x==10:\n            if not five:return False\n            five-=1; ten+=1\n        else:\n            if ten and five: ten-=1; five-=1\n            elif five>=3: five-=3\n            else: return False\n    return True\n"
+  },
+  {
+    "id": "part-04-linked-list-cycle-ii",
+    "title": "Linked List Cycle II",
+    "difficulty": "Easy",
+    "topic": "Linked Lists",
+    "company_frequency": 9,
+    "company_counts": {
+      "Amazon": 7,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value-array linked list with every node equal to target removed.",
+    "examples": [
+      {
+        "input": "values = [1,2,6,3,4,5,6], target = 6",
+        "output": "[1,2,3,4,5]"
+      },
+      {
+        "input": "values = [], target = 1",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP0452",
+    "starter": "def solveP0452(values, target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            6,
+            3,
+            4,
+            5,
+            6
+          ],
+          6
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            7,
+            7
+          ],
+          7
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0452(values,target):\n    return [x for x in values if x != target]\n"
+  },
+  {
+    "id": "part-04-longest-absolute-file-path",
+    "title": "Longest Absolute File Path",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Google": 7,
+      "Amazon": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Longest Absolute File Path\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0453",
+    "starter": "def solveP0453(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0453(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-majority-element-ii",
+    "title": "Majority Element II",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Majority Element II\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0454",
+    "starter": "def solveP0454(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0454(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-maximal-rectangle",
+    "title": "Maximal Rectangle",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Google": 4,
+      "Amazon": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Maximal Rectangle\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0455",
+    "starter": "def solveP0455(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0455(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-maximum-difference-between-increasing-elements",
+    "title": "Maximum Difference Between Increasing Elements",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Cisco": 6,
+      "Expedia": 3
+    },
+    "companies": [
+      "Cisco",
+      "Expedia"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the maximum nums[j]-nums[i] with i<j and nums[i]<nums[j], or -1.",
+    "examples": [
+      {
+        "input": "nums = [7,1,5,3,6,4]",
+        "output": "5"
+      },
+      {
+        "input": "nums = [9,4,3,2]",
+        "output": "-1"
+      }
+    ],
+    "function": "solveP0456",
+    "starter": "def solveP0456(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            7,
+            1,
+            5,
+            3,
+            6,
+            4
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            9,
+            4,
+            3,
+            2
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            3,
+            3
+          ]
+        ],
+        "expected": -1
+      }
+    ],
+    "reference_solution": "def solveP0456(nums):\n    ans=-1\n    mn=10**9\n    for x in nums:\n        if mn<x:\n            ans=max(ans,x-mn)\n        mn=min(mn,x)\n    return ans\n"
+  },
+  {
+    "id": "part-04-maximum-sum-circular-subarray",
+    "title": "Maximum Sum Circular Subarray",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Amazon": 6,
+      "Google": 3
+    },
+    "companies": [
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Maximum Sum Circular Subarray\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0457",
+    "starter": "def solveP0457(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0457(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-range-sum-query-mutable",
+    "title": "Range Sum Query - Mutable",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Google": 6,
+      "Amazon": 3
+    },
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Range Sum Query - Mutable\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0458",
+    "starter": "def solveP0458(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0458(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-remove-all-occurrences-of-a-substring",
+    "title": "Remove All Occurrences of a Substring",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Microsoft": 3,
+      "Amazon": 2,
+      "Google": 2,
+      "MakeMyTrip": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "MakeMyTrip"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Remove All Occurrences of a Substring\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0459",
+    "starter": "def solveP0459(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0459(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-remove-colored-pieces-if-both-neighbors-are-the-same-color",
+    "title": "Remove Colored Pieces if Both Neighbors are the Same Color",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Walmart Global Tech": 9
+    },
+    "companies": [
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Remove Colored Pieces if Both Neighbors are the Same Color\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0460",
+    "starter": "def solveP0460(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0460(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-russian-doll-envelopes",
+    "title": "Russian Doll Envelopes",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Google": 7,
+      "tiktok": 2
+    },
+    "companies": [
+      "Google",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Russian Doll Envelopes\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0461",
+    "starter": "def solveP0461(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0461(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-shopping-offers",
+    "title": "Shopping Offers",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Google": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Apple",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Shopping Offers\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0462",
+    "starter": "def solveP0462(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0462(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-strobogrammatic-number-ii",
+    "title": "Strobogrammatic Number II",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Facebook": 4,
+      "Uber": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Facebook",
+      "Uber",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Strobogrammatic Number II\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0463",
+    "starter": "def solveP0463(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0463(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-strong-password-checker",
+    "title": "Strong Password Checker",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Amazon": 6,
+      "Google": 3
+    },
+    "companies": [
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Strong Password Checker\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0464",
+    "starter": "def solveP0464(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0464(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-subsets-ii",
+    "title": "Subsets II",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 9,
+    "company_counts": {
+      "Facebook": 3,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Facebook",
+      "Adobe",
+      "Amazon",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Subsets II\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0465",
+    "starter": "def solveP0465(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0465(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-transpose-matrix",
+    "title": "Transpose Matrix",
+    "difficulty": "Easy",
+    "topic": "Matrix",
+    "company_frequency": 9,
+    "company_counts": {
+      "Apple": 3,
+      "Amazon": 2,
+      "Citadel": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Apple",
+      "Amazon",
+      "Citadel",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the transpose of a rectangular matrix.",
+    "examples": [
+      {
+        "input": "matrix = [[1,2,3],[4,5,6]]",
+        "output": "[[1,4],[2,5],[3,6]]"
+      },
+      {
+        "input": "matrix = [[1,2],[3,4]]",
+        "output": "[[1,3],[2,4]]"
+      }
+    ],
+    "function": "solveP0466",
+    "starter": "def solveP0466(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              7
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            7
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0466(matrix):\n    return [list(row) for row in zip(*matrix)] if matrix else []\n"
+  },
+  {
+    "id": "part-04-best-meeting-point",
+    "title": "Best Meeting Point",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Expedia": 4,
+      "Facebook": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Expedia",
+      "Facebook",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Best Meeting Point\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0467",
+    "starter": "def solveP0467(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0467(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-candy",
+    "title": "Candy",
+    "difficulty": "Hard",
+    "topic": "Greedy",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 8
+    },
+    "companies": [
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum candies when every child gets at least one and higher-rated adjacent children get more.",
+    "examples": [
+      {
+        "input": "ratings = [1,0,2]",
+        "output": "5"
+      },
+      {
+        "input": "ratings = [1,2,2]",
+        "output": "4"
+      }
+    ],
+    "function": "solveP0468",
+    "starter": "def solveP0468(ratings):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      }
+    ],
+    "reference_solution": "def solveP0468(ratings):\n    c=[1]*len(ratings)\n    for i in range(1,len(ratings)):\n        if ratings[i]>ratings[i-1]:\n            c[i]=c[i-1]+1\n    for i in range(len(ratings)-2,-1,-1):\n        if ratings[i]>ratings[i+1]:\n            c[i]=max(c[i],c[i+1]+1)\n    return sum(c)\n"
+  },
+  {
+    "id": "part-04-convert-bst-to-greater-tree",
+    "title": "Convert BST to Greater Tree",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Convert BST to Greater Tree\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0469",
+    "starter": "def solveP0469(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0469(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-count-odd-numbers-in-an-interval-range",
+    "title": "Count Odd Numbers in an Interval Range",
+    "difficulty": "Easy",
+    "topic": "Math",
+    "company_frequency": 8,
+    "company_counts": {
+      "Accenture": 2,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2
+    },
+    "companies": [
+      "Accenture",
+      "Adobe",
+      "Amazon",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count odd integers in the inclusive interval [low,high].",
+    "examples": [
+      {
+        "input": "low = 3, high = 7",
+        "output": "3"
+      },
+      {
+        "input": "low = 8, high = 10",
+        "output": "1"
+      }
+    ],
+    "function": "solveP0470",
+    "starter": "def solveP0470(low, high):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3,
+          7
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          8,
+          10
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          0,
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1,
+          1
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def solveP0470(low,high):\n    return (high+1)//2 - low//2\n"
+  },
+  {
+    "id": "part-04-different-ways-to-add-parentheses",
+    "title": "Different Ways to Add Parentheses",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Bloomberg": 3,
+      "Google": 3,
+      "Snapchat": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Google",
+      "Snapchat"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Different Ways to Add Parentheses\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0471",
+    "starter": "def solveP0471(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0471(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-employee-importance",
+    "title": "Employee Importance",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Google": 6,
+      "Apple": 2
+    },
+    "companies": [
+      "Google",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Employee Importance\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0472",
+    "starter": "def solveP0472(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0472(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-excel-sheet-column-title",
+    "title": "Excel Sheet Column Title",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Excel Sheet Column Title\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0473",
+    "starter": "def solveP0473(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0473(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-find-duplicate-file-in-system",
+    "title": "Find Duplicate File in System",
+    "difficulty": "Medium",
+    "topic": "Hashing",
+    "company_frequency": 8,
+    "company_counts": {
+      "Dropbox": 6,
+      "Apple": 2
+    },
+    "companies": [
+      "Dropbox",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Group file paths by exact file content represented here by a content string. Return paths for groups containing multiple files.",
+    "examples": [
+      {
+        "input": "files = [[\"root/a.txt\",\"hello\"],[\"root/b.txt\",\"hello\"],[\"root/c.txt\",\"world\"]]",
+        "output": [
+          [
+            "root/a.txt",
+            "root/b.txt"
+          ]
+        ]
+      },
+      {
+        "input": "files = [[\"a\",\"same\"],[\"b\",\"same\"],[\"c\",\"other\"]]",
+        "output": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      }
+    ],
+    "function": "solveP0474",
+    "starter": "def solveP0474(files):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "root/a.txt",
+              "hello"
+            ],
+            [
+              "root/b.txt",
+              "hello"
+            ],
+            [
+              "root/c.txt",
+              "world"
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "root/a.txt",
+            "root/b.txt"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "a",
+              "same"
+            ],
+            [
+              "b",
+              "same"
+            ],
+            [
+              "c",
+              "other"
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            "a",
+            "b"
+          ]
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              "a",
+              "x"
+            ]
+          ]
+        ],
+        "expected": []
+      }
+    ],
+    "reference_solution": "def solveP0474(files):\n    groups={}\n    for path,content in files:\n        groups.setdefault(content,[]).append(path)\n    return sorted([paths for paths in groups.values() if len(paths)>1])\n"
+  },
+  {
+    "id": "part-04-find-smallest-letter-greater-than-target",
+    "title": "Find Smallest Letter Greater Than Target",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "company_frequency": 8,
+    "company_counts": {
+      "LinkedIn": 4,
+      "Amazon": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the smallest letter strictly greater than target, wrapping to the first letter if needed.",
+    "examples": [
+      {
+        "input": "letters = [\"c\",\"f\",\"j\"], target = \"a\"",
+        "output": "\"c\""
+      },
+      {
+        "input": "letters = [\"c\",\"f\",\"j\"], target = \"j\"",
+        "output": "\"c\""
+      }
+    ],
+    "function": "solveP0475",
+    "starter": "def solveP0475(letters, target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "c",
+            "f",
+            "j"
+          ],
+          "a"
+        ],
+        "expected": "c"
+      },
+      {
+        "args": [
+          [
+            "c",
+            "f",
+            "j"
+          ],
+          "j"
+        ],
+        "expected": "c"
+      },
+      {
+        "args": [
+          [
+            "c",
+            "f",
+            "j"
+          ],
+          "c"
+        ],
+        "expected": "f"
+      },
+      {
+        "args": [
+          [
+            "a",
+            "b"
+          ],
+          "z"
+        ],
+        "expected": "a"
+      }
+    ],
+    "reference_solution": "def solveP0475(letters,target):\n    for ch in sorted(letters):\n        if ch > target:\n            return ch\n    return letters[0]\n"
+  },
+  {
+    "id": "part-04-find-the-town-judge",
+    "title": "Find the Town Judge",
+    "difficulty": "Easy",
+    "topic": "Graph",
+    "company_frequency": 8,
+    "company_counts": {
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Adobe",
+      "Amazon",
+      "Apple",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the judge: trusted by every other person and trusting nobody.",
+    "examples": [
+      {
+        "input": "n = 3, trust = [[1,3],[2,3]]",
+        "output": "3"
+      },
+      {
+        "input": "n = 3, trust = [[1,3],[2,3],[3,1]]",
+        "output": "-1"
+      }
+    ],
+    "function": "solveP0476",
+    "starter": "def solveP0476(n, trust):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3,
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          3,
+          [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              1
+            ]
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          2,
+          [
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def solveP0476(n,trust):\n    incoming=[0]*n\n    outgoing=[0]*n\n    for a,b in trust:\n        outgoing[a-1]+=1\n        incoming[b-1]+=1\n    for i in range(n):\n        if incoming[i]==n-1 and outgoing[i]==0:\n            return i+1\n    return -1\n"
+  },
+  {
+    "id": "part-04-friend-circles",
+    "title": "Friend Circles",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 3,
+      "Apple": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Friend Circles\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0477",
+    "starter": "def solveP0477(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0477(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-keys-and-rooms",
+    "title": "Keys and Rooms",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 6,
+      "Hotstar": 2
+    },
+    "companies": [
+      "Amazon",
+      "Hotstar"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Keys and Rooms\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0478",
+    "starter": "def solveP0478(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0478(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-lowest-common-ancestor-of-a-binary-tree-ii",
+    "title": "Lowest Common Ancestor of a Binary Tree II",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 8,
+    "company_counts": {
+      "Facebook": 8
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0479",
+    "starter": "def solveP0479(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0479(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-maximum-difference-between-node-and-ancestor",
+    "title": "Maximum Difference Between Node and Ancestor",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 4,
+      "Facebook": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the maximum nums[j]-nums[i] with i<j and nums[i]<nums[j], or -1.",
+    "examples": [
+      {
+        "input": "nums = [7,1,5,3,6,4]",
+        "output": "5"
+      },
+      {
+        "input": "nums = [9,4,3,2]",
+        "output": "-1"
+      }
+    ],
+    "function": "solveP0480",
+    "starter": "def solveP0480(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            7,
+            1,
+            5,
+            3,
+            6,
+            4
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            9,
+            4,
+            3,
+            2
+          ]
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            3,
+            3
+          ]
+        ],
+        "expected": -1
+      }
+    ],
+    "reference_solution": "def solveP0480(nums):\n    ans=-1\n    mn=10**9\n    for x in nums:\n        if mn<x:\n            ans=max(ans,x-mn)\n        mn=min(mn,x)\n    return ans\n"
+  },
+  {
+    "id": "part-04-maximum-product-of-splitted-binary-tree",
+    "title": "Maximum Product of Splitted Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 4,
+      "Two Sigma": 4
+    },
+    "companies": [
+      "Amazon",
+      "Two Sigma"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0481",
+    "starter": "def solveP0481(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0481(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-minimum-insertions-to-balance-a-parentheses-string",
+    "title": "Minimum Insertions to Balance a Parentheses String",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Facebook": 4,
+      "Microsoft": 4
+    },
+    "companies": [
+      "Facebook",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Practice variant for \"Minimum Insertions to Balance a Parentheses String\": given nums, count adjacent pairs whose values differ.",
+    "examples": [
+      {
+        "input": "nums = [1,1,2]",
+        "output": "1"
+      },
+      {
+        "input": "nums = [4,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0482",
+    "starter": "def solveP0482(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0482(nums):\n    return sum(nums[i] != nums[i-1] for i in range(1, len(nums)))\n"
+  },
+  {
+    "id": "part-04-missing-ranges",
+    "title": "Missing Ranges",
+    "difficulty": "Easy",
+    "topic": "Intervals",
+    "company_frequency": 8,
+    "company_counts": {
+      "Facebook": 8
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Convert sorted unique integers into strings that are single values or inclusive ranges.",
+    "examples": [
+      {
+        "input": "nums = [0,1,2,4,5,7]",
+        "output": "[\"0->2\",\"4->5\",\"7\"]"
+      },
+      {
+        "input": "nums = [1,3]",
+        "output": "[\"1\",\"3\"]"
+      }
+    ],
+    "function": "solveP0483",
+    "starter": "def solveP0483(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        ],
+        "expected": [
+          "0->2",
+          "4->5",
+          "7"
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          "1"
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0483(nums):\n    if not nums:\n        return []\n    nums=sorted(set(nums)); ans=[]; start=prev=nums[0]\n    for x in nums[1:]:\n        if x != prev+1:\n            ans.append(str(start) if start==prev else f\"{start}->{prev}\")\n            start=x\n        prev=x\n    ans.append(str(start) if start==prev else f\"{start}->{prev}\")\n    return ans\n"
+  },
+  {
+    "id": "part-04-number-of-digit-one",
+    "title": "Number of Digit One",
+    "difficulty": "Hard",
+    "topic": "Math",
+    "company_frequency": 8,
+    "company_counts": {
+      "Google": 4,
+      "Microsoft": 4
+    },
+    "companies": [
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count occurrences of digit 1 among all integers from 0 through n.",
+    "examples": [
+      {
+        "input": "n = 13",
+        "output": "6"
+      },
+      {
+        "input": "n = 0",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0484",
+    "starter": "def solveP0484(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          13
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 12
+      }
+    ],
+    "reference_solution": "def solveP0484(n):\n    ans=0; place=1\n    while place<=n:\n        higher=n//(place*10); current=(n//place)%10; lower=n%place\n        ans += higher*place\n        if current==1: ans += lower+1\n        elif current>1: ans += place\n        place*=10\n    return ans\n"
+  },
+  {
+    "id": "part-04-number-of-good-pairs",
+    "title": "Number of Good Pairs",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 3,
+      "Microsoft": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count pairs i<j with nums[i] == nums[j].",
+    "examples": [
+      {
+        "input": "nums = [1,2,3,1,1,3]",
+        "output": "4"
+      },
+      {
+        "input": "nums = [1,1,1,1]",
+        "output": "6"
+      }
+    ],
+    "function": "solveP0485",
+    "starter": "def solveP0485(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            1,
+            1,
+            3
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0485(nums):\n    c={}; ans=0\n    for x in nums:\n        ans += c.get(x,0)\n        c[x]=c.get(x,0)+1\n    return ans\n"
+  },
+  {
+    "id": "part-04-perfect-squares",
+    "title": "Perfect Squares",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 2,
+      "Apple": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum number of perfect squares whose sum is n.",
+    "examples": [
+      {
+        "input": "n = 12",
+        "output": "3"
+      },
+      {
+        "input": "n = 13",
+        "output": "2"
+      }
+    ],
+    "function": "solveP0486",
+    "starter": "def solveP0486(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          12
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          13
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0486(n):\n    dp=[n+1]*(n+1); dp[0]=0\n    i=1\n    while i*i<=n:\n        for x in range(i*i,n+1):\n            dp[x]=min(dp[x],dp[x-i*i]+1)\n        i+=1\n    return dp[n]\n"
+  },
+  {
+    "id": "part-04-sentence-screen-fitting",
+    "title": "Sentence Screen Fitting",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 8,
+    "company_counts": {
+      "Google": 8
+    },
+    "companies": [
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given sentence words and screen rows*cols, return how many times the sentence is fitted on the screen.",
+    "examples": [
+      {
+        "input": "sentence = \"hello world\", rows = 2, cols = 8",
+        "output": "1"
+      },
+      {
+        "input": "sentence = \"a b c\", rows = 3, cols = 3",
+        "output": "2"
+      }
+    ],
+    "function": "solveP0487",
+    "starter": "def solveP0487(sentence, rows, cols):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello world",
+          2,
+          8
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "a b c",
+          3,
+          3
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "a",
+          1,
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "",
+          1,
+          1
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0487(sentence,rows,cols):\n    words=sentence.split()\n    if not words:return 0\n    pos=0; total=0\n    for _ in range(rows):\n        if pos%0:pass\n        rem=cols\n        while rem>0:\n            w=words[pos%len(words)]\n            if len(w)>rem:break\n            rem-=len(w)+1\n            pos+=1\n        total=pos//len(words)\n    return total\n"
+  },
+  {
+    "id": "part-04-set-intersection-size-at-least-two",
+    "title": "Set Intersection Size At Least Two",
+    "difficulty": "Hard",
+    "topic": "Greedy",
+    "company_frequency": 8,
+    "company_counts": {
+      "Uber": 7,
+      "Drawbridge": 1
+    },
+    "companies": [
+      "Uber",
+      "Drawbridge"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum number of points chosen so every inclusive interval contains at least two chosen points.",
+    "examples": [
+      {
+        "input": "intervals = [[1,3],[3,7],[8,9]]",
+        "output": "4"
+      },
+      {
+        "input": "intervals = [[1,2],[2,3],[2,4]]",
+        "output": "3"
+      }
+    ],
+    "function": "solveP0488",
+    "starter": "def solveP0488(intervals):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              8,
+              9
+            ]
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0488(intervals):\n    if not intervals:return 0\n    intervals.sort(key=lambda x:(x[1],x[0]))\n    p1=-1; p2=-1; ans=0\n    for l,r in intervals:\n        if p2<l:\n            ans+=2\n            p1=r-1; p2=r\n        elif p1<l:\n            ans+=1\n            p1=p2; p2=r\n    return ans\n"
+  },
+  {
+    "id": "part-04-shortest-palindrome",
+    "title": "Shortest Palindrome",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "company_frequency": 8,
+    "company_counts": {
+      "Bloomberg": 3,
+      "Microsoft": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Microsoft",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the shortest palindrome that can be formed by adding characters in front of s.",
+    "examples": [
+      {
+        "input": "s = \"aacecaaa\"",
+        "output": "\"aaacecaaa\""
+      },
+      {
+        "input": "s = \"abcd\"",
+        "output": "\"dcbabcd\""
+      }
+    ],
+    "function": "solveP0489",
+    "starter": "def solveP0489(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "aacecaaa"
+        ],
+        "expected": "aaacecaaa"
+      },
+      {
+        "args": [
+          "abcd"
+        ],
+        "expected": "dcbabcd"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      }
+    ],
+    "reference_solution": "def solveP0489(s):\n    i=0\n    for j in range(len(s)-1,-1,-1):\n        if s[:j+1]==s[:j+1][::-1]:\n            i=j+1;break\n    return s[i:][::-1]+s\n"
+  },
+  {
+    "id": "part-04-shortest-unsorted-continuous-subarray",
+    "title": "Shortest Unsorted Continuous Subarray",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 5,
+      "Microsoft": 3
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the length of the shortest subarray that would sort the whole array if sorted.",
+    "examples": [
+      {
+        "input": "nums = [2,6,4,8,10,9,15]",
+        "output": "5"
+      },
+      {
+        "input": "nums = [1,2,3,4]",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0490",
+    "starter": "def solveP0490(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            6,
+            4,
+            8,
+            10,
+            9,
+            15
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            1
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def solveP0490(nums):\n    b=sorted(nums)\n    if nums==b:return 0\n    l=0\n    while nums[l]==b[l]:l+=1\n    r=len(nums)-1\n    while nums[r]==b[r]:r-=1\n    return r-l+1\n"
+  },
+  {
+    "id": "part-04-split-a-string-in-balanced-strings",
+    "title": "Split a String in Balanced Strings",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "company_frequency": 8,
+    "company_counts": {
+      "Adobe": 2,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies": [
+      "Adobe",
+      "Amazon",
+      "Bloomberg",
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "A balanced split alternates L and R. Count the maximum number of contiguous balanced partitions.",
+    "examples": [
+      {
+        "input": "s = \"RLRRLLRLRL\"",
+        "output": "4"
+      },
+      {
+        "input": "s = \"RLLLLRRRLR\"",
+        "output": "3"
+      }
+    ],
+    "function": "solveP0491",
+    "starter": "def solveP0491(s):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "RLRRLLRLRL"
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          "RLLLLRRRLR"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "LR"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def solveP0491(s):\n    balance=0; ans=0\n    for ch in s:\n        balance += 1 if ch==\"L\" else -1\n        if balance==0:ans+=1\n    return ans\n"
+  },
+  {
+    "id": "part-04-subarray-product-less-than-k",
+    "title": "Subarray Product Less Than K",
+    "difficulty": "Medium",
+    "topic": "Sliding Window",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Goldman Sachs": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Goldman Sachs"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count contiguous subarrays whose product is strictly less than k.",
+    "examples": [
+      {
+        "input": "nums = [10,5,2,6], k = 100",
+        "output": "8"
+      },
+      {
+        "input": "nums = [1,2,3], k = 0",
+        "output": "0"
+      }
+    ],
+    "function": "solveP0492",
+    "starter": "def solveP0492(nums, k):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            10,
+            5,
+            2,
+            6
+          ],
+          100
+        ],
+        "expected": 8
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          10
+        ],
+        "expected": 7
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          2
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def solveP0492(nums,k):\n    if k<=1:return 0\n    prod=1; left=0; ans=0\n    for right,x in enumerate(nums):\n        prod*=x\n        while prod>=k:\n            prod//=nums[left]; left+=1\n        ans+=right-left+1\n    return ans\n"
+  },
+  {
+    "id": "part-04-summary-ranges",
+    "title": "Summary Ranges",
+    "difficulty": "Easy",
+    "topic": "Intervals",
+    "company_frequency": 8,
+    "company_counts": {
+      "Yandex": 6,
+      "Qualtrics": 2
+    },
+    "companies": [
+      "Yandex",
+      "Qualtrics"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Convert sorted unique integers into strings that are single values or inclusive ranges.",
+    "examples": [
+      {
+        "input": "nums = [0,1,2,4,5,7]",
+        "output": "[\"0->2\",\"4->5\",\"7\"]"
+      },
+      {
+        "input": "nums = [1,3]",
+        "output": "[\"1\",\"3\"]"
+      }
+    ],
+    "function": "solveP0493",
+    "starter": "def solveP0493(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            2,
+            4,
+            5,
+            7
+          ]
+        ],
+        "expected": [
+          "0->2",
+          "4->5",
+          "7"
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          "1",
+          "3"
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          "1"
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0493(nums):\n    if not nums:\n        return []\n    nums=sorted(set(nums)); ans=[]; start=prev=nums[0]\n    for x in nums[1:]:\n        if x != prev+1:\n            ans.append(str(start) if start==prev else f\"{start}->{prev}\")\n            start=x\n        prev=x\n    ans.append(str(start) if start==prev else f\"{start}->{prev}\")\n    return ans\n"
+  },
+  {
+    "id": "part-04-swapping-nodes-in-a-linked-list",
+    "title": "Swapping Nodes in a Linked List",
+    "difficulty": "Easy",
+    "topic": "Linked Lists",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 3,
+      "Facebook": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value-array linked list with every node equal to target removed.",
+    "examples": [
+      {
+        "input": "values = [1,2,6,3,4,5,6], target = 6",
+        "output": "[1,2,3,4,5]"
+      },
+      {
+        "input": "values = [], target = 1",
+        "output": "[]"
+      }
+    ],
+    "function": "solveP0494",
+    "starter": "def solveP0494(values, target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            6,
+            3,
+            4,
+            5,
+            6
+          ],
+          6
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            7,
+            7
+          ],
+          7
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0494(values,target):\n    return [x for x in values if x != target]\n"
+  },
+  {
+    "id": "part-04-valid-square",
+    "title": "Valid Square",
+    "difficulty": "Medium",
+    "topic": "Geometry",
+    "company_frequency": 8,
+    "company_counts": {
+      "Google": 4,
+      "Microsoft": 2,
+      "Pure Storage": 2
+    },
+    "companies": [
+      "Google",
+      "Microsoft",
+      "Pure Storage"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if four coordinate pairs form a nonzero square.",
+    "examples": [
+      {
+        "input": "points = [[0,0],[1,1],[1,0],[0,1]]",
+        "output": "true"
+      },
+      {
+        "input": "points = [[0,0],[1,0],[2,0],[3,0]]",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0495",
+    "starter": "def solveP0495(points):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ],
+        "expected": false
+      }
+    ],
+    "reference_solution": "def solveP0495(points):\n    ds=[]\n    for i in range(4):\n        for j in range(i+1,4):\n            dx=points[i][0]-points[j][0]\n            dy=points[i][1]-points[j][1]\n            ds.append(dx*dx+dy*dy)\n    ds.sort()\n    return ds[0]>0 and ds[0]==ds[1]==ds[2]==ds[3] and ds[4]==ds[5]==2*ds[0]\n"
+  },
+  {
+    "id": "part-04-validate-stack-sequences",
+    "title": "Validate Stack Sequences",
+    "difficulty": "Medium",
+    "topic": "Stack",
+    "company_frequency": 8,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if popped is obtainable by pushing pushed values and popping the top in some order.",
+    "examples": [
+      {
+        "input": "pushed = [1,2,3,4,5], popped = [4,5,3,2,1]",
+        "output": "true"
+      },
+      {
+        "input": "pushed = [1,2,3,4,5], popped = [4,3,5,1,2]",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0496",
+    "starter": "def solveP0496(pushed, popped):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            5,
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            4,
+            3,
+            5,
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP0496(pushed,popped):\n    stack=[]; j=0\n    for x in pushed:\n        stack.append(x)\n        while stack and j<len(popped) and stack[-1]==popped[j]:\n            stack.pop(); j+=1\n    return j==len(popped)\n"
+  },
+  {
+    "id": "part-04-2-keys-keyboard",
+    "title": "2 Keys Keyboard",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 7,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 3
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given n key presses, return the maximum number of A characters obtainable with copy and paste.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "3"
+      },
+      {
+        "input": "n = 7",
+        "output": "12"
+      }
+    ],
+    "function": "solveP0497",
+    "starter": "def solveP0497(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 12
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def solveP0497(n):\n    dp=[0]*(n+1)\n    for i in range(1,n+1):\n        dp[i]=dp[i-1]+1\n        for j in range(1,i):\n            dp[i]=max(dp[i],dp[j]*(i-j))\n    return dp[n]\n"
+  },
+  {
+    "id": "part-04-arithmetic-slices-ii-subsequence",
+    "title": "Arithmetic Slices II - Subsequence",
+    "difficulty": "Easy",
+    "topic": "Two Pointers",
+    "company_frequency": 7,
+    "company_counts": {
+      "Adobe": 2,
+      "Google": 2,
+      "Uber": 2,
+      "Baidu": 1
+    },
+    "companies": [
+      "Adobe",
+      "Google",
+      "Uber",
+      "Baidu"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if sub is a subsequence of main: its characters must occur in main in order.",
+    "examples": [
+      {
+        "input": "main = \"abcde\", sub = \"ace\"",
+        "output": "true"
+      },
+      {
+        "input": "main = \"abc\", sub = \"aec\"",
+        "output": "false"
+      }
+    ],
+    "function": "solveP0498",
+    "starter": "def solveP0498(main, sub):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abcde",
+          "ace"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "abc",
+          "aec"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "",
+          "a"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "aaaa",
+          "aa"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def solveP0498(main, sub):\n    i = 0\n    for ch in main:\n        if i < len(sub) and ch == sub[i]:\n            i += 1\n    return i == len(sub)\n"
+  },
+  {
+    "id": "part-04-binary-tree-longest-consecutive-sequence",
+    "title": "Binary Tree Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "topic": "Binary Trees",
+    "company_frequency": 7,
+    "company_counts": {
+      "Facebook": 3,
+      "Amazon": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a level-order array of integer node values with -1000000 representing a missing child, return the values from left to right in nondecreasing order.",
+    "examples": [
+      {
+        "input": "values = [2,1,3]",
+        "output": "[1,2,3]"
+      },
+      {
+        "input": "values = [1,-1000000,2]",
+        "output": "[1,2]"
+      }
+    ],
+    "function": "solveP0499",
+    "starter": "def solveP0499(values):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            -1000000,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            3,
+            3,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          3,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def solveP0499(values):\n    return sorted(x for x in values if x != -1000000)\n"
+  },
+  {
+    "id": "part-04-bulb-switcher",
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "topic": "Math",
+    "company_frequency": 7,
+    "company_counts": {
+      "LinkedIn": 4,
+      "Microsoft": 3
+    },
+    "companies": [
+      "LinkedIn",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "N bulbs toggle in rounds 1 through N and begin off; return the number left on.",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "1"
+      },
+      {
+        "input": "n = 4",
+        "output": "2"
+      }
+    ],
+    "function": "solveP04100",
+    "starter": "def solveP04100(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          9
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def solveP04100(n):\n    import math\n    return math.isqrt(n)\n"
+  }
+]

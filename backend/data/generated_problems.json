@@ -1,0 +1,238 @@
+[
+  {
+    "id": "gen-uniquecharacterssubstring",
+    "title": "UniqueCharactersSubstring",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "generated": true,
+    "statement": "Given a string, find the length of the longest substring without repeating characters.",
+    "examples": [
+      {
+        "input": "abcabcbb",
+        "output": "3"
+      },
+      {
+        "input": "bbbbb",
+        "output": "1"
+      }
+    ],
+    "function": "longest_unique_substring_length",
+    "starter": "def longest_unique_substring_length(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "abcabcbb"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "bbbbb"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          "pwwkew"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ],
+    "solution": "def longest_unique_substring_length(s):\n    char_index_map = {}\n    max_length = 0\n    start = 0\n    for end in range(len(s)):\n        if s[end] in char_index_map:\n            start = max(start, char_index_map[s[end]] + 1)\n        char_index_map[s[end]] = end\n        max_length = max(max_length, end - start + 1)\n    return max_length"
+  },
+  {
+    "id": "gen-longest-consecutive-sequence",
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "generated": true,
+    "statement": "Given an unsorted array of integers nums, return the length of the longest consecutive elements sequence. You must write an algorithm that runs in O(n) time complexity using a hash set. If the input array is empty, the function should return 0.",
+    "examples": [
+      {
+        "input": "nums = [100, 4, 200, 1, 3, 2]",
+        "output": "4"
+      },
+      {
+        "input": "nums = [0, 3, 7, 2, 5, 8, 4, 6, 0, 1]",
+        "output": "9"
+      }
+    ],
+    "function": "longest_consecutive",
+    "starter": "def longest_consecutive(nums: list[int]):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            100,
+            4,
+            200,
+            1,
+            3,
+            2
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            0,
+            3,
+            7,
+            2,
+            5,
+            8,
+            4,
+            6,
+            0,
+            1
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            9,
+            1,
+            4,
+            7,
+            3,
+            -1,
+            0,
+            5,
+            8,
+            -1,
+            6
+          ]
+        ],
+        "expected": 7
+      }
+    ],
+    "solution": "def longest_consecutive(nums: list[int]) -> int:\n    num_set = set(nums)\n    longest = 0\n    for num in num_set:\n        if num - 1 not in num_set:\n            current_num = num\n            current_streak = 1\n            while current_num + 1 in num_set:\n                current_num += 1\n                current_streak += 1\n            longest = max(longest, current_streak)\n    return longest"
+  },
+  {
+    "id": "gen-group-shifted-strings",
+    "title": "Group Shifted Strings",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [],
+    "generated": true,
+    "statement": "Given an array of strings, group all strings that belong to the same shifting sequence. You can shift a string by shifting each of its letters to its successive letter, wrapping around from 'z' to 'a' if necessary. Return the groups of shifted strings. The order of the groups or the strings within each group does not matter.",
+    "examples": [
+      {
+        "input": "strings = [\"abc\", \"bcd\", \"acef\", \"xyz\", \"az\", \"ba\", \"a\", \"z\"]",
+        "output": "[[\"abc\", \"bcd\", \"xyz\"], [\"acef\"], [\"az\", \"ba\"], [\"a\", \"z\"]]"
+      },
+      {
+        "input": "strings = [\"a\"]",
+        "output": "[[\"a\"]]"
+      }
+    ],
+    "function": "group_shifted_strings",
+    "starter": "def group_shifted_strings(strings: list[str]):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "abc",
+            "bcd",
+            "acef",
+            "xyz",
+            "az",
+            "ba",
+            "a",
+            "z"
+          ]
+        ],
+        "expected": [
+          [
+            "abc",
+            "bcd",
+            "xyz"
+          ],
+          [
+            "acef"
+          ],
+          [
+            "az",
+            "ba"
+          ],
+          [
+            "a",
+            "z"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "a"
+          ]
+        ],
+        "expected": [
+          [
+            "a"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "eqdf",
+            "qcjk"
+          ]
+        ],
+        "expected": [
+          [
+            "eqdf"
+          ],
+          [
+            "qcjk"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "ab",
+            "ba",
+            "cd",
+            "dc"
+          ]
+        ],
+        "expected": [
+          [
+            "ab",
+            "cd"
+          ],
+          [
+            "ba",
+            "dc"
+          ]
+        ]
+      }
+    ],
+    "solution": "from collections import defaultdict\n\ndef group_shifted_strings(strings: list[str]) -> list[list[str]]:\n    groups = defaultdict(list)\n    for s in strings:\n        key = []\n        for i in range(len(s) - 1):\n            diff = (ord(s[i + 1]) - ord(s[i])) % 26\n            key.append(diff)\n        groups[tuple(key)].append(s)\n    return list(groups.values())"
+  }
+]

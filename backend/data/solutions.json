@@ -1,0 +1,5 @@
+{
+  "two-sum": "def twoSum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return [seen[complement], i]\n        seen[num] = i",
+  "contains-duplicate": "def containsDuplicate(nums):\n    seen = set()\n    for num in nums:\n        if num in seen:\n            return True\n        seen.add(num)\n    return False",
+  "cp500-p1-001": "from collections import OrderedDict\n\ndef lruCache(capacity, operations):\n    cache = OrderedDict()\n    result = []\n    for op in operations:\n        if len(op) == 1:\n            key = op[0]\n            if key not in cache:\n                result.append(-1)\n            else:\n                cache.move_to_end(key)\n                result.append(cache[key])\n        elif len(op) == 2:\n            key, value = op\n            if key in cache:\n                cache.move_to_end(key)\n            cache[key] = value\n            if len(cache) > capacity:\n                cache.popitem(last=False)\n    return result"
+}

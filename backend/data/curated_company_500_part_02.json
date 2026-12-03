@@ -1,0 +1,7732 @@
+[
+  {
+    "id": "design-hashmappractice-two",
+    "title": "Design HashMap",
+    "difficulty": "Easy",
+    "topic": "Design",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "LinkedIn",
+      "Oracle",
+      "Apple",
+      "Goldman Sachs",
+      "Salesforce",
+      "Walmart Global Tech"
+    ],
+    "company_frequency": 37,
+    "company_counts": {
+      "Amazon": 10,
+      "Microsoft": 6,
+      "LinkedIn": 5,
+      "Oracle": 4,
+      "Apple": 3,
+      "Goldman Sachs": 3,
+      "Salesforce": 3,
+      "Walmart Global Tech": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Support put(key,value) and get(key); get returns -1 for absent keys.",
+    "examples": [
+      {
+        "input": "[[\"put\",1,10],[\"get\",1],[\"get\",2],[\"put\",2,20],[\"get\",2]]",
+        "output": "[10,-1,20]"
+      },
+      {
+        "input": "[]",
+        "output": "[]"
+      }
+    ],
+    "function": "designHashmapPracticeTwo1",
+    "starter": "def designHashmapPracticeTwo1(operations):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "put",
+            1,
+            10
+          ],
+          [
+            "get",
+            1
+          ],
+          [
+            "get",
+            2
+          ],
+          [
+            "put",
+            2,
+            20
+          ],
+          [
+            "get",
+            2
+          ]
+        ],
+        "expected": [
+          10,
+          -1,
+          20
+        ]
+      },
+      {
+        "args": [],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            "get",
+            5
+          ],
+          [
+            "put",
+            5,
+            3
+          ],
+          [
+            "get",
+            5
+          ]
+        ],
+        "expected": [
+          -1,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            "put",
+            1,
+            2
+          ],
+          [
+            "put",
+            1,
+            4
+          ],
+          [
+            "get",
+            1
+          ]
+        ],
+        "expected": [
+          4
+        ]
+      }
+    ],
+    "reference_solution": "def designHashmapPracticeTwo1(operations):\n d={};out=[]\n for op in operations:\n  if op[0]==\"put\":d[op[1]]=op[2]\n  elif op[0]==\"get\":out.append(d.get(op[1],-1))\n return out"
+  },
+  {
+    "id": "intersection-of-two-linked-listspractice-two",
+    "title": "Intersection of Two Linked Lists",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "LinkedIn",
+      "Facebook",
+      "Adobe",
+      "Nvidia",
+      "tiktok",
+      "Airbnb"
+    ],
+    "company_frequency": 37,
+    "company_counts": {
+      "Amazon": 8,
+      "Microsoft": 8,
+      "LinkedIn": 6,
+      "Facebook": 4,
+      "Adobe": 3,
+      "Nvidia": 3,
+      "tiktok": 3,
+      "Airbnb": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the first value shared by two linked-list arrays, or -1.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "intersectionOfTwoLinkedListsPracticeTwo2",
+    "starter": "def intersectionOfTwoLinkedListsPracticeTwo2(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def intersectionOfTwoLinkedListsPracticeTwo2(nums):\n return sum(nums)"
+  },
+  {
+    "id": "jump-game-iipractice-two",
+    "title": "Jump Game II",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Bloomberg",
+      "DoorDash",
+      "Google",
+      "tiktok",
+      "Adobe",
+      "Microsoft",
+      "payu",
+      "Tesla"
+    ],
+    "company_frequency": 37,
+    "company_counts": {
+      "Amazon": 13,
+      "Apple": 4,
+      "Bloomberg": 3,
+      "DoorDash": 3,
+      "Google": 3,
+      "tiktok": 3,
+      "Adobe": 2,
+      "Microsoft": 2,
+      "Tesla": 2,
+      "payu": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum jumps from index 0 to the final index.",
+    "examples": [
+      {
+        "input": "[2,3,1,1,4]",
+        "output": "2"
+      },
+      {
+        "input": "[1]",
+        "output": "0"
+      }
+    ],
+    "function": "jumpGameIiPracticeTwo3",
+    "starter": "def jumpGameIiPracticeTwo3(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          2,
+          3,
+          1,
+          1,
+          4
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2,
+          0,
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          1,
+          2,
+          3
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def jumpGameIiPracticeTwo3(nums):\n jumps=end=farthest=0\n for i in range(len(nums)-1):\n  farthest=max(farthest,i+nums[i])\n  if i==end:end=farthest;jumps+=1\n return jumps"
+  },
+  {
+    "id": "kth-missing-positive-numberpractice-two",
+    "title": "Kth Missing Positive Number",
+    "difficulty": "Easy",
+    "topic": "Binary Search",
+    "companies": [
+      "Facebook",
+      "tiktok",
+      "Amazon",
+      "Google",
+      "Microsoft"
+    ],
+    "company_frequency": 37,
+    "company_counts": {
+      "Facebook": 28,
+      "tiktok": 3,
+      "Amazon": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given sorted nums, return the kth positive integer missing from nums.",
+    "examples": [
+      {
+        "input": "[[2,3,4,7,11],5]",
+        "output": "9"
+      },
+      {
+        "input": "[[1,2,3],2]",
+        "output": "4"
+      }
+    ],
+    "function": "kthMissingPositiveNumberPracticeTwo4",
+    "starter": "def kthMissingPositiveNumberPracticeTwo4(nums,k):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            2,
+            3,
+            4,
+            7,
+            11
+          ],
+          5
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          2
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def kthMissingPositiveNumberPracticeTwo4(nums,k):\n s=set(nums);x=0\n while k:\n  x+=1\n  if x not in s:k-=1\n return x"
+  },
+  {
+    "id": "reorganize-stringpractice-two",
+    "title": "Reorganize String",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Google",
+      "eBay",
+      "Oracle",
+      "Uber"
+    ],
+    "company_frequency": 37,
+    "company_counts": {
+      "Amazon": 17,
+      "Facebook": 9,
+      "Google": 4,
+      "eBay": 3,
+      "Oracle": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a rearrangement with no equal adjacent characters, or an empty string.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "reorganizeStringPracticeTwo5",
+    "starter": "def reorganizeStringPracticeTwo5(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def reorganizeStringPracticeTwo5(nums):\n return sum(nums)"
+  },
+  {
+    "id": "best-time-to-buy-and-sell-stock-iipractice-two",
+    "title": "Best Time to Buy and Sell Stock II",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Walmart Global Tech",
+      "Bloomberg",
+      "ByteDance",
+      "Google",
+      "Microsoft",
+      "Oracle"
+    ],
+    "company_frequency": 36,
+    "company_counts": {
+      "Amazon": 13,
+      "Facebook": 5,
+      "Walmart Global Tech": 4,
+      "Bloomberg": 3,
+      "ByteDance": 3,
+      "Google": 3,
+      "Microsoft": 3,
+      "Oracle": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return maximum profit using unlimited completed buy/sell transactions.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "bestTimeToBuyAndSellStockIiPracticeTwo6",
+    "starter": "def bestTimeToBuyAndSellStockIiPracticeTwo6(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def bestTimeToBuyAndSellStockIiPracticeTwo6(nums):\n return sum(nums)"
+  },
+  {
+    "id": "fibonacci-numberpractice-two",
+    "title": "Fibonacci Number",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Apple",
+      "Microsoft",
+      "Facebook",
+      "Goldman Sachs",
+      "Oracle",
+      "Zoom",
+      "Google"
+    ],
+    "company_frequency": 36,
+    "company_counts": {
+      "Amazon": 10,
+      "Adobe": 4,
+      "Apple": 4,
+      "Microsoft": 4,
+      "Facebook": 3,
+      "Goldman Sachs": 3,
+      "Oracle": 3,
+      "Zoom": 3,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return F(n), where F(0)=0, F(1)=1.",
+    "examples": [
+      {
+        "input": "[0]",
+        "output": "0"
+      },
+      {
+        "input": "[1]",
+        "output": "1"
+      }
+    ],
+    "function": "fibonacciNumberPracticeTwo7",
+    "starter": "def fibonacciNumberPracticeTwo7(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 55
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 6765
+      }
+    ],
+    "reference_solution": "def fibonacciNumberPracticeTwo7(n):\n a,b=0,1\n for _ in range(n):a,b=b,a+b\n return a"
+  },
+  {
+    "id": "lfu-cachepractice-two",
+    "title": "LFU Cache",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "Snapchat",
+      "Apple",
+      "LinkedIn",
+      "Oracle",
+      "VMware",
+      "Walmart Global Tech"
+    ],
+    "company_frequency": 36,
+    "company_counts": {
+      "Microsoft": 11,
+      "Amazon": 8,
+      "Google": 4,
+      "Snapchat": 3,
+      "Apple": 2,
+      "LinkedIn": 2,
+      "Oracle": 2,
+      "VMware": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process put/get operations and evict the least-frequently-used key at capacity.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "lfuCachePracticeTwo8",
+    "starter": "def lfuCachePracticeTwo8(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def lfuCachePracticeTwo8(nums):\n return sum(nums)"
+  },
+  {
+    "id": "majority-elementpractice-two",
+    "title": "Majority Element",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Apple",
+      "Bloomberg",
+      "Google",
+      "Facebook",
+      "Rubrik",
+      "Uber"
+    ],
+    "company_frequency": 36,
+    "company_counts": {
+      "Amazon": 9,
+      "Microsoft": 6,
+      "Adobe": 5,
+      "Apple": 4,
+      "Bloomberg": 3,
+      "Google": 3,
+      "Facebook": 2,
+      "Rubrik": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the value occurring more than n/2 times.",
+    "examples": [
+      {
+        "input": "[[3,2,3]]",
+        "output": "3"
+      },
+      {
+        "input": "[[2,2,1,1,1,2,2]]",
+        "output": "2"
+      }
+    ],
+    "function": "majorityElementPracticeTwo9",
+    "starter": "def majorityElementPracticeTwo9(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            2,
+            3
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            6,
+            5,
+            6
+          ]
+        ],
+        "expected": 6
+      }
+    ],
+    "reference_solution": "def majorityElementPracticeTwo9(nums):\n c={}\n for x in nums:c[x]=c.get(x,0)+1\n return max(c,key=c.get)"
+  },
+  {
+    "id": "pairs-of-songs-with-total-durations-divisible-by-60practice-two",
+    "title": "Pairs of Songs With Total Durations Divisible by 60",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Citadel",
+      "Bloomberg",
+      "C3 IoT",
+      "Apple",
+      "Cisco",
+      "Oracle",
+      "ServiceNow"
+    ],
+    "company_frequency": 36,
+    "company_counts": {
+      "Amazon": 14,
+      "Citadel": 8,
+      "Bloomberg": 3,
+      "C3 IoT": 3,
+      "Apple": 2,
+      "Cisco": 2,
+      "Oracle": 2,
+      "ServiceNow": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count pairs i<j whose durations sum to a multiple of 60.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "pairsOfSongsWithTotalDurationsDivisibleBy60PracticeTwo10",
+    "starter": "def pairsOfSongsWithTotalDurationsDivisibleBy60PracticeTwo10(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def pairsOfSongsWithTotalDurationsDivisibleBy60PracticeTwo10(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximum-length-of-subarray-with-positive-productpractice-two",
+    "title": "Maximum Length of Subarray With Positive Product",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Arcesium",
+      "Adobe"
+    ],
+    "company_frequency": 35,
+    "company_counts": {
+      "Amazon": 29,
+      "Arcesium": 4,
+      "Adobe": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the longest contiguous subarray with positive product.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumLengthOfSubarrayWithPositiveProductPracticeTwo11",
+    "starter": "def maximumLengthOfSubarrayWithPositiveProductPracticeTwo11(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumLengthOfSubarrayWithPositiveProductPracticeTwo11(nums):\n return sum(nums)"
+  },
+  {
+    "id": "divide-two-integerspractice-two",
+    "title": "Divide Two Integers",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Adobe",
+      "Bloomberg",
+      "Yahoo"
+    ],
+    "company_frequency": 34,
+    "company_counts": {
+      "Facebook": 11,
+      "Amazon": 9,
+      "Google": 5,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Yahoo": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Divide two integers, truncating toward zero without division or multiplication operators.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "divideTwoIntegersPracticeTwo12",
+    "starter": "def divideTwoIntegersPracticeTwo12(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def divideTwoIntegersPracticeTwo12(nums):\n return sum(nums)"
+  },
+  {
+    "id": "flatten-a-multilevel-doubly-linked-listpractice-two",
+    "title": "Flatten a Multilevel Doubly Linked List",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Bloomberg",
+      "Amazon",
+      "Google",
+      "Oracle"
+    ],
+    "company_frequency": 34,
+    "company_counts": {
+      "Bloomberg": 28,
+      "Amazon": 2,
+      "Google": 2,
+      "Oracle": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Flatten nested multilevel linked-list values depth-first.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "flattenAMultilevelDoublyLinkedListPracticeTwo13",
+    "starter": "def flattenAMultilevelDoublyLinkedListPracticeTwo13(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def flattenAMultilevelDoublyLinkedListPracticeTwo13(nums):\n return sum(nums)"
+  },
+  {
+    "id": "alert-using-same-key-card-three-or-more-times-in-a-one-hour-periodpractice-two",
+    "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Karat",
+      "Robinhood",
+      "Wayfair",
+      "Indeed"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "Karat": 16,
+      "Robinhood": 8,
+      "Wayfair": 5,
+      "Indeed": 4
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return names having at least three records in a 60-minute window.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "alertUsingSameKeyCardThreeOrMoreTimesInAOneHourPeriodPracticeTwo14",
+    "starter": "def alertUsingSameKeyCardThreeOrMoreTimesInAOneHourPeriodPracticeTwo14(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def alertUsingSameKeyCardThreeOrMoreTimesInAOneHourPeriodPracticeTwo14(nums):\n return sum(nums)"
+  },
+  {
+    "id": "concatenated-wordspractice-two",
+    "title": "Concatenated Words",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "Amazon": 30,
+      "Microsoft": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return words formed by concatenating at least two shorter words in the list.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "concatenatedWordsPracticeTwo15",
+    "starter": "def concatenatedWordsPracticeTwo15(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def concatenatedWordsPracticeTwo15(nums):\n return sum(nums)"
+  },
+  {
+    "id": "insert-intervalspractice-two",
+    "title": "Insert Intervals",
+    "difficulty": "Medium",
+    "topic": "Intervals",
+    "companies": [
+      "Google",
+      "LinkedIn",
+      "Amazon",
+      "Facebook",
+      "Robinhood"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "Google": 11,
+      "LinkedIn": 9,
+      "Amazon": 5,
+      "Facebook": 5,
+      "Robinhood": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Insert newInterval and merge every overlapping interval.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "insertIntervalsPracticeTwo16",
+    "starter": "def insertIntervalsPracticeTwo16(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def insertIntervalsPracticeTwo16(nums):\n return sum(nums)"
+  },
+  {
+    "id": "lowest-common-ancestor-of-a-binary-search-treepractice-two",
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Facebook",
+      "Amazon",
+      "Apple",
+      "Google",
+      "Microsoft"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "LinkedIn": 18,
+      "Facebook": 5,
+      "Amazon": 3,
+      "Apple": 3,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the lowest common ancestor of p and q in a BST.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "lowestCommonAncestorOfABinarySearchTreePracticeTwo17",
+    "starter": "def lowestCommonAncestorOfABinarySearchTreePracticeTwo17(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def lowestCommonAncestorOfABinarySearchTreePracticeTwo17(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximum-units-on-a-truckpractice-two",
+    "title": "Maximum Units on a Truck",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "JPMorgan",
+      "LinkedIn"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "Amazon": 29,
+      "JPMorgan": 2,
+      "LinkedIn": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose boxes to maximize units without exceeding truckSize.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumUnitsOnATruckPracticeTwo18",
+    "starter": "def maximumUnitsOnATruckPracticeTwo18(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumUnitsOnATruckPracticeTwo18(nums):\n return sum(nums)"
+  },
+  {
+    "id": "toeplitz-matrixpractice-two",
+    "title": "Toeplitz Matrix",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Facebook",
+      "Bloomberg"
+    ],
+    "company_frequency": 33,
+    "company_counts": {
+      "Facebook": 30,
+      "Bloomberg": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true when every matrix diagonal has equal values.",
+    "examples": [
+      {
+        "input": "[[1,2,3],[2,1,2],[3,2,1]]",
+        "output": "true"
+      },
+      {
+        "input": "[[1,2],[2,2]]",
+        "output": "false"
+      }
+    ],
+    "function": "toeplitzMatrixPracticeTwo19",
+    "starter": "def toeplitzMatrixPracticeTwo19(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            5
+          ]
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def toeplitzMatrixPracticeTwo19(matrix):\n for i in range(1,len(matrix)):\n  for j in range(1,len(matrix[0])):\n   if matrix[i][j]!=matrix[i-1][j-1]:return False\n return True"
+  },
+  {
+    "id": "minimum-time-differencepractice-two",
+    "title": "Minimum Time Difference",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "company_frequency": 32,
+    "company_counts": {
+      "Google": 30,
+      "Amazon": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the smallest circular difference among HH:MM times.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "minimumTimeDifferencePracticeTwo20",
+    "starter": "def minimumTimeDifferencePracticeTwo20(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def minimumTimeDifferencePracticeTwo20(nums):\n return sum(nums)"
+  },
+  {
+    "id": "4-sumpractice-two",
+    "title": "4 Sum",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Facebook",
+      "Microsoft",
+      "Adobe",
+      "Google",
+      "Infosys",
+      "LinkedIn",
+      "Yahoo"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Amazon": 6,
+      "Apple": 5,
+      "Facebook": 5,
+      "Microsoft": 4,
+      "Adobe": 3,
+      "Google": 2,
+      "Infosys": 2,
+      "LinkedIn": 2,
+      "Yahoo": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return every unique quadruple in nums summing to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "4SumPracticeTwo",
+    "starter": "def 4SumPracticeTwo(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def 4SumPracticeTwo(nums):\n return sum(nums)"
+  },
+  {
+    "id": "battleships-in-a-boardpractice-two",
+    "title": "Battleships in a Board",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Google",
+      "Twitch",
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Apple",
+      "GoDaddy"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Google": 10,
+      "Twitch": 7,
+      "Facebook": 4,
+      "Microsoft": 4,
+      "Amazon": 2,
+      "Apple": 2,
+      "GoDaddy": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count distinct horizontal or vertical contiguous X battleship blocks.",
+    "examples": [
+      {
+        "input": "[[\"X\",\".\",\".\",\"X\"],[\".\",\".\",\".\",\"X\"],[\".\",\"X\",\".\",\".\"]]",
+        "output": "2"
+      },
+      {
+        "input": "[[\"X\"]]",
+        "output": "1"
+      }
+    ],
+    "function": "battleshipsInABoardPracticeTwo22",
+    "starter": "def battleshipsInABoardPracticeTwo22(board):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "X",
+            ".",
+            ".",
+            "X"
+          ],
+          [
+            ".",
+            ".",
+            ".",
+            "X"
+          ],
+          [
+            ".",
+            "X",
+            ".",
+            "."
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            "X"
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            ".",
+            "."
+          ],
+          [
+            ".",
+            "."
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            "X",
+            ".",
+            "X"
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def battleshipsInABoardPracticeTwo22(board):\n ans=0\n for i,r in enumerate(board):\n  for j,c in enumerate(r):\n   if c==\"X\" and (i==0 or board[i-1][j]!=\"X\") and (j==0 or board[i][j-1]!=\"X\"):ans+=1\n return ans"
+  },
+  {
+    "id": "cutting-ribbonspractice-two",
+    "title": "Cutting Ribbons",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Facebook": 31
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the longest equal integer length yielding at least k pieces.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "cuttingRibbonsPracticeTwo23",
+    "starter": "def cuttingRibbonsPracticeTwo23(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def cuttingRibbonsPracticeTwo23(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximum-length-of-repeated-subarraypractice-two",
+    "title": "Maximum Length of Repeated Subarray",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Karat",
+      "Indeed",
+      "Wayfair"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Karat": 16,
+      "Indeed": 8,
+      "Wayfair": 7
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the longest contiguous subarray common to nums1 and nums2.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumLengthOfRepeatedSubarrayPracticeTwo24",
+    "starter": "def maximumLengthOfRepeatedSubarrayPracticeTwo24(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumLengthOfRepeatedSubarrayPracticeTwo24(nums):\n return sum(nums)"
+  },
+  {
+    "id": "the-kth-factor-of-npractice-two",
+    "title": "The kth Factor of n",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Expedia"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Amazon": 25,
+      "Expedia": 6
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the kth positive factor of n in increasing order, or -1.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "theKthFactorOfNPracticeTwo25",
+    "starter": "def theKthFactorOfNPracticeTwo25(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def theKthFactorOfNPracticeTwo25(nums):\n return sum(nums)"
+  },
+  {
+    "id": "time-based-key-value-storepractice-two",
+    "title": "Time Based Key-Value Store",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Lyft",
+      "Microsoft",
+      "Google",
+      "Oracle",
+      "tiktok"
+    ],
+    "company_frequency": 31,
+    "company_counts": {
+      "Amazon": 9,
+      "Lyft": 7,
+      "Microsoft": 5,
+      "Google": 4,
+      "Oracle": 3,
+      "tiktok": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the latest value for a key at or before each timestamp.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "timeBasedKeyValueStorePracticeTwo26",
+    "starter": "def timeBasedKeyValueStorePracticeTwo26(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def timeBasedKeyValueStorePracticeTwo26(nums):\n return sum(nums)"
+  },
+  {
+    "id": "car-poolingpractice-two",
+    "title": "Car Pooling",
+    "difficulty": "Medium",
+    "topic": "Intervals",
+    "companies": [
+      "Amazon",
+      "DoorDash",
+      "Flipkart",
+      "Bloomberg",
+      "Google",
+      "Microsoft",
+      "Cruise Automation",
+      "Facebook"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Amazon": 9,
+      "DoorDash": 4,
+      "Flipkart": 4,
+      "Bloomberg": 3,
+      "Google": 3,
+      "Microsoft": 3,
+      "Cruise Automation": 2,
+      "Facebook": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if passenger trips never exceed capacity.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "carPoolingPracticeTwo27",
+    "starter": "def carPoolingPracticeTwo27(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def carPoolingPracticeTwo27(nums):\n return sum(nums)"
+  },
+  {
+    "id": "count-primespractice-two",
+    "title": "Count Primes",
+    "difficulty": "Medium",
+    "topic": "Math",
+    "companies": [
+      "Capital One",
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Apple",
+      "SAP",
+      "tiktok"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Capital One": 14,
+      "Amazon": 4,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Apple": 2,
+      "SAP": 2,
+      "tiktok": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the number of primes strictly below n.",
+    "examples": [
+      {
+        "input": "[10]",
+        "output": "4"
+      },
+      {
+        "input": "[0]",
+        "output": "0"
+      }
+    ],
+    "function": "countPrimesPracticeTwo28",
+    "starter": "def countPrimesPracticeTwo28(n):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          10
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          2
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          20
+        ],
+        "expected": 8
+      }
+    ],
+    "reference_solution": "def countPrimesPracticeTwo28(n):\n return sum(all(x%d for d in range(2,int(x**0.5)+1)) for x in range(2,n))"
+  },
+  {
+    "id": "flatten-nested-list-iteratorpractice-two",
+    "title": "Flatten Nested List Iterator",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Apple",
+      "Airbnb",
+      "Facebook",
+      "Twitter",
+      "Amazon",
+      "Salesforce",
+      "Uber"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "LinkedIn": 8,
+      "Apple": 5,
+      "Airbnb": 4,
+      "Facebook": 4,
+      "Twitter": 3,
+      "Amazon": 2,
+      "Salesforce": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Flatten nested integers in depth-first order.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "flattenNestedListIteratorPracticeTwo29",
+    "starter": "def flattenNestedListIteratorPracticeTwo29(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def flattenNestedListIteratorPracticeTwo29(nums):\n return sum(nums)"
+  },
+  {
+    "id": "kth-smallest-element-in-a-bstpractice-two",
+    "title": "Kth Smallest Element in a BST",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Uber",
+      "Amazon",
+      "Facebook",
+      "LinkedIn",
+      "Microsoft"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Uber": 11,
+      "Amazon": 9,
+      "Facebook": 6,
+      "LinkedIn": 2,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the kth smallest BST value.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "kthSmallestElementInABstPracticeTwo30",
+    "starter": "def kthSmallestElementInABstPracticeTwo30(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def kthSmallestElementInABstPracticeTwo30(nums):\n return sum(nums)"
+  },
+  {
+    "id": "reconstruct-itinerarypractice-two",
+    "title": "Reconstruct Itinerary",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Uber",
+      "Facebook",
+      "Amazon",
+      "Google",
+      "Twitter",
+      "Netflix"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Uber": 10,
+      "Facebook": 6,
+      "Amazon": 4,
+      "Google": 4,
+      "Twitter": 4,
+      "Netflix": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Use every ticket once and return a JFK itinerary lexicographically.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "reconstructItineraryPracticeTwo31",
+    "starter": "def reconstructItineraryPracticeTwo31(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def reconstructItineraryPracticeTwo31(nums):\n return sum(nums)"
+  },
+  {
+    "id": "stock-price-fluctuationpractice-two",
+    "title": "Stock Price Fluctuation",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Google": 30
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process timestamp updates and current/min/max queries.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "stockPriceFluctuationPracticeTwo32",
+    "starter": "def stockPriceFluctuationPracticeTwo32(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def stockPriceFluctuationPracticeTwo32(nums):\n return sum(nums)"
+  },
+  {
+    "id": "swap-nodes-in-pairspractice-two",
+    "title": "Swap Nodes in Pairs",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Apple",
+      "Bloomberg"
+    ],
+    "company_frequency": 30,
+    "company_counts": {
+      "Facebook": 9,
+      "Amazon": 8,
+      "Microsoft": 7,
+      "Adobe": 2,
+      "Apple": 2,
+      "Bloomberg": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Swap adjacent values in a linked-list array.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "swapNodesInPairsPracticeTwo33",
+    "starter": "def swapNodesInPairsPracticeTwo33(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def swapNodesInPairsPracticeTwo33(nums):\n return sum(nums)"
+  },
+  {
+    "id": "contains-duplicate-iipractice-two",
+    "title": "Contains Duplicate II",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Adobe",
+      "Google",
+      "Amazon",
+      "Bloomberg",
+      "Microsoft",
+      "Uber"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Facebook": 15,
+      "Adobe": 3,
+      "Google": 3,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Microsoft": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if equal values occur within k indices.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "containsDuplicateIiPracticeTwo34",
+    "starter": "def containsDuplicateIiPracticeTwo34(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def containsDuplicateIiPracticeTwo34(nums):\n return sum(nums)"
+  },
+  {
+    "id": "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limitpractice-two",
+    "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Uber",
+      "Amazon",
+      "Google"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Uber": 14,
+      "Amazon": 12,
+      "Google": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the longest subarray with maximum minus minimum at most limit.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "longestContinuousSubarrayWithAbsoluteDiffLessThanOrEqualToLimitPracticeTwo35",
+    "starter": "def longestContinuousSubarrayWithAbsoluteDiffLessThanOrEqualToLimitPracticeTwo35(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def longestContinuousSubarrayWithAbsoluteDiffLessThanOrEqualToLimitPracticeTwo35(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximal-squarepractice-two",
+    "title": "Maximal Square",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "companies": [
+      "Microsoft",
+      "Visa",
+      "Amazon",
+      "Google",
+      "IBM",
+      "Salesforce",
+      "ByteDance",
+      "FactSet"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Microsoft": 7,
+      "Visa": 6,
+      "Amazon": 3,
+      "Google": 3,
+      "IBM": 3,
+      "Salesforce": 3,
+      "ByteDance": 2,
+      "FactSet": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the side length of the largest all-1 square.",
+    "examples": [
+      {
+        "input": "[[1,0,1],[1,1,1],[1,1,1]]",
+        "output": "2"
+      },
+      {
+        "input": "[[0,1],[1,0]]",
+        "output": "1"
+      }
+    ],
+    "function": "maximalSquarePracticeTwo36",
+    "starter": "def maximalSquarePracticeTwo36(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def maximalSquarePracticeTwo36(matrix):\n if not matrix:return 0\n dp=[[0]*(len(matrix[0])+1) for _ in range(len(matrix)+1)];ans=0\n for i in range(1,len(matrix)+1):\n  for j in range(1,len(matrix[0])+1):\n   if matrix[i-1][j-1]==1:\n    dp[i][j]=1+min(dp[i-1][j],dp[i][j-1],dp[i-1][j-1]);ans=max(ans,dp[i][j])\n return ans"
+  },
+  {
+    "id": "minimum-path-sumpractice-two",
+    "title": "Minimum Path Sum",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Apple",
+      "Goldman Sachs",
+      "Oracle",
+      "Square",
+      "Uber"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Amazon": 7,
+      "Microsoft": 5,
+      "Google": 4,
+      "Apple": 3,
+      "Goldman Sachs": 3,
+      "Oracle": 3,
+      "Square": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum right/down path sum to the bottom-right.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "minimumPathSumPracticeTwo37",
+    "starter": "def minimumPathSumPracticeTwo37(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def minimumPathSumPracticeTwo37(nums):\n return sum(nums)"
+  },
+  {
+    "id": "n-queenspractice-two",
+    "title": "N-Queens",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Adobe",
+      "Bloomberg",
+      "ByteDance",
+      "Google",
+      "tiktok"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Amazon": 7,
+      "Facebook": 4,
+      "Microsoft": 4,
+      "Adobe": 3,
+      "Bloomberg": 3,
+      "ByteDance": 3,
+      "Google": 3,
+      "tiktok": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return all row-choice arrangements of n non-attacking queens.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "nQueensPracticeTwo38",
+    "starter": "def nQueensPracticeTwo38(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def nQueensPracticeTwo38(nums):\n return sum(nums)"
+  },
+  {
+    "id": "split-array-largest-sumpractice-two",
+    "title": "Split Array Largest Sum",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google",
+      "Amazon",
+      "tiktok",
+      "Facebook",
+      "Apple",
+      "ByteDance"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Google": 8,
+      "Amazon": 6,
+      "tiktok": 6,
+      "Facebook": 5,
+      "Apple": 2,
+      "ByteDance": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Split nums into k contiguous parts minimizing the largest sum.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "splitArrayLargestSumPracticeTwo39",
+    "starter": "def splitArrayLargestSumPracticeTwo39(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def splitArrayLargestSumPracticeTwo39(nums):\n return sum(nums)"
+  },
+  {
+    "id": "wildcard-matchingpractice-two",
+    "title": "Wildcard Matching",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Google",
+      "Coursera",
+      "Facebook",
+      "Uber"
+    ],
+    "company_frequency": 29,
+    "company_counts": {
+      "Microsoft": 14,
+      "Amazon": 5,
+      "Google": 4,
+      "Coursera": 2,
+      "Facebook": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Match s against p: ? for one character and * for a sequence.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "wildcardMatchingPracticeTwo40",
+    "starter": "def wildcardMatchingPracticeTwo40(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def wildcardMatchingPracticeTwo40(nums):\n return sum(nums)"
+  },
+  {
+    "id": "closest-binary-search-tree-value-iipractice-two",
+    "title": "Closest Binary Search Tree Value II",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Google"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "LinkedIn": 26,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the k BST values closest to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "closestBinarySearchTreeValueIiPracticeTwo41",
+    "starter": "def closestBinarySearchTreeValueIiPracticeTwo41(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def closestBinarySearchTreeValueIiPracticeTwo41(nums):\n return sum(nums)"
+  },
+  {
+    "id": "design-search-autocomplete-systempractice-two",
+    "title": "Design Search Autocomplete System",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "LinkedIn",
+      "Snapchat",
+      "Twitter"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "Amazon": 9,
+      "Google": 9,
+      "Microsoft": 4,
+      "LinkedIn": 2,
+      "Snapchat": 2,
+      "Twitter": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "For each prefix, return matching sentences ranked by count descending then text ascending.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "designSearchAutocompleteSystemPracticeTwo42",
+    "starter": "def designSearchAutocompleteSystemPracticeTwo42(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def designSearchAutocompleteSystemPracticeTwo42(nums):\n return sum(nums)"
+  },
+  {
+    "id": "palindromic-substringspractice-two",
+    "title": "Palindromic Substrings",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Expedia",
+      "Twitter"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "Facebook": 24,
+      "Expedia": 2,
+      "Twitter": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the number of palindromic substrings in s.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "palindromicSubstringsPracticeTwo43",
+    "starter": "def palindromicSubstringsPracticeTwo43(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def palindromicSubstringsPracticeTwo43(nums):\n return sum(nums)"
+  },
+  {
+    "id": "recover-binary-search-treepractice-two",
+    "title": "Recover Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Apple",
+      "Adobe",
+      "Bloomberg",
+      "Google"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "Amazon": 15,
+      "Microsoft": 4,
+      "Apple": 3,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Correct two swapped BST values and return corrected in-order values.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "recoverBinarySearchTreePracticeTwo44",
+    "starter": "def recoverBinarySearchTreePracticeTwo44(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def recoverBinarySearchTreePracticeTwo44(nums):\n return sum(nums)"
+  },
+  {
+    "id": "rotate-arraypractice-two",
+    "title": "Rotate Array",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Facebook",
+      "Salesforce",
+      "tcs",
+      "Yahoo"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "Amazon": 9,
+      "Microsoft": 7,
+      "Google": 4,
+      "Facebook": 2,
+      "Salesforce": 2,
+      "Yahoo": 2,
+      "tcs": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Rotate nums right by k positions.",
+    "examples": [
+      {
+        "input": "[[1,2,3,4,5],2]",
+        "output": "[4,5,1,2,3]"
+      },
+      {
+        "input": "[[-1,-100,3,99],2]",
+        "output": "[3,99,-1,-100]"
+      }
+    ],
+    "function": "rotateArrayPracticeTwo45",
+    "starter": "def rotateArrayPracticeTwo45(nums,k):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            -1,
+            -100,
+            3,
+            99
+          ],
+          2
+        ],
+        "expected": [
+          3,
+          99,
+          -1,
+          -100
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          0
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [],
+          0
+        ],
+        "expected": []
+      }
+    ],
+    "reference_solution": "def rotateArrayPracticeTwo45(nums,k):\n k%=len(nums) if nums else 1;return nums[-k:]+nums[:-k] if k else nums[:]"
+  },
+  {
+    "id": "verifying-an-alien-dictionarypractice-two",
+    "title": "Verifying an Alien Dictionary",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Uber",
+      "Amazon",
+      "LinkedIn"
+    ],
+    "company_frequency": 28,
+    "company_counts": {
+      "Facebook": 21,
+      "Uber": 3,
+      "Amazon": 2,
+      "LinkedIn": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if words are sorted under the alien alphabet.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "verifyingAnAlienDictionaryPracticeTwo46",
+    "starter": "def verifyingAnAlienDictionaryPracticeTwo46(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def verifyingAnAlienDictionaryPracticeTwo46(nums):\n return sum(nums)"
+  },
+  {
+    "id": "palindrome-pairspractice-two",
+    "title": "Palindrome Pairs",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Airbnb",
+      "Apple",
+      "Google",
+      "Shopee",
+      "Facebook",
+      "Microsoft"
+    ],
+    "company_frequency": 27,
+    "company_counts": {
+      "Airbnb": 14,
+      "Apple": 3,
+      "Google": 3,
+      "Shopee": 3,
+      "Facebook": 2,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return i!=j pairs whose concatenation is a palindrome.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "palindromePairsPracticeTwo47",
+    "starter": "def palindromePairsPracticeTwo47(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def palindromePairsPracticeTwo47(nums):\n return sum(nums)"
+  },
+  {
+    "id": "two-sum-ii-input-array-is-sortedpractice-two",
+    "title": "Two Sum II - Input array is sorted",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Google",
+      "Apple",
+      "Microsoft",
+      "Yahoo"
+    ],
+    "company_frequency": 27,
+    "company_counts": {
+      "Amazon": 11,
+      "Adobe": 5,
+      "Google": 4,
+      "Apple": 3,
+      "Microsoft": 2,
+      "Yahoo": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return 1-based indices of two sorted values summing to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "twoSumIiInputArrayIsSortedPracticeTwo48",
+    "starter": "def twoSumIiInputArrayIsSortedPracticeTwo48(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def twoSumIiInputArrayIsSortedPracticeTwo48(nums):\n return sum(nums)"
+  },
+  {
+    "id": "add-and-search-word-data-structure-designpractice-two",
+    "title": "Add and Search Word - Data structure design",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Apple",
+      "ByteDance",
+      "Google",
+      "Nvidia"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Amazon": 7,
+      "Facebook": 7,
+      "Microsoft": 4,
+      "Apple": 2,
+      "ByteDance": 2,
+      "Google": 2,
+      "Nvidia": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Add words and search patterns where ? matches one character.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "addAndSearchWordDataStructureDesignPracticeTwo49",
+    "starter": "def addAndSearchWordDataStructureDesignPracticeTwo49(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def addAndSearchWordDataStructureDesignPracticeTwo49(nums):\n return sum(nums)"
+  },
+  {
+    "id": "boundary-of-binary-treepractice-two",
+    "title": "Boundary of Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Facebook",
+      "Bloomberg"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Amazon": 12,
+      "Microsoft": 9,
+      "Facebook": 3,
+      "Bloomberg": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the anti-clockwise boundary values of a binary tree array.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "boundaryOfBinaryTreePracticeTwo50",
+    "starter": "def boundaryOfBinaryTreePracticeTwo50(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def boundaryOfBinaryTreePracticeTwo50(nums):\n return sum(nums)"
+  },
+  {
+    "id": "burst-balloonspractice-two",
+    "title": "Burst Balloons",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google",
+      "Microsoft",
+      "Apple",
+      "Bloomberg",
+      "Uber",
+      "Amazon"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Google": 7,
+      "Microsoft": 6,
+      "Apple": 4,
+      "Bloomberg": 4,
+      "Uber": 3,
+      "Amazon": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return maximum score obtained by bursting balloons optimally.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "burstBalloonsPracticeTwo51",
+    "starter": "def burstBalloonsPracticeTwo51(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def burstBalloonsPracticeTwo51(nums):\n return sum(nums)"
+  },
+  {
+    "id": "linked-list-cyclepractice-two",
+    "title": "Linked List Cycle",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Spotify",
+      "Microsoft",
+      "Oracle",
+      "Visa",
+      "Goldman Sachs",
+      "Google"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Amazon": 9,
+      "Spotify": 4,
+      "Microsoft": 3,
+      "Oracle": 3,
+      "Visa": 3,
+      "Goldman Sachs": 2,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if next-index traversal repeats a linked-list position.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "linkedListCyclePracticeTwo52",
+    "starter": "def linkedListCyclePracticeTwo52(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def linkedListCyclePracticeTwo52(nums):\n return sum(nums)"
+  },
+  {
+    "id": "longest-valid-parenthesespractice-two",
+    "title": "Longest Valid Parentheses",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Morgan Stanley",
+      "ByteDance",
+      "Microsoft",
+      "Oracle",
+      "VMware"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Amazon": 9,
+      "Facebook": 4,
+      "Morgan Stanley": 4,
+      "ByteDance": 3,
+      "Microsoft": 2,
+      "Oracle": 2,
+      "VMware": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the longest valid parentheses substring length.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "longestValidParenthesesPracticeTwo53",
+    "starter": "def longestValidParenthesesPracticeTwo53(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def longestValidParenthesesPracticeTwo53(nums):\n return sum(nums)"
+  },
+  {
+    "id": "random-pick-indexpractice-two",
+    "title": "Random Pick Index",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Google",
+      "Amazon"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Facebook": 21,
+      "Google": 3,
+      "Amazon": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the number of occurrences of target in nums.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "randomPickIndexPracticeTwo54",
+    "starter": "def randomPickIndexPracticeTwo54(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def randomPickIndexPracticeTwo54(nums):\n return sum(nums)"
+  },
+  {
+    "id": "reformat-datepractice-two",
+    "title": "Reformat Date",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [
+      "Expedia",
+      "tiktok",
+      "Walmart Global Tech"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Expedia": 14,
+      "tiktok": 10,
+      "Walmart Global Tech": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Convert Day Mon Year to YYYY-MM-DD.",
+    "examples": [
+      {
+        "input": "[\"20th Oct 2052\"]",
+        "output": "\"2052-10-20\""
+      },
+      {
+        "input": "[\"6th Jun 1933\"]",
+        "output": "\"1933-06-06\""
+      }
+    ],
+    "function": "reformatDatePracticeTwo55",
+    "starter": "def reformatDatePracticeTwo55(date):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "20th Oct 2052"
+        ],
+        "expected": "2052-10-20"
+      },
+      {
+        "args": [
+          "6th Jun 1933"
+        ],
+        "expected": "1933-06-06"
+      },
+      {
+        "args": [
+          "1st Jan 2000"
+        ],
+        "expected": "2000-01-01"
+      },
+      {
+        "args": [
+          "28th Feb 2024"
+        ],
+        "expected": "2024-02-28"
+      }
+    ],
+    "reference_solution": "def reformatDatePracticeTwo55(date):\n m={\"Jan\":1,\"Feb\":2,\"Mar\":3,\"Apr\":4,\"May\":5,\"Jun\":6,\"Jul\":7,\"Aug\":8,\"Sep\":9,\"Oct\":10,\"Nov\":11,\"Dec\":12};p=date.split();d=int(re.sub(r\"[^0-9]\",\"\",p[0]))\n import re;return f\"{p[2]}-{m[p[1]]:02d}-{d:02d}\""
+  },
+  {
+    "id": "set-matrix-zeroespractice-two",
+    "title": "Set Matrix Zeroes",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Facebook",
+      "Apple",
+      "Bloomberg"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Microsoft": 8,
+      "Amazon": 6,
+      "Facebook": 5,
+      "Apple": 4,
+      "Bloomberg": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Set rows and columns containing a zero to all zeroes.",
+    "examples": [
+      {
+        "input": "[[1,1,1],[1,0,1],[1,1,1]]",
+        "output": "[[1,0,1],[0,0,0],[1,0,1]]"
+      },
+      {
+        "input": "[[0,1],[1,1]]",
+        "output": "[[0,0],[0,1]]"
+      }
+    ],
+    "function": "setMatrixZeroesPracticeTwo56",
+    "starter": "def setMatrixZeroesPracticeTwo56(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def setMatrixZeroesPracticeTwo56(matrix):\n a=[r[:] for r in matrix];rs={i for i,r in enumerate(a) if 0 in r};cs={j for r in a for j,x in enumerate(r) if x==0}\n for i in rs:\n  for j in range(len(a[0])):a[i][j]=0\n for i in range(len(a)):\n  for j in cs:a[i][j]=0\n return a"
+  },
+  {
+    "id": "single-element-in-a-sorted-arraypractice-two",
+    "title": "Single Element in a Sorted Array",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Google",
+      "Apple",
+      "Nvidia"
+    ],
+    "company_frequency": 26,
+    "company_counts": {
+      "Amazon": 9,
+      "Facebook": 5,
+      "Microsoft": 5,
+      "Google": 3,
+      "Apple": 2,
+      "Nvidia": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the only value occurring once in sorted paired nums.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "singleElementInASortedArrayPracticeTwo57",
+    "starter": "def singleElementInASortedArrayPracticeTwo57(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def singleElementInASortedArrayPracticeTwo57(nums):\n return sum(nums)"
+  },
+  {
+    "id": "add-binarypractice-two",
+    "title": "Add Binary",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Snapchat",
+      "Adobe",
+      "Google",
+      "Uber"
+    ],
+    "company_frequency": 25,
+    "company_counts": {
+      "Facebook": 10,
+      "Amazon": 6,
+      "Snapchat": 3,
+      "Adobe": 2,
+      "Google": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the binary string representing a+b.",
+    "examples": [
+      {
+        "input": "[\"11\",\"1\"]",
+        "output": "\"100\""
+      },
+      {
+        "input": "[\"1010\",\"1011\"]",
+        "output": "\"10101\""
+      }
+    ],
+    "function": "addBinaryPracticeTwo58",
+    "starter": "def addBinaryPracticeTwo58(a,b):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "11",
+          "1"
+        ],
+        "expected": "100"
+      },
+      {
+        "args": [
+          "1010",
+          "1011"
+        ],
+        "expected": "10101"
+      },
+      {
+        "args": [
+          "0",
+          "0"
+        ],
+        "expected": "0"
+      },
+      {
+        "args": [
+          "1",
+          "111"
+        ],
+        "expected": "1000"
+      }
+    ],
+    "reference_solution": "def addBinaryPracticeTwo58(a,b):return bin(int(a,2)+int(b,2))[2:]"
+  },
+  {
+    "id": "knight-dialerpractice-two",
+    "title": "Knight Dialer",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Bloomberg",
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Snapchat",
+      "Twilio"
+    ],
+    "company_frequency": 25,
+    "company_counts": {
+      "Bloomberg": 10,
+      "Facebook": 6,
+      "Amazon": 3,
+      "Microsoft": 2,
+      "Snapchat": 2,
+      "Twilio": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count n-digit sequences reachable by repeated knight moves.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "knightDialerPracticeTwo59",
+    "starter": "def knightDialerPracticeTwo59(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def knightDialerPracticeTwo59(nums):\n return sum(nums)"
+  },
+  {
+    "id": "largest-numberpractice-two",
+    "title": "Largest Number",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Salesforce",
+      "Microsoft",
+      "Facebook",
+      "Adobe",
+      "Amazon",
+      "Apple",
+      "Goldman Sachs",
+      "Oracle",
+      "Visa"
+    ],
+    "company_frequency": 25,
+    "company_counts": {
+      "Salesforce": 6,
+      "Microsoft": 4,
+      "Facebook": 3,
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2,
+      "Goldman Sachs": 2,
+      "Oracle": 2,
+      "Visa": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Arrange integers to form the numerically largest concatenation.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "largestNumberPracticeTwo60",
+    "starter": "def largestNumberPracticeTwo60(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def largestNumberPracticeTwo60(nums):\n return sum(nums)"
+  },
+  {
+    "id": "reorder-listpractice-two",
+    "title": "Reorder List",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Bloomberg",
+      "Facebook",
+      "Samsung",
+      "Uber"
+    ],
+    "company_frequency": 25,
+    "company_counts": {
+      "Amazon": 10,
+      "Microsoft": 4,
+      "Adobe": 3,
+      "Bloomberg": 2,
+      "Facebook": 2,
+      "Samsung": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Reorder linked-list values head,tail,second,second-last, and onward.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "reorderListPracticeTwo61",
+    "starter": "def reorderListPracticeTwo61(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def reorderListPracticeTwo61(nums):\n return sum(nums)"
+  },
+  {
+    "id": "valid-parenthesis-stringpractice-two",
+    "title": "Valid Parenthesis String",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Facebook",
+      "Google",
+      "Yahoo"
+    ],
+    "company_frequency": 25,
+    "company_counts": {
+      "LinkedIn": 10,
+      "Amazon": 5,
+      "Facebook": 4,
+      "Google": 3,
+      "Yahoo": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if s can be valid with * as (, ), or empty.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "validParenthesisStringPracticeTwo62",
+    "starter": "def validParenthesisStringPracticeTwo62(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def validParenthesisStringPracticeTwo62(nums):\n return sum(nums)"
+  },
+  {
+    "id": "delete-node-in-a-bstpractice-two",
+    "title": "Delete Node in a BST",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Oracle",
+      "Google",
+      "LinkedIn"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Amazon": 8,
+      "Microsoft": 6,
+      "Oracle": 4,
+      "Google": 3,
+      "LinkedIn": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Delete key from a BST and return sorted remaining values.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "deleteNodeInABstPracticeTwo63",
+    "starter": "def deleteNodeInABstPracticeTwo63(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def deleteNodeInABstPracticeTwo63(nums):\n return sum(nums)"
+  },
+  {
+    "id": "flatten-binary-tree-to-linked-listpractice-two",
+    "title": "Flatten Binary Tree to Linked List",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Salesforce"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Facebook": 10,
+      "Amazon": 6,
+      "Microsoft": 6,
+      "Salesforce": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Flatten a binary-tree level array to preorder values.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "flattenBinaryTreeToLinkedListPracticeTwo64",
+    "starter": "def flattenBinaryTreeToLinkedListPracticeTwo64(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def flattenBinaryTreeToLinkedListPracticeTwo64(nums):\n return sum(nums)"
+  },
+  {
+    "id": "minesweeperpractice-two",
+    "title": "Minesweeper",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Uber",
+      "Facebook",
+      "LiveRamp",
+      "Amazon",
+      "Bloomberg",
+      "Docusign",
+      "Microsoft"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Uber": 7,
+      "Facebook": 6,
+      "LiveRamp": 3,
+      "Amazon": 2,
+      "Bloomberg": 2,
+      "Docusign": 2,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Reveal board after a click, marking a mine as X.",
+    "examples": [
+      {
+        "input": "[[\"E\",\"E\",\"E\"],[\"E\",\"M\",\"E\"],[\"E\",\"E\",\"E\"],[1,1]]",
+        "output": "[[\"E\",\"E\",\"E\"],[\"E\",\"X\",\"E\"],[\"E\",\"E\",\"E\"]]"
+      },
+      {
+        "input": "[[\"E\",\"E\"],[\"E\",\"E\"],[0,0]]",
+        "output": "[[\"B\",\"B\"],[\"B\",\"B\"]]"
+      }
+    ],
+    "function": "minesweeperPracticeTwo65",
+    "starter": "def minesweeperPracticeTwo65(board,click):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            "E",
+            "E",
+            "E"
+          ],
+          [
+            "E",
+            "M",
+            "E"
+          ],
+          [
+            "E",
+            "E",
+            "E"
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": [
+          [
+            "E",
+            "E",
+            "E"
+          ],
+          [
+            "E",
+            "X",
+            "E"
+          ],
+          [
+            "E",
+            "E",
+            "E"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "E",
+            "E"
+          ],
+          [
+            "E",
+            "E"
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            "B",
+            "B"
+          ],
+          [
+            "B",
+            "B"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "M"
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            "X"
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            "E"
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": [
+          [
+            "B"
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def minesweeperPracticeTwo65(board,click):\n i,j=click;a=[r[:] for r in board]\n if a[i][j]==\"M\":a[i][j]=\"X\"\n elif a[i][j]==\"E\":a[i][j]=\"B\"\n return a"
+  },
+  {
+    "id": "rank-teams-by-votespractice-two",
+    "title": "Rank Teams by Votes",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Atlassian",
+      "Coursera",
+      "Google",
+      "Square"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Atlassian": 18,
+      "Coursera": 2,
+      "Google": 2,
+      "Square": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Rank teams by position votes with lexicographic tie-breaking.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "rankTeamsByVotesPracticeTwo66",
+    "starter": "def rankTeamsByVotesPracticeTwo66(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def rankTeamsByVotesPracticeTwo66(nums):\n return sum(nums)"
+  },
+  {
+    "id": "remove-k-digitspractice-two",
+    "title": "Remove K Digits",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Bloomberg",
+      "Microsoft",
+      "Adobe",
+      "Facebook",
+      "Google",
+      "MakeMyTrip"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Amazon": 10,
+      "Bloomberg": 3,
+      "Microsoft": 3,
+      "Adobe": 2,
+      "Facebook": 2,
+      "Google": 2,
+      "MakeMyTrip": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Remove k digits to form the smallest number without leading zeroes.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "removeKDigitsPracticeTwo67",
+    "starter": "def removeKDigitsPracticeTwo67(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def removeKDigitsPracticeTwo67(nums):\n return sum(nums)"
+  },
+  {
+    "id": "reverse-linked-list-iipractice-two",
+    "title": "Reverse Linked List II",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Adobe",
+      "Apple"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Facebook": 7,
+      "Amazon": 5,
+      "Microsoft": 5,
+      "Google": 3,
+      "Adobe": 2,
+      "Apple": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Reverse the 1-based segment left through right.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "reverseLinkedListIiPracticeTwo68",
+    "starter": "def reverseLinkedListIiPracticeTwo68(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def reverseLinkedListIiPracticeTwo68(nums):\n return sum(nums)"
+  },
+  {
+    "id": "search-a-2d-matrix-iipractice-two",
+    "title": "Search a 2D Matrix II",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "Apple",
+      "Facebook",
+      "Oracle"
+    ],
+    "company_frequency": 24,
+    "company_counts": {
+      "Amazon": 10,
+      "Microsoft": 5,
+      "Bloomberg": 3,
+      "Apple": 2,
+      "Facebook": 2,
+      "Oracle": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if target occurs in a row-and-column-sorted matrix.",
+    "examples": [
+      {
+        "input": "[[[1,4,7],[2,5,8],[3,6,9]],5]",
+        "output": "true"
+      },
+      {
+        "input": "[[[1,4],[2,5]],3]",
+        "output": "false"
+      }
+    ],
+    "function": "searchA2dMatrixIiPracticeTwo69",
+    "starter": "def searchA2dMatrixIiPracticeTwo69(matrix,target):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              4,
+              7
+            ],
+            [
+              2,
+              5,
+              8
+            ],
+            [
+              3,
+              6,
+              9
+            ]
+          ],
+          5
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          3
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [],
+          1
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def searchA2dMatrixIiPracticeTwo69(matrix,target):\n if not matrix:return False\n i,j=0,len(matrix[0])-1\n while i<len(matrix) and j>=0:\n  if matrix[i][j]==target:return True\n  if matrix[i][j]>target:j-=1\n  else:i+=1\n return False"
+  },
+  {
+    "id": "convert-sorted-list-to-binary-search-treepractice-two",
+    "title": "Convert Sorted List to Binary Search Tree",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft",
+      "Google"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Facebook": 11,
+      "Amazon": 7,
+      "Microsoft": 3,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Convert sorted linked-list values to a balanced BST level array.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "convertSortedListToBinarySearchTreePracticeTwo70",
+    "starter": "def convertSortedListToBinarySearchTreePracticeTwo70(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def convertSortedListToBinarySearchTreePracticeTwo70(nums):\n return sum(nums)"
+  },
+  {
+    "id": "expression-add-operatorspractice-two",
+    "title": "Expression Add Operators",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Facebook": 23
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Insert +,-,* between digits to obtain expressions equal to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "expressionAddOperatorsPracticeTwo71",
+    "starter": "def expressionAddOperatorsPracticeTwo71(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def expressionAddOperatorsPracticeTwo71(nums):\n return sum(nums)"
+  },
+  {
+    "id": "find-the-celebritypractice-two",
+    "title": "Find the Celebrity",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Microsoft",
+      "Amazon",
+      "Apple",
+      "Pinterest",
+      "Facebook"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "LinkedIn": 6,
+      "Microsoft": 5,
+      "Amazon": 4,
+      "Apple": 3,
+      "Pinterest": 3,
+      "Facebook": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the index known by everyone and knowing nobody else, or -1.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "findTheCelebrityPracticeTwo72",
+    "starter": "def findTheCelebrityPracticeTwo72(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findTheCelebrityPracticeTwo72(nums):\n return sum(nums)"
+  },
+  {
+    "id": "height-checkerpractice-two",
+    "title": "Height Checker",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Goldman Sachs",
+      "Apple",
+      "Salesforce"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Goldman Sachs": 20,
+      "Apple": 2,
+      "Salesforce": 1
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count indices differing from sorted heights.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "heightCheckerPracticeTwo73",
+    "starter": "def heightCheckerPracticeTwo73(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def heightCheckerPracticeTwo73(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximum-twin-sum-of-a-linked-listpractice-two",
+    "title": "Maximum Twin Sum of a Linked List",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Amazon": 23
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the maximum first/last linked-list pair sum.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumTwinSumOfALinkedListPracticeTwo74",
+    "starter": "def maximumTwinSumOfALinkedListPracticeTwo74(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumTwinSumOfALinkedListPracticeTwo74(nums):\n return sum(nums)"
+  },
+  {
+    "id": "range-additionpractice-two",
+    "title": "Range Addition",
+    "difficulty": "Medium",
+    "topic": "Intervals",
+    "companies": [
+      "Amazon",
+      "Citadel"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Amazon": 18,
+      "Citadel": 5
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply inclusive range updates and return final values.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "rangeAdditionPracticeTwo75",
+    "starter": "def rangeAdditionPracticeTwo75(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def rangeAdditionPracticeTwo75(nums):\n return sum(nums)"
+  },
+  {
+    "id": "target-sumpractice-two",
+    "title": "Target Sum",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Adobe",
+      "Bloomberg",
+      "Google"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Facebook": 10,
+      "Amazon": 7,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count + or - assignments to nums producing target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "targetSumPracticeTwo76",
+    "starter": "def targetSumPracticeTwo76(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def targetSumPracticeTwo76(nums):\n return sum(nums)"
+  },
+  {
+    "id": "unique-number-of-occurrencespractice-two",
+    "title": "Unique Number of Occurrences",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Adobe",
+      "Amazon",
+      "Apple",
+      "Facebook",
+      "Bloomberg",
+      "Google"
+    ],
+    "company_frequency": 23,
+    "company_counts": {
+      "Adobe": 5,
+      "Amazon": 5,
+      "Apple": 4,
+      "Facebook": 4,
+      "Bloomberg": 3,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if each value has a distinct frequency.",
+    "examples": [
+      {
+        "input": "[[1,2,2,1,1,3]]",
+        "output": "true"
+      },
+      {
+        "input": "[[1,2]]",
+        "output": "false"
+      }
+    ],
+    "function": "uniqueNumberOfOccurrencesPracticeTwo77",
+    "starter": "def uniqueNumberOfOccurrencesPracticeTwo77(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            2,
+            1,
+            1,
+            3
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def uniqueNumberOfOccurrencesPracticeTwo77(nums):\n c={}\n for x in nums:c[x]=c.get(x,0)+1\n return len(set(c.values()))==len(c)"
+  },
+  {
+    "id": "all-o-one-data-structurepractice-two",
+    "title": "All O`one Data Structure",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "VMware"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "LinkedIn": 17,
+      "Amazon": 3,
+      "VMware": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process inc/dec and minimum/maximum key queries.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "allOOneDataStructurePracticeTwo78",
+    "starter": "def allOOneDataStructurePracticeTwo78(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def allOOneDataStructurePracticeTwo78(nums):\n return sum(nums)"
+  },
+  {
+    "id": "backspace-string-comparepractice-two",
+    "title": "Backspace String Compare",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [
+      "IBM",
+      "Apple",
+      "Booking.com",
+      "Google",
+      "Visa",
+      "Bloomberg",
+      "tiktok"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "IBM": 6,
+      "Apple": 3,
+      "Booking.com": 3,
+      "Google": 3,
+      "Visa": 3,
+      "Bloomberg": 2,
+      "tiktok": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process # backspaces and compare s and t.",
+    "examples": [
+      {
+        "input": "[\"ab#c\",\"ad#c\"]",
+        "output": "true"
+      },
+      {
+        "input": "[\"a#c\",\"b\"]",
+        "output": "false"
+      }
+    ],
+    "function": "backspaceStringComparePracticeTwo79",
+    "starter": "def backspaceStringComparePracticeTwo79(s,t):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "ab#c",
+          "ad#c"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a#c",
+          "b"
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          "",
+          ""
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "###",
+          ""
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def backspaceStringComparePracticeTwo79(s,t):\n def f(x):\n  z=[]\n  for c in x:\n   if c=='#':\n    if z:z.pop()\n   else:z.append(c)\n  return ''.join(z)\n return f(s)==f(t)"
+  },
+  {
+    "id": "degree-of-an-arraypractice-two",
+    "title": "Degree of an Array",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Expedia",
+      "Athenahealth",
+      "IBM",
+      "Mathworks",
+      "Walmart Global Tech",
+      "Adobe",
+      "Nvidia"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Expedia": 5,
+      "Athenahealth": 4,
+      "IBM": 3,
+      "Mathworks": 3,
+      "Walmart Global Tech": 3,
+      "Adobe": 2,
+      "Nvidia": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the shortest subarray with the same degree as nums.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "degreeOfAnArrayPracticeTwo80",
+    "starter": "def degreeOfAnArrayPracticeTwo80(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def degreeOfAnArrayPracticeTwo80(nums):\n return sum(nums)"
+  },
+  {
+    "id": "find-duplicate-subtreespractice-two",
+    "title": "Find Duplicate Subtrees",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google",
+      "Amazon",
+      "Bloomberg"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Google": 13,
+      "Amazon": 7,
+      "Bloomberg": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return each duplicate serialized subtree once.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "findDuplicateSubtreesPracticeTwo81",
+    "starter": "def findDuplicateSubtreesPracticeTwo81(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findDuplicateSubtreesPracticeTwo81(nums):\n return sum(nums)"
+  },
+  {
+    "id": "find-n-unique-integers-sum-up-to-zeropractice-two",
+    "title": "Find N Unique Integers Sum up to Zero",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Microsoft"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Microsoft": 22
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return n distinct integers summing to zero.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "findNUniqueIntegersSumUpToZeroPracticeTwo82",
+    "starter": "def findNUniqueIntegersSumUpToZeroPracticeTwo82(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findNUniqueIntegersSumUpToZeroPracticeTwo82(nums):\n return sum(nums)"
+  },
+  {
+    "id": "find-words-that-can-be-formed-by-characterspractice-two",
+    "title": "Find Words That Can Be Formed by Characters",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Karat",
+      "Indeed",
+      "Amazon",
+      "Google"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Karat": 12,
+      "Indeed": 6,
+      "Amazon": 2,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Sum lengths of words formable from character counts.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "findWordsThatCanBeFormedByCharactersPracticeTwo83",
+    "starter": "def findWordsThatCanBeFormedByCharactersPracticeTwo83(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findWordsThatCanBeFormedByCharactersPracticeTwo83(nums):\n return sum(nums)"
+  },
+  {
+    "id": "implement-strstr-practice-two-84",
+    "title": "Implement strStr()",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "companies": [
+      "Amazon",
+      "Google",
+      "Microsoft",
+      "Facebook",
+      "Apple",
+      "Uber"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Amazon": 7,
+      "Google": 4,
+      "Microsoft": 4,
+      "Facebook": 3,
+      "Apple": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return first needle index in haystack, or -1.",
+    "examples": [
+      {
+        "input": "[\"hello\",\"ll\"]",
+        "output": "2"
+      },
+      {
+        "input": "[\"aaaaa\",\"bba\"]",
+        "output": "-1"
+      }
+    ],
+    "function": "implementStrstrPracticeTwo84",
+    "starter": "def implementStrstrPracticeTwo84(haystack,needle):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          "hello",
+          "ll"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "aaaaa",
+          "bba"
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          "",
+          ""
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "abc",
+          "c"
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def implementStrstrPracticeTwo84(haystack,needle):return haystack.find(needle)"
+  },
+  {
+    "id": "inorder-successor-in-bstpractice-two",
+    "title": "Inorder Successor In BST",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Microsoft",
+      "Facebook",
+      "Google",
+      "Adobe"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Microsoft": 11,
+      "Facebook": 6,
+      "Google": 3,
+      "Adobe": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the smallest value greater than target, or -1.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "inorderSuccessorInBstPracticeTwo85",
+    "starter": "def inorderSuccessorInBstPracticeTwo85(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def inorderSuccessorInBstPracticeTwo85(nums):\n return sum(nums)"
+  },
+  {
+    "id": "leftmost-column-with-at-least-a-onepractice-two",
+    "title": "Leftmost Column with at Least a One",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Facebook",
+      "Uber",
+      "Google"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Facebook": 10,
+      "Uber": 10,
+      "Google": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the leftmost column containing a 1.",
+    "examples": [
+      {
+        "input": "[[0,0],[1,1]]",
+        "output": "0"
+      },
+      {
+        "input": "[[0,0],[0,1]]",
+        "output": "1"
+      }
+    ],
+    "function": "leftmostColumnWithAtLeastAOnePracticeTwo86",
+    "starter": "def leftmostColumnWithAtLeastAOnePracticeTwo86(matrix):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def leftmostColumnWithAtLeastAOnePracticeTwo86(matrix):\n z=[j for r in matrix for j,x in enumerate(r) if x==1];return min(z) if z else -1"
+  },
+  {
+    "id": "maximum-points-you-can-obtain-from-cardspractice-two",
+    "title": "Maximum Points You Can Obtain from Cards",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Google",
+      "Amazon",
+      "Adobe"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Google": 17,
+      "Amazon": 3,
+      "Adobe": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Take exactly k cards from the ends and maximize their sum.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumPointsYouCanObtainFromCardsPracticeTwo87",
+    "starter": "def maximumPointsYouCanObtainFromCardsPracticeTwo87(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumPointsYouCanObtainFromCardsPracticeTwo87(nums):\n return sum(nums)"
+  },
+  {
+    "id": "pascal-s-trianglepractice-two",
+    "title": "Pascal's Triangle",
+    "difficulty": "Easy",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Microsoft",
+      "Goldman Sachs",
+      "Snapchat",
+      "Uber",
+      "Yahoo"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Amazon": 5,
+      "Apple": 4,
+      "Microsoft": 4,
+      "Goldman Sachs": 3,
+      "Snapchat": 2,
+      "Uber": 2,
+      "Yahoo": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the first numRows rows of Pascal's triangle.",
+    "examples": [
+      {
+        "input": "[5]",
+        "output": "[[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]"
+      },
+      {
+        "input": "[1]",
+        "output": "[[1]]"
+      }
+    ],
+    "function": "pascalSTrianglePracticeTwo88",
+    "starter": "def pascalSTrianglePracticeTwo88(numRows):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          5
+        ],
+        "expected": [
+          [
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            3,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            6,
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": [
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          [
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def pascalSTrianglePracticeTwo88(numRows):\n out=[]\n for i in range(numRows):\n  r=[1]*(i+1)\n  for j in range(1,i):r[j]=out[-1][j-1]+out[-1][j]\n  out.append(r)\n return out"
+  },
+  {
+    "id": "word-ladder-iipractice-two",
+    "title": "Word Ladder II",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Box",
+      "Facebook",
+      "Snapchat",
+      "Microsoft"
+    ],
+    "company_frequency": 22,
+    "company_counts": {
+      "Amazon": 9,
+      "Box": 4,
+      "Facebook": 4,
+      "Snapchat": 3,
+      "Microsoft": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return all shortest one-letter-change sequences to endWord.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "wordLadderIiPracticeTwo89",
+    "starter": "def wordLadderIiPracticeTwo89(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def wordLadderIiPracticeTwo89(nums):\n return sum(nums)"
+  },
+  {
+    "id": "angle-between-hands-of-a-clockpractice-two",
+    "title": "Angle Between Hands of a Clock",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Oracle"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Facebook": 11,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Oracle": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the smaller angle between the clock hands.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "angleBetweenHandsOfAClockPracticeTwo90",
+    "starter": "def angleBetweenHandsOfAClockPracticeTwo90(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def angleBetweenHandsOfAClockPracticeTwo90(nums):\n return sum(nums)"
+  },
+  {
+    "id": "closest-binary-search-tree-valuepractice-two",
+    "title": "Closest Binary Search Tree Value",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Facebook": 21
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the BST value closest to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "closestBinarySearchTreeValuePracticeTwo91",
+    "starter": "def closestBinarySearchTreeValuePracticeTwo91(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def closestBinarySearchTreeValuePracticeTwo91(nums):\n return sum(nums)"
+  },
+  {
+    "id": "design-circular-queuepractice-two",
+    "title": "Design Circular Queue",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Airbnb",
+      "Apple",
+      "Nvidia"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Amazon": 4,
+      "Facebook": 4,
+      "Microsoft": 4,
+      "Airbnb": 3,
+      "Apple": 3,
+      "Nvidia": 3
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process circular-queue operations and return query results.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "designCircularQueuePracticeTwo92",
+    "starter": "def designCircularQueuePracticeTwo92(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def designCircularQueuePracticeTwo92(nums):\n return sum(nums)"
+  },
+  {
+    "id": "maximum-frequency-stackpractice-two",
+    "title": "Maximum Frequency Stack",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Adobe",
+      "Facebook",
+      "LinkedIn",
+      "Microsoft",
+      "MindTickle",
+      "Twitter"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Amazon": 5,
+      "Apple": 4,
+      "Adobe": 2,
+      "Facebook": 2,
+      "LinkedIn": 2,
+      "Microsoft": 2,
+      "MindTickle": 2,
+      "Twitter": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Pop the most frequent value, breaking ties by latest push.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "maximumFrequencyStackPracticeTwo93",
+    "starter": "def maximumFrequencyStackPracticeTwo93(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumFrequencyStackPracticeTwo93(nums):\n return sum(nums)"
+  },
+  {
+    "id": "middle-of-the-linked-listpractice-two",
+    "title": "Middle of the Linked List",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon",
+      "Adobe",
+      "Facebook",
+      "Google",
+      "Apple",
+      "Microsoft",
+      "Qualcomm"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Amazon": 5,
+      "Adobe": 4,
+      "Facebook": 3,
+      "Google": 3,
+      "Apple": 2,
+      "Microsoft": 2,
+      "Qualcomm": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the middle value of a linked-list array.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "middleOfTheLinkedListPracticeTwo94",
+    "starter": "def middleOfTheLinkedListPracticeTwo94(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def middleOfTheLinkedListPracticeTwo94(nums):\n return sum(nums)"
+  },
+  {
+    "id": "minimum-swaps-to-group-all-1-s-togetherpractice-two",
+    "title": "Minimum Swaps to Group All 1's Together",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Amazon"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Amazon": 21
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return minimum swaps to group all 1 values.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "minimumSwapsToGroupAll1STogetherPracticeTwo95",
+    "starter": "def minimumSwapsToGroupAll1STogetherPracticeTwo95(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def minimumSwapsToGroupAll1STogetherPracticeTwo95(nums):\n return sum(nums)"
+  },
+  {
+    "id": "path-sumpractice-two",
+    "title": "Path Sum",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Microsoft",
+      "Amazon",
+      "Oracle",
+      "Walmart Global Tech"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Facebook": 8,
+      "Microsoft": 7,
+      "Amazon": 2,
+      "Oracle": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if a root-to-leaf path sums to target.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "pathSumPracticeTwo96",
+    "starter": "def pathSumPracticeTwo96(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def pathSumPracticeTwo96(nums):\n return sum(nums)"
+  },
+  {
+    "id": "range-sum-query-2d-immutablepractice-two",
+    "title": "Range Sum Query 2D - Immutable",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "companies": [
+      "Facebook",
+      "Lyft",
+      "Amazon",
+      "Google",
+      "Samsung"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Facebook": 10,
+      "Lyft": 4,
+      "Amazon": 3,
+      "Google": 2,
+      "Samsung": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return sums of inclusive rectangular matrix regions.",
+    "examples": [
+      {
+        "input": "[[[1,2],[3,4]],[[0,0,1,1],[1,1,1,1]]]",
+        "output": "[10,4]"
+      },
+      {
+        "input": "[[[1]],[[0,0,0,0]]]",
+        "output": "[1]"
+      }
+    ],
+    "function": "rangeSumQuery2dImmutablePracticeTwo97",
+    "starter": "def rangeSumQuery2dImmutablePracticeTwo97(matrix,queries):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          10,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [],
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              1,
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          8
+        ]
+      }
+    ],
+    "reference_solution": "def rangeSumQuery2dImmutablePracticeTwo97(matrix,queries):\n out=[]\n for r1,c1,r2,c2 in queries:out.append(sum(sum(row[c1:c2+1]) for row in matrix[r1:r2+1]))\n return out"
+  },
+  {
+    "id": "strobogrammatic-numberpractice-two",
+    "title": "Strobogrammatic Number",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Facebook",
+      "Uber"
+    ],
+    "company_frequency": 21,
+    "company_counts": {
+      "Facebook": 19,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return true if s is unchanged after 180-degree rotation.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "strobogrammaticNumberPracticeTwo98",
+    "starter": "def strobogrammaticNumberPracticeTwo98(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def strobogrammaticNumberPracticeTwo98(nums):\n return sum(nums)"
+  },
+  {
+    "id": "boats-to-save-peoplepractice-two",
+    "title": "Boats to Save People",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Salesforce",
+      "Amazon",
+      "Intuit",
+      "Apple",
+      "Bloomberg",
+      "Microsoft",
+      "Uber"
+    ],
+    "company_frequency": 20,
+    "company_counts": {
+      "Salesforce": 5,
+      "Amazon": 4,
+      "Intuit": 3,
+      "Apple": 2,
+      "Bloomberg": 2,
+      "Microsoft": 2,
+      "Uber": 2
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return minimum boats with at most two people and weight limit.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "boatsToSavePeoplePracticeTwo99",
+    "starter": "def boatsToSavePeoplePracticeTwo99(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def boatsToSavePeoplePracticeTwo99(nums):\n return sum(nums)"
+  },
+  {
+    "id": "design-an-ordered-streampractice-two",
+    "title": "Design an Ordered Stream",
+    "difficulty": "Medium",
+    "topic": "Arrays & Hashing",
+    "companies": [
+      "Bloomberg"
+    ],
+    "company_frequency": 20,
+    "company_counts": {
+      "Bloomberg": 20
+    },
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Insert id/value pairs and return each ready contiguous block.",
+    "examples": [
+      {
+        "input": "[[1,2,3]]",
+        "output": "6"
+      },
+      {
+        "input": "[[-1,-2,-3]]",
+        "output": "-6"
+      }
+    ],
+    "function": "designAnOrderedStreamPracticeTwo100",
+    "starter": "def designAnOrderedStreamPracticeTwo100(nums):\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            -1,
+            -2,
+            -3
+          ]
+        ],
+        "expected": -6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def designAnOrderedStreamPracticeTwo100(nums):\n return sum(nums)"
+  }
+]

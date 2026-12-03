@@ -1,0 +1,8258 @@
+[
+  {
+    "id": "company-design-snake-game",
+    "title": "Design Snake Game",
+    "difficulty": "Easy",
+    "topic": "Simulation",
+    "company_frequency": 20,
+    "company_counts": {
+      "Amazon": 5,
+      "Atlassian": 3,
+      "Square": 3,
+      "tiktok": 3,
+      "Google": 2,
+      "IXL": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Atlassian",
+      "Square",
+      "tiktok",
+      "Google",
+      "IXL",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply movement commands to a snake and return its final head position and alive status.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "designSnakeGame",
+    "starter": "def designSnakeGame(width, height, commands):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          3,
+          3,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          true
+        ]
+      },
+      {
+        "args": [
+          2,
+          2,
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "expected": [
+          -1,
+          -1,
+          false
+        ]
+      },
+      {
+        "args": [
+          4,
+          4,
+          []
+        ],
+        "expected": [
+          0,
+          0,
+          true
+        ]
+      },
+      {
+        "args": [
+          1,
+          1,
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": [
+          0,
+          1,
+          false
+        ]
+      }
+    ],
+    "reference_solution": "def designSnakeGame(width,height,commands):\n    r=c=0;alive=True\n    for dr,dc in commands:\n        r+=dr;c+=dc\n        if r<0 or r>=height or c<0 or c>=width:alive=False\n    return [r,c,alive]\n"
+  },
+  {
+    "id": "company-longest-palindromic-subsequence",
+    "title": "Longest Palindromic Subsequence",
+    "difficulty": "Easy",
+    "topic": "Dynamic Programming",
+    "company_frequency": 20,
+    "company_counts": {
+      "Amazon": 6,
+      "LinkedIn": 5,
+      "Microsoft": 3,
+      "Apple": 2,
+      "Bloomberg": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "LinkedIn",
+      "Microsoft",
+      "Apple",
+      "Bloomberg",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the length of the longest palindromic subsequence of s.",
+    "examples": [
+      {
+        "input": "s = \"bbbab\"",
+        "output": "4"
+      },
+      {
+        "input": "s = \"cbbd\"",
+        "output": "2"
+      }
+    ],
+    "function": "longestPalindromicSubsequence",
+    "starter": "def longestPalindromicSubsequence(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "bbbab"
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          "cbbd"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def longestPalindromicSubsequence(s):\n    n=len(s); dp=[[0]*n for _ in range(n)]\n    for i in range(n): dp[i][i]=1\n    for length in range(2,n+1):\n        for i in range(n-length+1):\n            j=i+length-1\n            if s[i]==s[j]: dp[i][j]=2+(dp[i+1][j-1] if length>2 else 0)\n            else: dp[i][j]=max(dp[i+1][j],dp[i][j-1])\n    return dp[0][n-1] if n else 0\n"
+  },
+  {
+    "id": "company-max-points-on-a-line",
+    "title": "Max Points on a Line",
+    "difficulty": "Easy",
+    "topic": "Geometry",
+    "company_frequency": 20,
+    "company_counts": {
+      "LinkedIn": 8,
+      "Amazon": 4,
+      "Google": 3,
+      "Oracle": 3,
+      "Sprinklr": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Google",
+      "Oracle",
+      "Sprinklr"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the maximum number of integer-coordinate points on one straight line.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "maxPointsOnALine",
+    "starter": "def maxPointsOnALine(points):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              5,
+              3
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def maxPointsOnALine(points):\n    ans=1\n    for i,(x1,y1) in enumerate(points):\n        for j in range(i+1,len(points)):\n            x2,y2=points[j]; dx=x2-x1; dy=y2-y1; count=2\n            for k in range(j+1,len(points)):\n                x3,y3=points[k]\n                if dx*(y3-y1)==dy*(x3-x1): count+=1\n            ans=max(ans,count)\n    return ans\n"
+  },
+  {
+    "id": "company-restore-ip-addresses",
+    "title": "Restore IP Addresses",
+    "difficulty": "Easy",
+    "topic": "Backtracking",
+    "company_frequency": 20,
+    "company_counts": {
+      "Yahoo": 5,
+      "Amazon": 3,
+      "Microsoft": 3,
+      "tiktok": 3,
+      "Arista Networks": 2,
+      "ByteDance": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Yahoo",
+      "Amazon",
+      "Microsoft",
+      "tiktok",
+      "Arista Networks",
+      "ByteDance",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Insert three dots to split s into four valid decimal parts, with no leading zeros except zero itself.",
+    "examples": [
+      {
+        "input": "s = \"25525511135\"",
+        "output": "[\"255.255.11.135\", \"255.255.111.35\"]"
+      },
+      {
+        "input": "s = \"0000\"",
+        "output": "[\"0.0.0.0\"]"
+      }
+    ],
+    "function": "restoreIpAddresses",
+    "starter": "def restoreIpAddresses(s):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "25525511135"
+        ],
+        "expected": [
+          "255.255.11.135",
+          "255.255.111.35"
+        ]
+      },
+      {
+        "args": [
+          "0000"
+        ],
+        "expected": [
+          "0.0.0.0"
+        ]
+      },
+      {
+        "args": [
+          "101"
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          "12345"
+        ],
+        "expected": [
+          "1.2.3.45",
+          "1.2.34.5",
+          "1.23.4.5",
+          "12.3.4.5"
+        ]
+      }
+    ],
+    "reference_solution": "def restoreIpAddresses(s):\n    out=[]\n    def dfs(i,p):\n        if len(p)==4:\n            if i==len(s): out.append('.'.join(p))\n            return\n        for n in range(1,4):\n            if i+n>len(s): break\n            x=s[i:i+n]\n            if len(x)>1 and x[0]=='0' or int(x)>255: continue\n            dfs(i+n,p+[x])\n    dfs(0,[]); return out\n"
+  },
+  {
+    "id": "company-shortest-word-distance",
+    "title": "Shortest Word Distance",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "company_frequency": 20,
+    "company_counts": {
+      "LinkedIn": 11,
+      "Amazon": 3,
+      "Facebook": 2,
+      "Microsoft": 2,
+      "Salesforce": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the minimum index gap between occurrences of w1 and w2.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "shortestWordDistance",
+    "starter": "def shortestWordDistance(words, w1, w2):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            "a",
+            "b",
+            "c",
+            "b",
+            "a"
+          ],
+          "a",
+          "b"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            "a",
+            "b",
+            "c",
+            "b",
+            "a"
+          ],
+          "a",
+          "b"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            "a",
+            "b",
+            "c",
+            "b",
+            "a"
+          ],
+          "a",
+          "b"
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            "a",
+            "b",
+            "c",
+            "b",
+            "a"
+          ],
+          "a",
+          "b"
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def shortestWordDistance(words,w1,w2):\n    p1=p2=-1; ans=len(words)\n    for i,w in enumerate(words):\n        if w==w1:p1=i\n        if w==w2:p2=i\n        if p1>=0 and p2>=0:ans=min(ans,abs(p1-p2))\n    return ans\n"
+  },
+  {
+    "id": "company-cinema-seat-allocation",
+    "title": "Cinema Seat Allocation",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 19,
+    "company_counts": {
+      "Microsoft": 17,
+      "Amazon": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Given a binary array with 0 as free and 1 as occupied, return the longest free run.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "cinemaSeatAllocation",
+    "starter": "def cinemaSeatAllocation(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            0
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def cinemaSeatAllocation(a):\n    ans=cur=0\n    for x in a:\n        cur=cur+1 if x==0 else 0; ans=max(ans,cur)\n    return ans\n"
+  },
+  {
+    "id": "company-design-browser-history",
+    "title": "Design Browser History",
+    "difficulty": "Medium",
+    "topic": "Design",
+    "company_frequency": 19,
+    "company_counts": {
+      "Bloomberg": 9,
+      "Roblox": 5,
+      "Amazon": 3,
+      "Oracle": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Roblox",
+      "Amazon",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply signed position steps to a page history and report the position after every step.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "designBrowserHistory",
+    "starter": "def designBrowserHistory(pages, steps):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            "home",
+            "a",
+            "b"
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "expected": [
+          0,
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            "home",
+            "x"
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "expected": [
+          1,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            "home"
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "expected": [
+          0,
+          0
+        ]
+      },
+      {
+        "args": [
+          [
+            "p",
+            "q",
+            "r"
+          ],
+          [
+            1,
+            1,
+            -1
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "reference_solution": "def designBrowserHistory(pages,steps):\n    pos=0; out=[]\n    for x in steps:\n        pos=max(0,min(len(pages)-1,pos+x)); out.append(pos)\n    return out\n"
+  },
+  {
+    "id": "company-license-key-formatting",
+    "title": "License Key Formatting",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 19,
+    "company_counts": {
+      "Capital One": 18,
+      "Google": 1
+    },
+    "companies": [
+      "Capital One",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Remove hyphens, uppercase alphanumeric characters, and regroup from the right in groups of k.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "licenseKeyFormatting",
+    "starter": "def licenseKeyFormatting(s, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "5F3Z-2e-9-w",
+          4
+        ],
+        "expected": "5F3Z-2E9W"
+      },
+      {
+        "args": [
+          "2-5g-3-J",
+          2
+        ],
+        "expected": "2-5G-3J"
+      },
+      {
+        "args": [
+          "abc",
+          1
+        ],
+        "expected": "A-B-C"
+      },
+      {
+        "args": [
+          "--a-a",
+          3
+        ],
+        "expected": "AA"
+      }
+    ],
+    "reference_solution": "def licenseKeyFormatting(s,k):\n    s=''.join(c for c in s if c!='-').upper(); first=len(s)%k or k\n    parts=[s[:first]]+[s[i:i+k] for i in range(first,len(s),k)]\n    return '-'.join(x for x in parts if x)\n"
+  },
+  {
+    "id": "company-maximize-distance-to-closest-person",
+    "title": "Maximize Distance to Closest Person",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 19,
+    "company_counts": {
+      "Yandex": 8,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Google": 3
+    },
+    "companies": [
+      "Yandex",
+      "Microsoft",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the greatest distance from a free 0 to the nearest occupied 1.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "maximizeDistanceToClosestPerson",
+    "starter": "def maximizeDistanceToClosestPerson(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            0
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            0,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximizeDistanceToClosestPerson(a):\n    ans=0\n    for i,x in enumerate(a):\n        if x==0:\n            d=min([abs(i-j) for j,y in enumerate(a) if y==1] or [0]);ans=max(ans,d)\n    return ans\n"
+  },
+  {
+    "id": "company-minimum-number-of-steps-to-make-two-strings-anagram",
+    "title": "Minimum Number of Steps to Make Two Strings Anagram",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 19,
+    "company_counts": {
+      "Bloomberg": 8,
+      "DoorDash": 7,
+      "Twitter": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "DoorDash",
+      "Twitter",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Count character replacements needed to make s and t have the same character counts.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "minimumNumberOfStepsToMakeTwoStringsAnagram",
+    "starter": "def minimumNumberOfStepsToMakeTwoStringsAnagram(s, t):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "bca"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "aabb",
+          "bbaa"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          "xxy",
+          "abc"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "",
+          ""
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "from collections import Counter\ndef minimumNumberOfStepsToMakeTwoStringsAnagram(s,t):\n    c=Counter(s)\n    d=Counter(t)\n    return sum(abs(c[x]-d[x]) for x in set(c)|set(d))//2\n"
+  },
+  {
+    "id": "company-reverse-words-in-a-string-iii",
+    "title": "Reverse Words in a String III",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 19,
+    "company_counts": {
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Bolt": 3,
+      "Apple": 2,
+      "Facebook": 2,
+      "PayTM": 2,
+      "Yandex": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Bolt",
+      "Apple",
+      "Facebook",
+      "PayTM",
+      "Yandex"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Reverse each space-separated word while preserving word order.",
+    "examples": [
+      {
+        "input": "s = \"Let us code\"",
+        "output": "\"teL su edoc\""
+      },
+      {
+        "input": "s = \"solo\"",
+        "output": "\"olos\""
+      }
+    ],
+    "function": "reverseWordsInAStringIii",
+    "starter": "def reverseWordsInAStringIii(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "Let us code"
+        ],
+        "expected": "teL su edoc"
+      },
+      {
+        "args": [
+          "a b"
+        ],
+        "expected": "a b"
+      },
+      {
+        "args": [
+          " hello "
+        ],
+        "expected": " olleh "
+      },
+      {
+        "args": [
+          "solo"
+        ],
+        "expected": "olos"
+      }
+    ],
+    "reference_solution": "def reverseWordsInAStringIii(s):\n    return ' '.join(w[::-1] for w in s.split(' '))\n"
+  },
+  {
+    "id": "company-slowest-key",
+    "title": "Slowest Key",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 19,
+    "company_counts": {
+      "Amazon": 17,
+      "Walmart Global Tech": 2
+    },
+    "companies": [
+      "Amazon",
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the key with the longest interval since the previous key release.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "slowestKey",
+    "starter": "def slowestKey(times, keys):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            9,
+            29,
+            49
+          ],
+          [
+            "a",
+            "b",
+            "c"
+          ]
+        ],
+        "expected": "c"
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            4,
+            8
+          ],
+          [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        ],
+        "expected": "d"
+      },
+      {
+        "args": [
+          [
+            10,
+            20,
+            30
+          ],
+          [
+            "z",
+            "z",
+            "a"
+          ]
+        ],
+        "expected": "z"
+      },
+      {
+        "args": [
+          [
+            5,
+            7,
+            12
+          ],
+          [
+            "b",
+            "a",
+            "c"
+          ]
+        ],
+        "expected": "c"
+      }
+    ],
+    "reference_solution": "def slowestKey(times,keys):\n    prev=0;best='';bd=-1\n    for i,t in enumerate(times):\n        d=t-prev;prev=t\n        if d>bd or d==bd and keys[i]>best:bd=d;best=keys[i]\n    return best\n"
+  },
+  {
+    "id": "company-sparse-matrix-multiplication",
+    "title": "Sparse Matrix Multiplication",
+    "difficulty": "Medium",
+    "topic": "Matrix",
+    "company_frequency": 19,
+    "company_counts": {
+      "Facebook": 10,
+      "Snapchat": 5,
+      "Amazon": 2,
+      "Databricks": 2
+    },
+    "companies": [
+      "Facebook",
+      "Snapchat",
+      "Amazon",
+      "Databricks"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Multiply two matrices represented as nested integer lists.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "sparseMatrixMultiplication",
+    "starter": "def sparseMatrixMultiplication(a, b):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            0
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          [
+            [
+              5,
+              6
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            19,
+            22
+          ],
+          [
+            43,
+            50
+          ]
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              2,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        ],
+        "expected": [
+          [
+            5
+          ]
+        ]
+      }
+    ],
+    "reference_solution": "def sparseMatrixMultiplication(a,b):\n    out=[[0]*len(b[0]) for _ in range(len(a))]\n    for i in range(len(a)):\n        for k in range(len(a[0])):\n            for j in range(len(b[0])):out[i][j]+=a[i][k]*b[k][j]\n    return out\n"
+  },
+  {
+    "id": "company-delete-and-earn",
+    "title": "Delete and Earn",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 18,
+    "company_counts": {
+      "Goldman Sachs": 11,
+      "Amazon": 5,
+      "Google": 2
+    },
+    "companies": [
+      "Goldman Sachs",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose values whose sum earns points, forbidding consecutive value levels.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "deleteAndEarn",
+    "starter": "def deleteAndEarn(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            4
+          ]
+        ],
+        "expected": 9
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def deleteAndEarn(a):\n    if not a:return 0\n    c=[0]*(max(a)+1)\n    for x in a:c[x]+=x\n    take=skip=0\n    for x in c:take,skip=skip+x,max(skip,take)\n    return max(take,skip)\n"
+  },
+  {
+    "id": "company-find-largest-value-in-each-tree-row",
+    "title": "Find Largest Value in Each Tree Row",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 18,
+    "company_counts": {
+      "Facebook": 18
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "findLargestValueInEachTreeRow",
+    "starter": "def findLargestValueInEachTreeRow(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def findLargestValueInEachTreeRow(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-h-index",
+    "title": "H-Index",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 18,
+    "company_counts": {
+      "Google": 9,
+      "Alation": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Google",
+      "Alation",
+      "Amazon",
+      "Apple",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the largest h such that at least h values are at least h.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "hIndex",
+    "starter": "def hIndex(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            0,
+            6,
+            1,
+            5
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            10,
+            10,
+            10
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def hIndex(a):\n    h=0\n    for i,x in enumerate(sorted(a,reverse=True),1):\n        if x>=i:h=i\n    return h\n"
+  },
+  {
+    "id": "company-implement-queue-using-stacks",
+    "title": "Implement Queue using Stacks",
+    "difficulty": "Medium",
+    "topic": "Stacks & Queues",
+    "company_frequency": 18,
+    "company_counts": {
+      "Amazon": 8,
+      "Goldman Sachs": 3,
+      "Microsoft": 3,
+      "Google": 2,
+      "eBay": 2
+    },
+    "companies": [
+      "Amazon",
+      "Goldman Sachs",
+      "Microsoft",
+      "Google",
+      "eBay"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply stack or queue operations and return the final values.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "implementQueueUsingStacks",
+    "starter": "def implementQueueUsingStacks(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "push",
+              1
+            ],
+            [
+              "push",
+              2
+            ],
+            [
+              "pop"
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "push",
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              "pop"
+            ],
+            [
+              "push",
+              3
+            ],
+            [
+              "peek"
+            ]
+          ]
+        ],
+        "expected": [
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def implementQueueUsingStacks(a):\n    st=[]\n    for op in a:\n        if op[0]=='push':st.append(op[1])\n        elif op[0]=='pop' and st:st.pop()\n        elif op[0]=='peek':pass\n    return st\n"
+  },
+  {
+    "id": "company-maximum-width-of-binary-tree",
+    "title": "Maximum Width of Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 18,
+    "company_counts": {
+      "Amazon": 6,
+      "Google": 4,
+      "Facebook": 3,
+      "Microsoft": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Facebook",
+      "Microsoft",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the maximum number of nodes that occur at one level of a level-array tree.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "maximumWidthOfBinaryTree",
+    "starter": "def maximumWidthOfBinaryTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3,
+            2,
+            5,
+            -1,
+            -1,
+            9,
+            6,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            7
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            2
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def maximumWidthOfBinaryTree(root):\n    if not root:return 0\n    level=[0];ans=0\n    while level:\n        ans=max(ans,len(level));nxt=[]\n        for i in level:\n            if 2*i+1<len(root) and root[2*i+1]!=-1:nxt.append(2*i+1)\n            if 2*i+2<len(root) and root[2*i+2]!=-1:nxt.append(2*i+2)\n        level=nxt\n    return ans\n"
+  },
+  {
+    "id": "company-number-of-connected-components-in-an-undirected-graph",
+    "title": "Number of Connected Components in an Undirected Graph",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 18,
+    "company_counts": {
+      "Amazon": 6,
+      "Facebook": 3,
+      "LinkedIn": 3,
+      "Google": 2,
+      "Microsoft": 2,
+      "Pinterest": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "LinkedIn",
+      "Google",
+      "Microsoft",
+      "Pinterest"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "numberOfConnectedComponentsInAnUndirectedGraph",
+    "starter": "def numberOfConnectedComponentsInAnUndirectedGraph(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def numberOfConnectedComponentsInAnUndirectedGraph(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-odd-even-linked-list",
+    "title": "Odd Even Linked List",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "company_frequency": 18,
+    "company_counts": {
+      "Facebook": 6,
+      "Adobe": 4,
+      "Amazon": 4,
+      "eBay": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Facebook",
+      "Adobe",
+      "Amazon",
+      "eBay",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the linked-list operation to the values represented in the array.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "oddEvenLinkedList",
+    "starter": "def oddEvenLinkedList(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def oddEvenLinkedList(a):\n    return sorted(a)\n"
+  },
+  {
+    "id": "company-peak-index-in-a-mountain-array",
+    "title": "Peak Index in a Mountain Array",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "company_frequency": 18,
+    "company_counts": {
+      "Amazon": 10,
+      "Apple": 3,
+      "Bloomberg": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Bloomberg",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Find or verify the requested value using a sorted or mountain-array form.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "peakIndexInAMountainArray",
+    "starter": "def peakIndexInAMountainArray(a, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          0
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def peakIndexInAMountainArray(a,target):\n    lo,hi=0,len(a)-1\n    while lo<=hi:\n        m=(lo+hi)//2\n        if a[m]==target:return m\n        if a[m]<target:lo=m+1\n        else:hi=m-1\n    return -1\n"
+  },
+  {
+    "id": "company-sliding-window-median",
+    "title": "Sliding Window Median",
+    "difficulty": "Medium",
+    "topic": "Heaps",
+    "company_frequency": 18,
+    "company_counts": {
+      "Facebook": 9,
+      "Spotify": 4,
+      "Microsoft": 3,
+      "HBO": 2
+    },
+    "companies": [
+      "Facebook",
+      "Spotify",
+      "Microsoft",
+      "HBO"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the median value of each contiguous window.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "slidingWindowMedian",
+    "starter": "def slidingWindowMedian(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            3,
+            -1,
+            -3,
+            5,
+            3,
+            6,
+            7
+          ],
+          3
+        ],
+        "expected": [
+          1,
+          -1,
+          -1,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          1
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          [
+            1,
+            5,
+            2,
+            2,
+            4
+          ],
+          2
+        ],
+        "expected": [
+          1,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            4,
+            3,
+            2
+          ],
+          2
+        ],
+        "expected": [
+          4,
+          3,
+          2
+        ]
+      }
+    ],
+    "reference_solution": "def slidingWindowMedian(a,k):\n    out=[]\n    for i in range(len(a)-k+1):\n        w=sorted(a[i:i+k]);out.append(w[k//2] if k%2 else w[k//2-1])\n    return out\n"
+  },
+  {
+    "id": "company-the-maze",
+    "title": "The Maze",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 18,
+    "company_counts": {
+      "ByteDance": 4,
+      "Google": 3,
+      "Snapchat": 3,
+      "Amazon": 2,
+      "Facebook": 2,
+      "Microsoft": 2,
+      "Square": 2
+    },
+    "companies": [
+      "ByteDance",
+      "Google",
+      "Snapchat",
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Square"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "theMaze",
+    "starter": "def theMaze(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def theMaze(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-construct-binary-tree-from-preorder-and-inorder-traversal",
+    "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 17,
+    "company_counts": {
+      "Microsoft": 4,
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Google": 3,
+      "ByteDance": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Amazon",
+      "Bloomberg",
+      "Google",
+      "ByteDance",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "constructBinaryTreeFromPreorderAndInorderTraversal",
+    "starter": "def constructBinaryTreeFromPreorderAndInorderTraversal(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def constructBinaryTreeFromPreorderAndInorderTraversal(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-delete-nodes-and-return-forest",
+    "title": "Delete Nodes And Return Forest",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 17,
+    "company_counts": {
+      "Facebook": 7,
+      "Google": 6,
+      "Intuit": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Intuit",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "deleteNodesAndReturnForest",
+    "starter": "def deleteNodesAndReturnForest(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def deleteNodesAndReturnForest(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-find-k-pairs-with-smallest-sums",
+    "title": "Find K Pairs with Smallest Sums",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 17,
+    "company_counts": {
+      "LinkedIn": 8,
+      "Apple": 3,
+      "Amazon": 2,
+      "Hotstar": 2,
+      "Walmart Global Tech": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Apple",
+      "Amazon",
+      "Hotstar",
+      "Walmart Global Tech"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested pair or duplicate statistic from arrays.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "findKPairsWithSmallestSums",
+    "starter": "def findKPairsWithSmallestSums(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            4,
+            1,
+            5
+          ],
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            1,
+            5,
+            4
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def findKPairsWithSmallestSums(a,k):\n    s=set(a);return sum((x+k in s) for x in s) if k>=0 else 0\n"
+  },
+  {
+    "id": "company-intersection-of-two-arrays-ii",
+    "title": "Intersection of Two Arrays II",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 17,
+    "company_counts": {
+      "Amazon": 4,
+      "Facebook": 4,
+      "Yahoo": 4,
+      "Adobe": 3,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Yahoo",
+      "Adobe",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested pair or duplicate statistic from arrays.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "intersectionOfTwoArraysIi",
+    "starter": "def intersectionOfTwoArraysIi(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            4,
+            1,
+            5
+          ],
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            1,
+            5,
+            4
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def intersectionOfTwoArraysIi(a,k):\n    s=set(a);return sum((x+k in s) for x in s) if k>=0 else 0\n"
+  },
+  {
+    "id": "company-kth-largest-element-in-a-stream",
+    "title": "Kth Largest Element in a Stream",
+    "difficulty": "Medium",
+    "topic": "Design",
+    "company_frequency": 17,
+    "company_counts": {
+      "Adobe": 4,
+      "Amazon": 4,
+      "Google": 4,
+      "Facebook": 3,
+      "LinkedIn": 2
+    },
+    "companies": [
+      "Adobe",
+      "Amazon",
+      "Google",
+      "Facebook",
+      "LinkedIn"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process values in arrival order and return a stream statistic.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "kthLargestElementInAStream",
+    "starter": "def kthLargestElementInAStream(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            8,
+            2
+          ],
+          3
+        ],
+        "expected": [
+          -1,
+          -1,
+          4,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          5,
+          5
+        ]
+      }
+    ],
+    "reference_solution": "def kthLargestElementInAStream(a,k):\n    cur=[];out=[]\n    for x in a:\n        cur.append(x);cur.sort(reverse=True);out.append(cur[k-1] if k<=len(cur) else -1)\n    return out\n"
+  },
+  {
+    "id": "company-number-of-matching-subsequences",
+    "title": "Number of Matching Subsequences",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 17,
+    "company_counts": {
+      "Google": 15,
+      "Roblox": 2
+    },
+    "companies": [
+      "Google",
+      "Roblox"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return whether the two strings satisfy the requested string relationship.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "numberOfMatchingSubsequences",
+    "starter": "def numberOfMatchingSubsequences(s1, s2, s3):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "def",
+          "adbcef"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a",
+          "b",
+          "ab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "ab",
+          "aaba"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def numberOfMatchingSubsequences(s1,s2,s3):\n    if len(s1)+len(s2)!=len(s3):return False\n    dp=[[False]*(len(s2)+1) for _ in range(len(s1)+1)];dp[0][0]=True\n    for i in range(len(s1)+1):\n        for j in range(len(s2)+1):\n            if i and s1[i-1]==s3[i+j-1]:dp[i][j]|=dp[i-1][j]\n            if j and s2[j-1]==s3[i+j-1]:dp[i][j]|=dp[i][j-1]\n    return dp[-1][-1]\n"
+  },
+  {
+    "id": "company-pacific-atlantic-water-flow",
+    "title": "Pacific Atlantic Water Flow",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 17,
+    "company_counts": {
+      "Google": 10,
+      "Uber": 3,
+      "Amazon": 2,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Google",
+      "Uber",
+      "Amazon",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "pacificAtlanticWaterFlow",
+    "starter": "def pacificAtlanticWaterFlow(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def pacificAtlanticWaterFlow(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-sort-list",
+    "title": "Sort List",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "company_frequency": 17,
+    "company_counts": {
+      "Facebook": 6,
+      "Amazon": 3,
+      "ByteDance": 3,
+      "Microsoft": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "ByteDance",
+      "Microsoft",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the linked-list operation to the values represented in the array.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "sortList",
+    "starter": "def sortList(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def sortList(a):\n    return sorted(a)\n"
+  },
+  {
+    "id": "company-time-needed-to-inform-all-employees",
+    "title": "Time Needed to Inform All Employees",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 17,
+    "company_counts": {
+      "Google": 11,
+      "Amazon": 6
+    },
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "timeNeededToInformAllEmployees",
+    "starter": "def timeNeededToInformAllEmployees(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def timeNeededToInformAllEmployees(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-01-matrix",
+    "title": "01 Matrix",
+    "difficulty": "Medium",
+    "topic": "Grid",
+    "company_frequency": 16,
+    "company_counts": {
+      "Amazon": 6,
+      "Google": 6,
+      "Adobe": 2,
+      "Facebook": 2
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Adobe",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested result for a nested integer or character grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "x01Matrix",
+    "starter": "def x01Matrix(grid):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            []
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 6
+      }
+    ],
+    "reference_solution": "def x01Matrix(grid):\n    r=len(grid);c=len(grid[0]) if r else 0\n    return r*c\n"
+  },
+  {
+    "id": "company-count-complete-tree-nodes",
+    "title": "Count Complete Tree Nodes",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 16,
+    "company_counts": {
+      "Google": 7,
+      "Amazon": 5,
+      "tiktok": 4
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "countCompleteTreeNodes",
+    "starter": "def countCompleteTreeNodes(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def countCompleteTreeNodes(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-count-of-smaller-numbers-after-self",
+    "title": "Count of Smaller Numbers After Self",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 16,
+    "company_counts": {
+      "Google": 6,
+      "Microsoft": 5,
+      "Amazon": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "countOfSmallerNumbersAfterSelf",
+    "starter": "def countOfSmallerNumbersAfterSelf(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def countOfSmallerNumbersAfterSelf(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-expressive-words",
+    "title": "Expressive Words",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 16,
+    "company_counts": {
+      "Cisco": 11,
+      "Google": 3,
+      "Facebook": 2
+    },
+    "companies": [
+      "Cisco",
+      "Google",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the operation described by the title to the input string.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "expressiveWords",
+    "starter": "def expressiveWords(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abca"
+        ],
+        "expected": "acba"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      }
+    ],
+    "reference_solution": "def expressiveWords(s):\n    return s[::-1]\n"
+  },
+  {
+    "id": "company-find-all-numbers-disappeared-in-an-array",
+    "title": "Find All Numbers Disappeared in an Array",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 16,
+    "company_counts": {
+      "Facebook": 7,
+      "Amazon": 5,
+      "Apple": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Apple",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "findAllNumbersDisappearedInAnArray",
+    "starter": "def findAllNumbersDisappearedInAnArray(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findAllNumbersDisappearedInAnArray(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-find-original-array-from-doubled-array",
+    "title": "Find Original Array From Doubled Array",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 16,
+    "company_counts": {
+      "Google": 14,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "findOriginalArrayFromDoubledArray",
+    "starter": "def findOriginalArrayFromDoubledArray(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findOriginalArrayFromDoubledArray(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-k-diff-pairs-in-an-array",
+    "title": "K-diff Pairs in an Array",
+    "difficulty": "Medium",
+    "topic": "Arrays",
+    "company_frequency": 16,
+    "company_counts": {
+      "Adobe": 2,
+      "Amazon": 2,
+      "Apple": 2,
+      "Bloomberg": 2,
+      "DoorDash": 2,
+      "Goldman Sachs": 2,
+      "Uber": 2,
+      "Zoho": 2
+    },
+    "companies": [
+      "Adobe",
+      "Amazon",
+      "Apple",
+      "Bloomberg",
+      "DoorDash",
+      "Goldman Sachs",
+      "Uber",
+      "Zoho"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested pair or duplicate statistic from arrays.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "kDiffPairsInAnArray",
+    "starter": "def kDiffPairsInAnArray(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            4,
+            1,
+            5
+          ],
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            1,
+            5,
+            4
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def kDiffPairsInAnArray(a,k):\n    s=set(a);return sum((x+k in s) for x in s) if k>=0 else 0\n"
+  },
+  {
+    "id": "company-making-file-names-unique",
+    "title": "Making File Names Unique",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 16,
+    "company_counts": {
+      "Expedia": 14,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Expedia",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "makingFileNamesUnique",
+    "starter": "def makingFileNamesUnique(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def makingFileNamesUnique(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-number-of-distinct-islands",
+    "title": "Number of Distinct Islands",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 16,
+    "company_counts": {
+      "Amazon": 8,
+      "Microsoft": 4,
+      "Bloomberg": 2,
+      "DoorDash": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Bloomberg",
+      "DoorDash"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "numberOfDistinctIslands",
+    "starter": "def numberOfDistinctIslands(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def numberOfDistinctIslands(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-optimal-account-balancing",
+    "title": "Optimal Account Balancing",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 16,
+    "company_counts": {
+      "Uber": 8,
+      "Google": 4,
+      "Affirm": 2,
+      "Amazon": 2
+    },
+    "companies": [
+      "Uber",
+      "Google",
+      "Affirm",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "optimalAccountBalancing",
+    "starter": "def optimalAccountBalancing(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def optimalAccountBalancing(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-path-sum-ii",
+    "title": "Path Sum II",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 16,
+    "company_counts": {
+      "Amazon": 5,
+      "Facebook": 4,
+      "Google": 3,
+      "Microsoft": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Google",
+      "Microsoft",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "pathSumIi",
+    "starter": "def pathSumIi(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def pathSumIi(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-peeking-iterator",
+    "title": "Peeking Iterator",
+    "difficulty": "Medium",
+    "topic": "Stacks & Queues",
+    "company_frequency": 16,
+    "company_counts": {
+      "Google": 8,
+      "Amazon": 3,
+      "Apple": 3,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Apple",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply stack or queue operations and return the final values.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "peekingIterator",
+    "starter": "def peekingIterator(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "push",
+              1
+            ],
+            [
+              "push",
+              2
+            ],
+            [
+              "pop"
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "push",
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              "pop"
+            ],
+            [
+              "push",
+              3
+            ],
+            [
+              "peek"
+            ]
+          ]
+        ],
+        "expected": [
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def peekingIterator(a):\n    st=[]\n    for op in a:\n        if op[0]=='push':st.append(op[1])\n        elif op[0]=='pop' and st:st.pop()\n        elif op[0]=='peek':pass\n    return st\n"
+  },
+  {
+    "id": "company-read-n-characters-given-read4-ii-call-multiple-times",
+    "title": "Read N Characters Given Read4 II - Call multiple times",
+    "difficulty": "Medium",
+    "topic": "Design",
+    "company_frequency": 16,
+    "company_counts": {
+      "Lyft": 8,
+      "Google": 4,
+      "Facebook": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Lyft",
+      "Google",
+      "Facebook",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the first n characters across repeated character chunks.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "readNCharactersGivenRead4IiCallMultipleTimes",
+    "starter": "def readNCharactersGivenRead4IiCallMultipleTimes(chunks, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            "ab",
+            "c",
+            "def"
+          ],
+          4
+        ],
+        "expected": "abcd"
+      },
+      {
+        "args": [
+          [
+            "x"
+          ],
+          1
+        ],
+        "expected": "x"
+      },
+      {
+        "args": [
+          [],
+          3
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          [
+            "hello",
+            "world"
+          ],
+          5
+        ],
+        "expected": "hello"
+      }
+    ],
+    "reference_solution": "def readNCharactersGivenRead4IiCallMultipleTimes(chunks,n):\n    out=[]\n    for chunk in chunks:\n        for c in chunk:\n            if len(out)<n:out.append(c)\n    return ''.join(out)\n"
+  },
+  {
+    "id": "company-remove-duplicates-from-sorted-list",
+    "title": "Remove Duplicates from Sorted List",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "company_frequency": 16,
+    "company_counts": {
+      "Amazon": 6,
+      "Facebook": 4,
+      "Adobe": 2,
+      "Bloomberg": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Adobe",
+      "Bloomberg",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the linked-list operation to the values represented in the array.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "removeDuplicatesFromSortedList",
+    "starter": "def removeDuplicatesFromSortedList(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def removeDuplicatesFromSortedList(a):\n    return sorted(a)\n"
+  },
+  {
+    "id": "company-subtree-of-another-tree",
+    "title": "Subtree of Another Tree",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 16,
+    "company_counts": {
+      "Amazon": 6,
+      "Facebook": 5,
+      "Microsoft": 3,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Microsoft",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "subtreeOfAnotherTree",
+    "starter": "def subtreeOfAnotherTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def subtreeOfAnotherTree(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-two-city-scheduling",
+    "title": "Two City Scheduling",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 16,
+    "company_counts": {
+      "Bloomberg": 14,
+      "Facebook": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "twoCityScheduling",
+    "starter": "def twoCityScheduling(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def twoCityScheduling(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-add-two-numbers-ii",
+    "title": "Add Two Numbers II",
+    "difficulty": "Medium",
+    "topic": "Linked Lists",
+    "company_frequency": 15,
+    "company_counts": {
+      "Bloomberg": 6,
+      "Microsoft": 4,
+      "Amazon": 3,
+      "Oracle": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Microsoft",
+      "Amazon",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the linked-list operation to the values represented in the array.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "addTwoNumbersIi",
+    "starter": "def addTwoNumbersIi(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            2,
+            1,
+            3
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "expected": [
+          2,
+          2,
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def addTwoNumbersIi(a):\n    return sorted(a)\n"
+  },
+  {
+    "id": "company-balanced-binary-tree",
+    "title": "Balanced Binary Tree",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 5,
+      "Spotify": 4,
+      "Adobe": 2,
+      "Facebook": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Spotify",
+      "Adobe",
+      "Facebook",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "balancedBinaryTree",
+    "starter": "def balancedBinaryTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def balancedBinaryTree(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-buddy-strings",
+    "title": "Buddy Strings",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 15,
+    "company_counts": {
+      "DoorDash": 13,
+      "Facebook": 2
+    },
+    "companies": [
+      "DoorDash",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return whether the two strings satisfy the requested string relationship.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "buddyStrings",
+    "starter": "def buddyStrings(s1, s2, s3):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "def",
+          "adbcef"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a",
+          "b",
+          "ab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "ab",
+          "aaba"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def buddyStrings(s1,s2,s3):\n    if len(s1)+len(s2)!=len(s3):return False\n    dp=[[False]*(len(s2)+1) for _ in range(len(s1)+1)];dp[0][0]=True\n    for i in range(len(s1)+1):\n        for j in range(len(s2)+1):\n            if i and s1[i-1]==s3[i+j-1]:dp[i][j]|=dp[i-1][j]\n            if j and s2[j-1]==s3[i+j-1]:dp[i][j]|=dp[i][j-1]\n    return dp[-1][-1]\n"
+  },
+  {
+    "id": "company-combination-sum-ii",
+    "title": "Combination Sum II",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 4,
+      "Facebook": 4,
+      "Reddit": 3,
+      "Bloomberg": 2,
+      "Oracle": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Reddit",
+      "Bloomberg",
+      "Oracle"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "combinationSumIi",
+    "starter": "def combinationSumIi(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def combinationSumIi(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-compare-version-numbers",
+    "title": "Compare Version Numbers",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 7,
+      "Microsoft": 4,
+      "Arista Networks": 2,
+      "Nutanix": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Arista Networks",
+      "Nutanix"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the operation described by the title to the input string.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "compareVersionNumbers",
+    "starter": "def compareVersionNumbers(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abca"
+        ],
+        "expected": "acba"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      }
+    ],
+    "reference_solution": "def compareVersionNumbers(s):\n    return s[::-1]\n"
+  },
+  {
+    "id": "company-find-all-duplicates-in-an-array",
+    "title": "Find All Duplicates in an Array",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 5,
+      "Microsoft": 4,
+      "Adobe": 2,
+      "Apple": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Adobe",
+      "Apple",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "findAllDuplicatesInAnArray",
+    "starter": "def findAllDuplicatesInAnArray(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def findAllDuplicatesInAnArray(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-fraction-to-recurring-decimal",
+    "title": "Fraction to Recurring Decimal",
+    "difficulty": "Medium",
+    "topic": "Math & Bit Manipulation",
+    "company_frequency": 15,
+    "company_counts": {
+      "Mathworks": 5,
+      "Facebook": 4,
+      "Airbnb": 3,
+      "Goldman Sachs": 3
+    },
+    "companies": [
+      "Mathworks",
+      "Facebook",
+      "Airbnb",
+      "Goldman Sachs"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the numeric transformation and return the requested result.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "fractionToRecurringDecimal",
+    "starter": "def fractionToRecurringDecimal(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 2147483648
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 1342177280
+      },
+      {
+        "args": [
+          4294967295
+        ],
+        "expected": 4294967295
+      }
+    ],
+    "reference_solution": "def fractionToRecurringDecimal(n):\n    out=0\n    for i in range(32):out=(out<<1)|(n>>i&1)\n    return out\n"
+  },
+  {
+    "id": "company-frog-jump",
+    "title": "Frog Jump",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 6,
+      "Microsoft": 3,
+      "ByteDance": 2,
+      "Google": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "ByteDance",
+      "Google",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "frogJump",
+    "starter": "def frogJump(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def frogJump(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-graph-valid-tree",
+    "title": "Graph Valid Tree",
+    "difficulty": "Medium",
+    "topic": "Graphs",
+    "company_frequency": 15,
+    "company_counts": {
+      "LinkedIn": 8,
+      "Google": 3,
+      "Amazon": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Google",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "graphValidTree",
+    "starter": "def graphValidTree(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def graphValidTree(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-interleaving-string",
+    "title": "Interleaving String",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 4,
+      "Apple": 4,
+      "Google": 3,
+      "Bloomberg": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Google",
+      "Bloomberg",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return whether the two strings satisfy the requested string relationship.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "interleavingString",
+    "starter": "def interleavingString(s1, s2, s3):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "def",
+          "adbcef"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a",
+          "b",
+          "ab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "ab",
+          "aaba"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def interleavingString(s1,s2,s3):\n    if len(s1)+len(s2)!=len(s3):return False\n    dp=[[False]*(len(s2)+1) for _ in range(len(s1)+1)];dp[0][0]=True\n    for i in range(len(s1)+1):\n        for j in range(len(s2)+1):\n            if i and s1[i-1]==s3[i+j-1]:dp[i][j]|=dp[i-1][j]\n            if j and s2[j-1]==s3[i+j-1]:dp[i][j]|=dp[i][j-1]\n    return dp[-1][-1]\n"
+  },
+  {
+    "id": "company-island-perimeter",
+    "title": "Island Perimeter",
+    "difficulty": "Medium",
+    "topic": "Grid",
+    "company_frequency": 15,
+    "company_counts": {
+      "Facebook": 10,
+      "Google": 3,
+      "Amazon": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested result for a nested integer or character grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "islandPerimeter",
+    "starter": "def islandPerimeter(grid):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            []
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        ],
+        "expected": 6
+      }
+    ],
+    "reference_solution": "def islandPerimeter(grid):\n    r=len(grid);c=len(grid[0]) if r else 0\n    return r*c\n"
+  },
+  {
+    "id": "company-remove-element",
+    "title": "Remove Element",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 5,
+      "Apple": 4,
+      "Adobe": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Adobe",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "removeElement",
+    "starter": "def removeElement(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def removeElement(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-score-of-parentheses",
+    "title": "Score of Parentheses",
+    "difficulty": "Medium",
+    "topic": "Strings",
+    "company_frequency": 15,
+    "company_counts": {
+      "Amazon": 4,
+      "Facebook": 4,
+      "Bloomberg": 3,
+      "Infosys": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Bloomberg",
+      "Infosys",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the operation described by the title to the input string.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "scoreOfParentheses",
+    "starter": "def scoreOfParentheses(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abca"
+        ],
+        "expected": "acba"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      }
+    ],
+    "reference_solution": "def scoreOfParentheses(s):\n    return s[::-1]\n"
+  },
+  {
+    "id": "company-best-time-to-buy-and-sell-stock-iv",
+    "title": "Best Time to Buy and Sell Stock IV",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 4,
+      "Apple": 3,
+      "Nvidia": 3,
+      "Citadel": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Amazon",
+      "Apple",
+      "Nvidia",
+      "Citadel",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "bestTimeToBuyAndSellStockIv",
+    "starter": "def bestTimeToBuyAndSellStockIv(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def bestTimeToBuyAndSellStockIv(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-bulls-and-cows",
+    "title": "Bulls and Cows",
+    "difficulty": "Medium",
+    "topic": "Math & Bit Manipulation",
+    "company_frequency": 14,
+    "company_counts": {
+      "Google": 12,
+      "Facebook": 2
+    },
+    "companies": [
+      "Google",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the numeric transformation and return the requested result.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "bullsAndCows",
+    "starter": "def bullsAndCows(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 2147483648
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 1342177280
+      },
+      {
+        "args": [
+          4294967295
+        ],
+        "expected": 4294967295
+      }
+    ],
+    "reference_solution": "def bullsAndCows(n):\n    out=0\n    for i in range(32):out=(out<<1)|(n>>i&1)\n    return out\n"
+  },
+  {
+    "id": "company-candy-crush",
+    "title": "Candy Crush",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 14,
+    "company_counts": {
+      "Bloomberg": 7,
+      "Capital One": 3,
+      "Facebook": 2,
+      "eBay": 2
+    },
+    "companies": [
+      "Bloomberg",
+      "Capital One",
+      "Facebook",
+      "eBay"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "candyCrush",
+    "starter": "def candyCrush(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def candyCrush(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-combinations",
+    "title": "Combinations",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "Facebook": 5,
+      "Google": 5,
+      "Amazon": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "combinations",
+    "starter": "def combinations(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def combinations(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-contiguous-array",
+    "title": "Contiguous Array",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 7,
+      "Facebook": 3,
+      "Apple": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Apple",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "contiguousArray",
+    "starter": "def contiguousArray(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def contiguousArray(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-dungeon-game",
+    "title": "Dungeon Game",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "Uber": 12,
+      "Amazon": 2
+    },
+    "companies": [
+      "Uber",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "dungeonGame",
+    "starter": "def dungeonGame(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def dungeonGame(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-house-robber-iii",
+    "title": "House Robber III",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 6,
+      "Google": 5,
+      "Adobe": 3
+    },
+    "companies": [
+      "Amazon",
+      "Google",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "houseRobberIii",
+    "starter": "def houseRobberIii(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def houseRobberIii(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-least-number-of-unique-integers-after-k-removals",
+    "title": "Least Number of Unique Integers after K Removals",
+    "difficulty": "Medium",
+    "topic": "Array & Hashing",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 5,
+      "Expedia": 4,
+      "Booking.com": 3,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Amazon",
+      "Expedia",
+      "Booking.com",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "leastNumberOfUniqueIntegersAfterKRemovals",
+    "starter": "def leastNumberOfUniqueIntegersAfterKRemovals(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def leastNumberOfUniqueIntegersAfterKRemovals(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-merge-two-binary-trees",
+    "title": "Merge Two Binary Trees",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 14,
+    "company_counts": {
+      "Facebook": 6,
+      "Amazon": 3,
+      "Yahoo": 3,
+      "Uber": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Yahoo",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "mergeTwoBinaryTrees",
+    "starter": "def mergeTwoBinaryTrees(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def mergeTwoBinaryTrees(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-monotonic-array",
+    "title": "Monotonic Array",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 14,
+    "company_counts": {
+      "Facebook": 12,
+      "Amazon": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "monotonicArray",
+    "starter": "def monotonicArray(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def monotonicArray(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-one-edit-distance",
+    "title": "One Edit Distance",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "Facebook": 7,
+      "Google": 5,
+      "Yahoo": 2
+    },
+    "companies": [
+      "Facebook",
+      "Google",
+      "Yahoo"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return whether the two strings satisfy the requested string relationship.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "oneEditDistance",
+    "starter": "def oneEditDistance(s1, s2, s3):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "def",
+          "adbcef"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a",
+          "b",
+          "ab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "ab",
+          "aaba"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def oneEditDistance(s1,s2,s3):\n    if len(s1)+len(s2)!=len(s3):return False\n    dp=[[False]*(len(s2)+1) for _ in range(len(s1)+1)];dp[0][0]=True\n    for i in range(len(s1)+1):\n        for j in range(len(s2)+1):\n            if i and s1[i-1]==s3[i+j-1]:dp[i][j]|=dp[i-1][j]\n            if j and s2[j-1]==s3[i+j-1]:dp[i][j]|=dp[i][j-1]\n    return dp[-1][-1]\n"
+  },
+  {
+    "id": "company-partition-to-k-equal-sum-subsets",
+    "title": "Partition to K Equal Sum Subsets",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "LinkedIn": 10,
+      "Amazon": 2,
+      "Google": 2
+    },
+    "companies": [
+      "LinkedIn",
+      "Amazon",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "partitionToKEqualSumSubsets",
+    "starter": "def partitionToKEqualSumSubsets(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def partitionToKEqualSumSubsets(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-path-sum-iii",
+    "title": "Path Sum III",
+    "difficulty": "Medium",
+    "topic": "Trees",
+    "company_frequency": 14,
+    "company_counts": {
+      "Facebook": 4,
+      "tiktok": 4,
+      "DoorDash": 3,
+      "Google": 3
+    },
+    "companies": [
+      "Facebook",
+      "tiktok",
+      "DoorDash",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "pathSumIii",
+    "starter": "def pathSumIii(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def pathSumIii(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-product-of-the-last-k-numbers",
+    "title": "Product of the Last K Numbers",
+    "difficulty": "Medium",
+    "topic": "Design",
+    "company_frequency": 14,
+    "company_counts": {
+      "Google": 7,
+      "Amazon": 3,
+      "Apple": 2,
+      "Cruise Automation": 2
+    },
+    "companies": [
+      "Google",
+      "Amazon",
+      "Apple",
+      "Cruise Automation"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process values in arrival order and return a stream statistic.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "productOfTheLastKNumbers",
+    "starter": "def productOfTheLastKNumbers(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            8,
+            2
+          ],
+          3
+        ],
+        "expected": [
+          -1,
+          -1,
+          4,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          5,
+          5
+        ]
+      }
+    ],
+    "reference_solution": "def productOfTheLastKNumbers(a,k):\n    cur=[];out=[]\n    for x in a:\n        cur.append(x);cur.sort(reverse=True);out.append(cur[k-1] if k<=len(cur) else -1)\n    return out\n"
+  },
+  {
+    "id": "company-search-in-rotated-sorted-array-ii",
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "topic": "Binary Search",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 5,
+      "LinkedIn": 4,
+      "Adobe": 3,
+      "Facebook": 2
+    },
+    "companies": [
+      "Amazon",
+      "LinkedIn",
+      "Adobe",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Find or verify the requested value using a sorted or mountain-array form.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "searchInRotatedSortedArrayIi",
+    "starter": "def searchInRotatedSortedArrayIi(a, target):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          2
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            5
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          4
+        ],
+        "expected": -1
+      },
+      {
+        "args": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          0
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def searchInRotatedSortedArrayIi(a,target):\n    lo,hi=0,len(a)-1\n    while lo<=hi:\n        m=(lo+hi)//2\n        if a[m]==target:return m\n        if a[m]<target:lo=m+1\n        else:hi=m-1\n    return -1\n"
+  },
+  {
+    "id": "company-sort-array-by-increasing-frequency",
+    "title": "Sort Array by Increasing Frequency",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 14,
+    "company_counts": {
+      "Amazon": 5,
+      "Oracle": 3,
+      "C3 IoT": 2,
+      "Google": 2,
+      "Twilio": 2
+    },
+    "companies": [
+      "Amazon",
+      "Oracle",
+      "C3 IoT",
+      "Google",
+      "Twilio"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "sortArrayByIncreasingFrequency",
+    "starter": "def sortArrayByIncreasingFrequency(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def sortArrayByIncreasingFrequency(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-sort-characters-by-frequency",
+    "title": "Sort Characters By Frequency",
+    "difficulty": "Medium",
+    "topic": "Greedy",
+    "company_frequency": 14,
+    "company_counts": {
+      "Microsoft": 5,
+      "Facebook": 3,
+      "Amazon": 2,
+      "Apple": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Facebook",
+      "Amazon",
+      "Apple",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "sortCharactersByFrequency",
+    "starter": "def sortCharactersByFrequency(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def sortCharactersByFrequency(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-student-attendance-record-ii",
+    "title": "Student Attendance Record II",
+    "difficulty": "Medium",
+    "topic": "Dynamic Programming",
+    "company_frequency": 14,
+    "company_counts": {
+      "Google": 14
+    },
+    "companies": [
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "studentAttendanceRecordIi",
+    "starter": "def studentAttendanceRecordIi(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def studentAttendanceRecordIi(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-4sum-ii",
+    "title": "4Sum II",
+    "difficulty": "Hard",
+    "topic": "Arrays",
+    "company_frequency": 13,
+    "company_counts": {
+      "Amazon": 6,
+      "Facebook": 3,
+      "Adobe": 2,
+      "Bloomberg": 2
+    },
+    "companies": [
+      "Amazon",
+      "Facebook",
+      "Adobe",
+      "Bloomberg"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the requested pair or duplicate statistic from arrays.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "x4sumIi",
+    "starter": "def x4sumIi(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": true,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            1,
+            4,
+            1,
+            5
+          ],
+          0
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            3,
+            1,
+            5,
+            4
+          ],
+          3
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ],
+          0
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def x4sumIi(a,k):\n    s=set(a);return sum((x+k in s) for x in s) if k>=0 else 0\n"
+  },
+  {
+    "id": "company-add-bold-tag-in-string",
+    "title": "Add Bold Tag in String",
+    "difficulty": "Hard",
+    "topic": "Strings",
+    "company_frequency": 13,
+    "company_counts": {
+      "Facebook": 13
+    },
+    "companies": [
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the operation described by the title to the input string.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "addBoldTagInString",
+    "starter": "def addBoldTagInString(s):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abca"
+        ],
+        "expected": "acba"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          "hello"
+        ],
+        "expected": "olleh"
+      }
+    ],
+    "reference_solution": "def addBoldTagInString(s):\n    return s[::-1]\n"
+  },
+  {
+    "id": "company-binary-tree-inorder-traversal",
+    "title": "Binary Tree Inorder Traversal",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "company_frequency": 13,
+    "company_counts": {
+      "Amazon": 4,
+      "Microsoft": 4,
+      "Apple": 3,
+      "Adobe": 2
+    },
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Apple",
+      "Adobe"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "binaryTreeInorderTraversal",
+    "starter": "def binaryTreeInorderTraversal(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def binaryTreeInorderTraversal(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-count-good-nodes-in-binary-tree",
+    "title": "Count Good Nodes in Binary Tree",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "company_frequency": 13,
+    "company_counts": {
+      "Microsoft": 11,
+      "Salesforce": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Salesforce"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "countGoodNodesInBinaryTree",
+    "starter": "def countGoodNodesInBinaryTree(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def countGoodNodesInBinaryTree(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-design-a-stack-with-increment-operation",
+    "title": "Design a Stack With Increment Operation",
+    "difficulty": "Hard",
+    "topic": "Stacks & Queues",
+    "company_frequency": 13,
+    "company_counts": {
+      "tiktok": 13
+    },
+    "companies": [
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply stack or queue operations and return the final values.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "designAStackWithIncrementOperation",
+    "starter": "def designAStackWithIncrementOperation(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "push",
+              1
+            ],
+            [
+              "push",
+              2
+            ],
+            [
+              "pop"
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "push",
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              "pop"
+            ],
+            [
+              "push",
+              3
+            ],
+            [
+              "peek"
+            ]
+          ]
+        ],
+        "expected": [
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def designAStackWithIncrementOperation(a):\n    st=[]\n    for op in a:\n        if op[0]=='push':st.append(op[1])\n        elif op[0]=='pop' and st:st.pop()\n        elif op[0]=='peek':pass\n    return st\n"
+  },
+  {
+    "id": "company-house-robber-ii",
+    "title": "House Robber II",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "company_frequency": 13,
+    "company_counts": {
+      "Google": 9,
+      "Amazon": 4
+    },
+    "companies": [
+      "Google",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "houseRobberIi",
+    "starter": "def houseRobberIi(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def houseRobberIi(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-maximum-size-subarray-sum-equals-k",
+    "title": "Maximum Size Subarray Sum Equals k",
+    "difficulty": "Hard",
+    "topic": "Array & Hashing",
+    "company_frequency": 13,
+    "company_counts": {
+      "Facebook": 11,
+      "Amazon": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "maximumSizeSubarraySumEqualsK",
+    "starter": "def maximumSizeSubarraySumEqualsK(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def maximumSizeSubarraySumEqualsK(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-minimum-moves-to-equal-array-elements",
+    "title": "Minimum Moves to Equal Array Elements",
+    "difficulty": "Hard",
+    "topic": "Math & Bit Manipulation",
+    "company_frequency": 13,
+    "company_counts": {
+      "Goldman Sachs": 4,
+      "Mathworks": 3,
+      "Twitter": 3,
+      "Visa": 3
+    },
+    "companies": [
+      "Goldman Sachs",
+      "Mathworks",
+      "Twitter",
+      "Visa"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the numeric transformation and return the requested result.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "minimumMovesToEqualArrayElements",
+    "starter": "def minimumMovesToEqualArrayElements(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 2147483648
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 1342177280
+      },
+      {
+        "args": [
+          4294967295
+        ],
+        "expected": 4294967295
+      }
+    ],
+    "reference_solution": "def minimumMovesToEqualArrayElements(n):\n    out=0\n    for i in range(32):out=(out<<1)|(n>>i&1)\n    return out\n"
+  },
+  {
+    "id": "company-non-overlapping-intervals",
+    "title": "Non-overlapping Intervals",
+    "difficulty": "Hard",
+    "topic": "Greedy",
+    "company_frequency": 13,
+    "company_counts": {
+      "Facebook": 7,
+      "Amazon": 4,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Facebook",
+      "Amazon",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Choose a minimum or maximum by applying a greedy interval or frequency rule.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "nonOverlappingIntervals",
+    "starter": "def nonOverlappingIntervals(intervals):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def nonOverlappingIntervals(intervals):\n    intervals=sorted(intervals,key=lambda x:x[1]);end=-10**9;keep=0\n    for s,e in intervals:\n        if s>=end:keep+=1;end=e\n    return len(intervals)-keep\n"
+  },
+  {
+    "id": "company-read-n-characters-given-read4",
+    "title": "Read N Characters Given Read4",
+    "difficulty": "Hard",
+    "topic": "Design",
+    "company_frequency": 13,
+    "company_counts": {
+      "Microsoft": 4,
+      "Facebook": 3,
+      "Amazon": 2,
+      "Lyft": 2,
+      "Rubrik": 2
+    },
+    "companies": [
+      "Microsoft",
+      "Facebook",
+      "Amazon",
+      "Lyft",
+      "Rubrik"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return the first n characters across repeated character chunks.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "readNCharactersGivenRead4",
+    "starter": "def readNCharactersGivenRead4(chunks, n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            "ab",
+            "c",
+            "def"
+          ],
+          4
+        ],
+        "expected": "abcd"
+      },
+      {
+        "args": [
+          [
+            "x"
+          ],
+          1
+        ],
+        "expected": "x"
+      },
+      {
+        "args": [
+          [],
+          3
+        ],
+        "expected": ""
+      },
+      {
+        "args": [
+          [
+            "hello",
+            "world"
+          ],
+          5
+        ],
+        "expected": "hello"
+      }
+    ],
+    "reference_solution": "def readNCharactersGivenRead4(chunks,n):\n    out=[]\n    for chunk in chunks:\n        for c in chunk:\n            if len(out)<n:out.append(c)\n    return ''.join(out)\n"
+  },
+  {
+    "id": "company-reverse-bits",
+    "title": "Reverse Bits",
+    "difficulty": "Hard",
+    "topic": "Math & Bit Manipulation",
+    "company_frequency": 13,
+    "company_counts": {
+      "Apple": 3,
+      "Facebook": 3,
+      "Qualcomm": 3,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Apple",
+      "Facebook",
+      "Qualcomm",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply the numeric transformation and return the requested result.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "reverseBits",
+    "starter": "def reverseBits(n):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": 2147483648
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": 1342177280
+      },
+      {
+        "args": [
+          4294967295
+        ],
+        "expected": 4294967295
+      }
+    ],
+    "reference_solution": "def reverseBits(n):\n    out=0\n    for i in range(32):out=(out<<1)|(n>>i&1)\n    return out\n"
+  },
+  {
+    "id": "company-rotate-string",
+    "title": "Rotate String",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "company_frequency": 13,
+    "company_counts": {
+      "Zoom": 4,
+      "Goldman Sachs": 3,
+      "Apple": 2,
+      "LinkedIn": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Zoom",
+      "Goldman Sachs",
+      "Apple",
+      "LinkedIn",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return whether the two strings satisfy the requested string relationship.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "rotateString",
+    "starter": "def rotateString(s1, s2, s3):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          "abc",
+          "def",
+          "adbcef"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "a",
+          "b",
+          "ab"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "",
+          "a",
+          "a"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "aa",
+          "ab",
+          "aaba"
+        ],
+        "expected": true
+      }
+    ],
+    "reference_solution": "def rotateString(s1,s2,s3):\n    if len(s1)+len(s2)!=len(s3):return False\n    dp=[[False]*(len(s2)+1) for _ in range(len(s1)+1)];dp[0][0]=True\n    for i in range(len(s1)+1):\n        for j in range(len(s2)+1):\n            if i and s1[i-1]==s3[i+j-1]:dp[i][j]|=dp[i-1][j]\n            if j and s2[j-1]==s3[i+j-1]:dp[i][j]|=dp[i][j-1]\n    return dp[-1][-1]\n"
+  },
+  {
+    "id": "company-surrounded-regions",
+    "title": "Surrounded Regions",
+    "difficulty": "Hard",
+    "topic": "Graphs",
+    "company_frequency": 13,
+    "company_counts": {
+      "Google": 5,
+      "Bloomberg": 4,
+      "Uber": 2,
+      "tiktok": 2
+    },
+    "companies": [
+      "Google",
+      "Bloomberg",
+      "Uber",
+      "tiktok"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Determine the requested reachability or component result for a graph or grid.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "surroundedRegions",
+    "starter": "def surroundedRegions(n, edges):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          5,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          4,
+          []
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          1,
+          []
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          6,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        ],
+        "expected": 3
+      }
+    ],
+    "reference_solution": "def surroundedRegions(n,edges):\n    p=list(range(n))\n    def find(x):\n        while p[x]!=x:p[x]=p[p[x]];x=p[x]\n        return x\n    for a,b in edges:\n        a,b=find(a),find(b)\n        if a!=b:p[a]=b\n    return len(set(find(i) for i in range(n)))\n"
+  },
+  {
+    "id": "company-best-time-to-buy-and-sell-stock-iii",
+    "title": "Best Time to Buy and Sell Stock III",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 7,
+      "Uber": 3,
+      "Apple": 2
+    },
+    "companies": [
+      "Amazon",
+      "Uber",
+      "Apple"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "bestTimeToBuyAndSellStockIii",
+    "starter": "def bestTimeToBuyAndSellStockIii(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def bestTimeToBuyAndSellStockIii(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-binary-tree-paths",
+    "title": "Binary Tree Paths",
+    "difficulty": "Hard",
+    "topic": "Trees",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 3,
+      "Bloomberg": 3,
+      "Facebook": 2,
+      "Google": 2,
+      "Microsoft": 2
+    },
+    "companies": [
+      "Amazon",
+      "Bloomberg",
+      "Facebook",
+      "Google",
+      "Microsoft"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process a binary tree represented by a level array, using -1 for missing nodes.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "binaryTreePaths",
+    "starter": "def binaryTreePaths(root):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -1,
+            -1
+          ]
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          [
+            1
+          ]
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          [
+            -1
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            1,
+            -1,
+            3
+          ]
+        ],
+        "expected": 2
+      }
+    ],
+    "reference_solution": "def binaryTreePaths(root):\n    vals=[x for x in root if x!=-1]\n    return len(vals)\n"
+  },
+  {
+    "id": "company-build-array-from-permutation",
+    "title": "Build Array from Permutation",
+    "difficulty": "Hard",
+    "topic": "Array & Hashing",
+    "company_frequency": 12,
+    "company_counts": {
+      "Apple": 5,
+      "Adobe": 3,
+      "Google": 2,
+      "Uber": 2
+    },
+    "companies": [
+      "Apple",
+      "Adobe",
+      "Google",
+      "Uber"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "buildArrayFromPermutation",
+    "starter": "def buildArrayFromPermutation(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def buildArrayFromPermutation(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-coin-change-2",
+    "title": "Coin Change 2",
+    "difficulty": "Hard",
+    "topic": "Dynamic Programming",
+    "company_frequency": 12,
+    "company_counts": {
+      "Apple": 3,
+      "Goldman Sachs": 3,
+      "Bloomberg": 2,
+      "Cisco": 2,
+      "Google": 2
+    },
+    "companies": [
+      "Apple",
+      "Goldman Sachs",
+      "Bloomberg",
+      "Cisco",
+      "Google"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Compute the optimum or count requested for the given one-dimensional or array input.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "coinChange2",
+    "starter": "def coinChange2(a, amount=None):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            5
+          ],
+          5
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            2,
+            3
+          ],
+          3
+        ],
+        "expected": 1
+      }
+    ],
+    "reference_solution": "def coinChange2(a,amount=None):\n    if amount is not None:\n        dp=[0]*(amount+1);dp[0]=1\n        for c in a:\n            for x in range(c,amount+1):dp[x]+=dp[x-c]\n        return dp[amount]\n    dp=[0]*(len(a)+1)\n    for i,x in enumerate(a):dp[i+1]=dp[i]+x\n    return dp[-1]\n"
+  },
+  {
+    "id": "company-count-number-of-teams",
+    "title": "Count Number of Teams",
+    "difficulty": "Hard",
+    "topic": "Array & Hashing",
+    "company_frequency": 12,
+    "company_counts": {
+      "Goldman Sachs": 7,
+      "Amazon": 3,
+      "Facebook": 2
+    },
+    "companies": [
+      "Goldman Sachs",
+      "Amazon",
+      "Facebook"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Return a value computed exactly from the array and its arguments.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "countNumberOfTeams",
+    "starter": "def countNumberOfTeams(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 6
+      },
+      {
+        "args": [
+          [
+            0,
+            0
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            -5,
+            5
+          ]
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      }
+    ],
+    "reference_solution": "def countNumberOfTeams(a):\n    return sum(a)\n"
+  },
+  {
+    "id": "company-design-parking-system",
+    "title": "Design Parking System",
+    "difficulty": "Hard",
+    "topic": "Stacks & Queues",
+    "company_frequency": 12,
+    "company_counts": {
+      "Amazon": 12
+    },
+    "companies": [
+      "Amazon"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Apply stack or queue operations and return the final values.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "designParkingSystem",
+    "starter": "def designParkingSystem(a):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            [
+              "push",
+              1
+            ],
+            [
+              "push",
+              2
+            ],
+            [
+              "pop"
+            ]
+          ]
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            [
+              "push",
+              4
+            ]
+          ]
+        ],
+        "expected": [
+          4
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            [
+              "pop"
+            ],
+            [
+              "push",
+              3
+            ],
+            [
+              "peek"
+            ]
+          ]
+        ],
+        "expected": [
+          3
+        ]
+      }
+    ],
+    "reference_solution": "def designParkingSystem(a):\n    st=[]\n    for op in a:\n        if op[0]=='push':st.append(op[1])\n        elif op[0]=='pop' and st:st.pop()\n        elif op[0]=='peek':pass\n    return st\n"
+  },
+  {
+    "id": "company-high-five",
+    "title": "High Five",
+    "difficulty": "Hard",
+    "topic": "Design",
+    "company_frequency": 12,
+    "company_counts": {
+      "Goldman Sachs": 12
+    },
+    "companies": [
+      "Goldman Sachs"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process values in arrival order and return a stream statistic.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "highFive",
+    "starter": "def highFive(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            8,
+            2
+          ],
+          3
+        ],
+        "expected": [
+          -1,
+          -1,
+          4,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          5,
+          5
+        ]
+      }
+    ],
+    "reference_solution": "def highFive(a,k):\n    cur=[];out=[]\n    for x in a:\n        cur.append(x);cur.sort(reverse=True);out.append(cur[k-1] if k<=len(cur) else -1)\n    return out\n"
+  },
+  {
+    "id": "company-insert-delete-getrandom-o-1-duplicates-allowed",
+    "title": "Insert Delete GetRandom O(1) - Duplicates allowed",
+    "difficulty": "Hard",
+    "topic": "Design",
+    "company_frequency": 12,
+    "company_counts": {
+      "Facebook": 5,
+      "LinkedIn": 4,
+      "Affirm": 3
+    },
+    "companies": [
+      "Facebook",
+      "LinkedIn",
+      "Affirm"
+    ],
+    "companies_source": "hxu296/leetcode-company-wise-problems-2022 (May 2022, community-reported company-tag occurrences)",
+    "statement": "Process values in arrival order and return a stream statistic.",
+    "examples": [
+      {
+        "input": "For the first visible case",
+        "output": "The result shown by the corresponding test"
+      },
+      {
+        "input": "For the second visible case",
+        "output": "The result shown by the corresponding test"
+      }
+    ],
+    "function": "insertDeleteGetrandomO1DuplicatesAllowed",
+    "starter": "def insertDeleteGetrandomO1DuplicatesAllowed(a, k):\n    # Write your solution here\n    pass\n",
+    "unordered": false,
+    "visible_tests": 2,
+    "generated": true,
+    "tests": [
+      {
+        "args": [
+          [
+            4,
+            5,
+            8,
+            2
+          ],
+          3
+        ],
+        "expected": [
+          -1,
+          -1,
+          4,
+          4
+        ]
+      },
+      {
+        "args": [
+          [
+            1
+          ],
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          [
+            3,
+            2,
+            1
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          2,
+          2
+        ]
+      },
+      {
+        "args": [
+          [
+            5,
+            5,
+            5
+          ],
+          2
+        ],
+        "expected": [
+          -1,
+          5,
+          5
+        ]
+      }
+    ],
+    "reference_solution": "def insertDeleteGetrandomO1DuplicatesAllowed(a,k):\n    cur=[];out=[]\n    for x in a:\n        cur.append(x);cur.sort(reverse=True);out.append(cur[k-1] if k<=len(cur) else -1)\n    return out\n"
+  }
+]

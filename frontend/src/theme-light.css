@@ -1,0 +1,424 @@
+/* Light background, styled like Google's learning page: pale blue-grey page,
+   white rounded cards with almost no shadow, blue primary buttons, pill navigation.
+   Only applies when <html data-theme="light"> is set. */
+
+:root[data-theme="light"] {
+  /* Surfaces */
+  --bg: #f0f4f9;
+  --surface: #ffffff;
+  --surface-2: #f8fafd;
+  --track: #e3e8f0;
+
+  /* Text */
+  --fg: #1f1f1f;
+  --muted: #444746;
+  --faint: #5f6368;
+
+  /* Lines and shadows */
+  --line: #e3e8f0;
+  --line-strong: #c4c7c5;
+  --shadow: 0 1px 2px rgba(60, 64, 67, 0.08);
+
+  /* Accent colours used by buttons and links */
+  --sky: #0b57d0;
+  --teal: #0b57d0;
+  --violet: #6b4cc2;
+  --coral: #b3261e;
+  --amber: #8a5a00;
+  --grad: #0b57d0;
+
+  color-scheme: light;
+}
+
+/* Page: flat pale background, no colour washes */
+:root[data-theme="light"] body {
+  background-color: var(--bg);
+  background-image: none;
+  color: var(--fg);
+}
+:root[data-theme="light"] .label { color: #444746; font-weight: 500; }
+:root[data-theme="light"] .page-title,
+:root[data-theme="light"] .h { color: var(--fg); }
+
+/* Decoration that is only for the dark theme */
+:root[data-theme="light"] .backdrop { display: none; }
+:root[data-theme="light"] .bot-button {
+  background: #0b57d0;
+  border-color: transparent;
+  box-shadow: 0 2px 8px rgba(11, 87, 208, 0.3);
+}
+
+/* Focus ring */
+:root[data-theme="light"] :focus-visible { outline-color: #0b57d0; }
+
+/* Top bar and navigation */
+:root[data-theme="light"] .topbar {
+  background: var(--bg);
+  border-bottom-color: transparent;
+  box-shadow: none;
+}
+:root[data-theme="light"] .pill-nav button { color: #444746; border-radius: 999px; }
+:root[data-theme="light"] .pill-nav button:hover { background: #e9eef6; color: #1f1f1f; }
+:root[data-theme="light"] .pill-nav button.on {
+  background: #d3e3fd;
+  color: #041e49;
+  box-shadow: none;
+}
+:root[data-theme="light"] .top-action-button { background: var(--surface); border-color: var(--line-strong); color: #0b57d0; border-radius: 999px; }
+:root[data-theme="light"] .top-action-button:hover { background: #f0f4f9; border-color: #a8c7fa; color: #0842a0; }
+:root[data-theme="light"] .ask-ai-button svg { color: #0b57d0; }
+:root[data-theme="light"] .premium-button {
+  color: #ffffff;
+  border-color: transparent;
+  background: #0b57d0;
+  box-shadow: none;
+  border-radius: 999px;
+}
+:root[data-theme="light"] .premium-button svg { color: #ffffff; }
+:root[data-theme="light"] .profile-menu-trigger { color: #444746; }
+:root[data-theme="light"] .profile-menu-trigger:hover,
+:root[data-theme="light"] .profile-menu-trigger[aria-expanded="true"] { color: #1f1f1f; }
+:root[data-theme="light"] .avatar-trigger { background: var(--surface); color: #1f1f1f; border-color: #c4c7c5; box-shadow: none; }
+:root[data-theme="light"] .avatar-status { border-color: var(--surface); }
+:root[data-theme="light"] .profile-dropdown { background: var(--surface); border-color: var(--line); box-shadow: 0 4px 16px rgba(60, 64, 67, 0.16); border-radius: 16px; }
+:root[data-theme="light"] .profile-dropdown-heading { color: #444746; }
+:root[data-theme="light"] .profile-dropdown-item { color: #1f1f1f; }
+:root[data-theme="light"] .profile-dropdown-item svg { color: #444746; }
+:root[data-theme="light"] .profile-dropdown-item:hover { background: #e9eef6; color: #1f1f1f; }
+:root[data-theme="light"] .profile-dropdown-item:hover svg { color: #0b57d0; }
+:root[data-theme="light"] .profile-dropdown-divider { background: var(--line); }
+:root[data-theme="light"] .profile-dropdown-logout { color: #b3261e; }
+:root[data-theme="light"] .profile-dropdown-logout svg { color: #b3261e; }
+:root[data-theme="light"] .profile-dropdown-logout:hover { background: #fce8e6; color: #8c1d18; }
+:root[data-theme="light"] .mobile-menu-toggle,
+:root[data-theme="light"] .mobile-nav-close { background: var(--surface); border-color: var(--line-strong); color: #1f1f1f; }
+:root[data-theme="light"] .mobile-nav-scrim { background: rgba(31, 31, 31, 0.3); }
+:root[data-theme="light"] .mobile-nav-panel { background: var(--surface); border-right-color: var(--line); box-shadow: none; }
+:root[data-theme="light"] .mobile-nav-heading { border-bottom-color: var(--line); }
+:root[data-theme="light"] .mobile-nav-link { color: #444746; border-radius: 999px; }
+:root[data-theme="light"] .mobile-nav-link:hover { background: #e9eef6; color: #1f1f1f; }
+:root[data-theme="light"] .mobile-nav-link.on { background: #d3e3fd; color: #041e49; }
+:root[data-theme="light"] .mobile-nav-divider { background: var(--line); }
+
+/* Cards: white, large rounded corners, hairline border, almost no shadow */
+:root[data-theme="light"] .card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  color: var(--fg);
+  box-shadow: var(--shadow);
+}
+:root[data-theme="light"] .card-sky {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="light"] .card-coral {
+  background: var(--surface);
+  border-color: var(--line);
+}
+:root[data-theme="light"] .card-teal {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+/* Buttons and inputs: pill shapes, blue primary action */
+:root[data-theme="light"] .btn {
+  background: var(--surface);
+  color: #0b57d0;
+  border: 1px solid #747775;
+  border-radius: 999px;
+  box-shadow: none;
+}
+:root[data-theme="light"] .btn:hover:not(:disabled) { background: #f0f4f9; border-color: #747775; }
+:root[data-theme="light"] .btn-primary {
+  background: #0b57d0;
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: none;
+}
+:root[data-theme="light"] .btn-primary:hover:not(:disabled) {
+  background: #0842a0;
+  box-shadow: 0 1px 3px rgba(11, 87, 208, 0.4);
+}
+:root[data-theme="light"] .btn-danger { color: #b3261e; border-color: #e8b4b0; background: #fce8e6; }
+:root[data-theme="light"] .input,
+:root[data-theme="light"] .textarea,
+:root[data-theme="light"] .select {
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid #747775;
+  border-radius: 12px;
+}
+:root[data-theme="light"] .input:focus,
+:root[data-theme="light"] .textarea:focus,
+:root[data-theme="light"] .select:focus {
+  outline: none;
+  border-color: #0b57d0;
+  box-shadow: 0 0 0 1px #0b57d0;
+}
+:root[data-theme="light"] .error {
+  color: #8c1d18;
+  background: #fce8e6;
+  border-color: #e8b4b0;
+  border-radius: 12px;
+}
+:root[data-theme="light"] .notice {
+  color: #041e49;
+  background: #d3e3fd;
+  border-color: #a8c7fa;
+  border-radius: 12px;
+}
+
+/* Bars, rows, chips and small pieces */
+:root[data-theme="light"] .bar { background: var(--track); }
+:root[data-theme="light"] .bar > span { background: #0b57d0; }
+:root[data-theme="light"] .row { color: #1f1f1f; }
+:root[data-theme="light"] .check { border-color: #747775; background: var(--surface); }
+:root[data-theme="light"] .check.done { background: #0b57d0; border-color: #0b57d0; }
+:root[data-theme="light"] .chip { background: #e9eef6; color: #1f1f1f; border: none; border-radius: 999px; }
+:root[data-theme="light"] .chip.on { background: #d3e3fd; color: #041e49; border: none; }
+:root[data-theme="light"] .sq { background: #e3e8f0; }
+:root[data-theme="light"] .sq.on { background: #0b57d0; }
+:root[data-theme="light"] .dot { background: var(--surface); border-color: #747775; }
+:root[data-theme="light"] .dot.good { background: #0b57d0; border-color: #0b57d0; }
+:root[data-theme="light"] .dot.weak { background: #b3261e; border-color: #b3261e; }
+:root[data-theme="light"] .job { background: var(--surface-2); border-color: var(--line); border-radius: 16px; }
+:root[data-theme="light"] .split > aside { background: var(--surface-2); border-left-color: var(--line); }
+:root[data-theme="light"] .interview-sidebar { background: var(--surface); border-color: var(--line); box-shadow: var(--shadow); border-radius: 24px; }
+
+/* Chat drawer */
+:root[data-theme="light"] .chat-panel { background: var(--surface); border-color: var(--line); box-shadow: 0 4px 16px rgba(60, 64, 67, 0.16); border-radius: 24px; }
+:root[data-theme="light"] .bubble.assistant { background: #f0f4f9; color: #1f1f1f; border: none; }
+:root[data-theme="light"] .bubble.user { background: #d3e3fd; color: #041e49; }
+
+/* Settings pages */
+:root[data-theme="light"] .account-settings-page h2,
+:root[data-theme="light"] .settings-preferences-card h2 { color: #1f1f1f; }
+:root[data-theme="light"] .settings-card,
+:root[data-theme="light"] .settings-intro,
+:root[data-theme="light"] .settings-security-card,
+:root[data-theme="light"] .settings-delete-card,
+:root[data-theme="light"] .settings-preferences-card,
+:root[data-theme="light"] .settings-preference-section {
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+/* Inline styles written in pages set tinted backgrounds. Keep them readable on white. */
+:root[data-theme="light"] [style*="rgba(255, 255, 255, 0.0"],
+:root[data-theme="light"] [style*="rgba(255, 255, 255, 0.1"] {
+  background-color: #f0f4f9 !important;
+}
+:root[data-theme="light"] [style*="#fecaca"] { color: #b3261e !important; }
+:root[data-theme="light"] [style*="#fee2e2"] { color: #8c1d18 !important; }
+:root[data-theme="light"] [style*="#a5f3fc"] { color: #0b57d0 !important; }
+:root[data-theme="light"] [style*="#5eead4"] { color: #0b57d0 !important; }
+:root[data-theme="light"] [style*="#fbbf24"] { color: var(--amber) !important; }
+
+/* Dashboard panels that used dark glass backgrounds and white text: make them white with dark text */
+:root[data-theme="light"] .dash-hero,
+:root[data-theme="light"] .hero-context-panel,
+:root[data-theme="light"] .hero-mini-stats > div,
+:root[data-theme="light"] .hero-week,
+:root[data-theme="light"] .hero-recent-row,
+:root[data-theme="light"] .daily-mission,
+:root[data-theme="light"] .learning-snapshot,
+:root[data-theme="light"] .learning-snapshot-grid > div,
+:root[data-theme="light"] .streak-stats,
+:root[data-theme="light"] .insight-chip,
+:root[data-theme="light"] .insight-note,
+:root[data-theme="light"] .review-question,
+:root[data-theme="light"] .topic-breakdown-item,
+:root[data-theme="light"] .dashboard-detail {
+  background-color: #ffffff;
+  border-color: var(--line);
+  color: var(--fg);
+  box-shadow: none;
+}
+:root[data-theme="light"] .hero-title,
+:root[data-theme="light"] .hero-focus-title,
+:root[data-theme="light"] .hero-mini-stats strong,
+:root[data-theme="light"] .hero-recent-row span,
+:root[data-theme="light"] .hero-recent-row small,
+:root[data-theme="light"] .streak-stats strong,
+:root[data-theme="light"] .learning-snapshot-grid strong,
+:root[data-theme="light"] .big-num,
+:root[data-theme="light"] .readiness-dimension span,
+:root[data-theme="light"] .dashboard-detail span {
+  color: #1f1f1f !important;
+}
+:root[data-theme="light"] .dash-motivation,
+:root[data-theme="light"] .dash-empty,
+:root[data-theme="light"] .hero-mini-stats small,
+:root[data-theme="light"] .hero-week-day span,
+:root[data-theme="light"] .streak-stats small,
+:root[data-theme="light"] .learning-snapshot-grid small,
+:root[data-theme="light"] .hero-context-panel .muted,
+:root[data-theme="light"] .dash-hero .muted {
+  color: #444746 !important;
+}
+:root[data-theme="light"] .hero-context-panel .label,
+:root[data-theme="light"] .dash-hero .label {
+  color: #444746 !important;
+}
+:root[data-theme="light"] .ring-wrap .ring-label { color: #1f1f1f; }
+
+/* Darker words across the light theme: grey helper text, small print and card body text */
+:root[data-theme="light"] .muted,
+:root[data-theme="light"] .faint,
+:root[data-theme="light"] small,
+:root[data-theme="light"] [style*="var(--faint)"],
+:root[data-theme="light"] [style*="var(--muted)"] {
+  color: #2b2f36 !important;
+}
+:root[data-theme="light"] .card p,
+:root[data-theme="light"] .card li,
+:root[data-theme="light"] .card strong,
+:root[data-theme="light"] .card td,
+:root[data-theme="light"] .card th,
+:root[data-theme="light"] .card .h,
+:root[data-theme="light"] .card .big-num,
+:root[data-theme="light"] .topbar .pill-nav button:not(.on),
+:root[data-theme="light"] .page-title {
+  color: #111418 !important;
+}
+:root[data-theme="light"] .btn-primary,
+:root[data-theme="light"] .btn-primary *,
+:root[data-theme="light"] .pill-nav button.on,
+:root[data-theme="light"] .premium-button,
+:root[data-theme="light"] .chip.on,
+:root[data-theme="light"] .bubble.user {
+  color: #ffffff !important;
+}
+:root[data-theme="light"] .chip.on,
+:root[data-theme="light"] .bubble.user {
+  color: #041e49 !important;
+}
+
+/* Coloured dark text across the light theme: dark navy for reading text, dark blue for headings,
+   dark teal-blue for helper text. Replaces the plain black used above. */
+:root[data-theme="light"] body,
+:root[data-theme="light"] .card,
+:root[data-theme="light"] .card p,
+:root[data-theme="light"] .card li,
+:root[data-theme="light"] .card strong,
+:root[data-theme="light"] .card td,
+:root[data-theme="light"] .card th {
+  color: #13315c !important;
+}
+:root[data-theme="light"] .h,
+:root[data-theme="light"] .card .h,
+:root[data-theme="light"] .page-title,
+:root[data-theme="light"] .hero-title,
+:root[data-theme="light"] .big-num,
+:root[data-theme="light"] .topbar .pill-nav button:not(.on) {
+  color: #0b2a5b !important;
+}
+:root[data-theme="light"] .muted,
+:root[data-theme="light"] .faint,
+:root[data-theme="light"] small {
+  color: #1d4e6b !important;
+}
+:root[data-theme="light"] .label {
+  color: #2a4d7a;
+}
+:root[data-theme="light"] .btn:not(.btn-primary):not(.btn-danger) {
+  color: #0b4aa8 !important;
+}
+
+/* Navbar, more formal: white bar with a hairline, and tabs that use an underline instead of pills */
+:root[data-theme="light"] .topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #dfe3ea;
+  box-shadow: none;
+}
+:root[data-theme="light"] .pill-nav button {
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+  color: #1d4e6b !important;
+  font-weight: 500;
+  box-shadow: none;
+}
+:root[data-theme="light"] .pill-nav button:hover {
+  background: transparent;
+  border-bottom-color: #a8c7fa;
+  color: #0b2a5b !important;
+}
+:root[data-theme="light"] .pill-nav button.on {
+  background: transparent;
+  border-bottom-color: #0b57d0;
+  color: #0b57d0 !important;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+/* Colour variables the pages use inline that the light theme did not define (they showed as faint or missing) */
+:root[data-theme="light"] {
+  --fg-soft: #13315c;
+  --bad: #b3261e;
+  --bad-strong: #b3261e;
+  --good: #0b7a4b;
+  --msg-user-bg: #d3e3fd;
+  --sky: #0b57d0;
+  --teal: #0b6e66;
+  --coral: #b3261e;
+}
+
+/* Sub-headings: dark blue and bold, so they read clearly on white */
+:root[data-theme="light"] h2,
+:root[data-theme="light"] h3,
+:root[data-theme="light"] h4,
+:root[data-theme="light"] .h,
+:root[data-theme="light"] .sub-heading,
+:root[data-theme="light"] .settings-eyebrow {
+  color: #0b2a5b !important;
+  font-weight: 600;
+}
+/* Labels outside cards are dark blue too; labels inside coloured cards keep their card colour */
+:root[data-theme="light"] :not(.card) > .label,
+:root[data-theme="light"] .topbar .label {
+  color: #0b4aa8 !important;
+}
+
+/* Settings: the grey preference boxes and faded titles become white with dark blue text */
+:root[data-theme="light"] .settings-preferences-card,
+:root[data-theme="light"] .settings-preferences-card [style*="background"],
+:root[data-theme="light"] .settings-preferences-card [class*="item"],
+:root[data-theme="light"] .settings-preferences-card [class*="row"],
+:root[data-theme="light"] .settings-preferences-card [class*="field"],
+:root[data-theme="light"] .settings-preferences-card [class*="toggle"],
+:root[data-theme="light"] .settings-preferences-card [class*="option"] {
+  background-color: #ffffff !important;
+  border-color: #dfe3ea !important;
+}
+:root[data-theme="light"] .settings-preferences-card label,
+:root[data-theme="light"] .settings-preferences-card span,
+:root[data-theme="light"] .settings-preferences-card p,
+:root[data-theme="light"] .settings-preferences-card small,
+:root[data-theme="light"] .settings-preferences-card legend,
+:root[data-theme="light"] .settings-preferences-card h2,
+:root[data-theme="light"] .settings-preferences-card h3,
+:root[data-theme="light"] .settings-preferences-card h4 {
+  color: #13315c !important;
+  opacity: 1 !important;
+}
+:root[data-theme="light"] .settings-preferences-card h2,
+:root[data-theme="light"] .settings-preferences-card h3,
+:root[data-theme="light"] .settings-preferences-card h4 {
+  color: #0b2a5b !important;
+  font-weight: 600;
+}
+:root[data-theme="light"] .settings-preferences-card [class*="saved"],
+:root[data-theme="light"] .settings-preferences-card [class*="badge"] {
+  color: #0b4aa8 !important;
+  background: #e8f0fe !important;
+  border-color: #a8c7fa !important;
+  opacity: 1 !important;
+}
+:root[data-theme="light"] .settings-preferences-card input[type="checkbox"] {
+  accent-color: #0b57d0;
+}
