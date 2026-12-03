@@ -74,7 +74,7 @@ async function send(path: string, init: RequestInit): Promise<Response> {
     if (error instanceof Error && error.name === "AbortError") {
       throw new ApiError(408, "Scoring timed out. Please try again.");
     }
-    throw new ApiError(0, "Cannot reach the server. Is the backend running on port 8000?");
+    throw new ApiError(0, "Cannot reach the server. Check your connection, or try again in a minute if the backend was asleep.");
   }
 }
 
