@@ -1,3 +1,4 @@
+
 import { useEffect, useMemo, useState } from "react";
 import type { CSSProperties } from "react";
 import { errorMessage, get, post } from "../api";
@@ -100,7 +101,17 @@ export default function Questions({
   const [error, setError] = useState("");
   const [refreshKey, setRefreshKey] = useState(0);
   const summary = usePracticeSummary(refreshKey);
-  const sectionSolved = (id: string) => summary?.[config.ringKey]?.by_section?.[id];
+
+  // Safely access section progress only when the selected bucket has by_section.
+  const sectionSolved = (id: string) => {
+    const bucket = summary?.[config.ringKey];
+
+    if (bucket && "by_section" in bucket) {
+      return bucket.by_section[id];
+    }
+
+    return undefined;
+  };
 
   // Restore every attempt this user has made, so solved and wrong questions survive a reload.
   useEffect(() => {
@@ -224,7 +235,8 @@ export default function Questions({
           >
             <div className="label">{s.label}</div>
             <div className="h" style={{ fontSize: 22, marginTop: 6 }}>
-              {section === s.id && data ? data.count : s.count} questions{sectionSolved(s.id) && ` · ${sectionSolved(s.id)?.solved} solved`}
+              {section === s.id && data ? data.count : s.count} questions
+              {sectionSolved(s.id) && ` · ${sectionSolved(s.id)?.solved} solved`}
             </div>
             <div className="muted" style={{ fontSize: 13, marginTop: 4 }}>{s.hint}</div>
           </button>

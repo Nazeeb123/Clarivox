@@ -1,5 +1,7 @@
 // Every request to the backend goes through here.
-export const API_URL = "http://localhost:8000";
+export const API_URL = (
+  import.meta.env.VITE_API_URL || "http://localhost:8000"
+).replace(/\/$/, "");
 export const AUTH_EXPIRED = "clarivox:auth-expired";
 const TOKEN_KEY = "ic_token";
 
