@@ -21,16 +21,15 @@ TOKENINFO_URL = "https://oauth2.googleapis.com/tokeninfo"
 
 
 class GoogleIn(BaseModel):
-    credential: str
+    # The frontend sends access_token (our styled button). credential is the older ID-token flow, still accepted.
+    access_token: str | None = None
+    credential: str | None = None
 
 
-@router.post("/google", response_model=schemas.TokenOut)
-def google_login(body: GoogleIn, db: DBSession = Depends(get_db)):
-    if not GOOGLE_CLIENT_ID:
-        raise HTTPException(status_code=503, detail="Google login is not configured on the server")
-
+def _check_google_token(params: dict) -> dict:
+    """Asks Google who the token belongs to, and checks it was issued to our app for a verified email."""
     try:
-        res = httpx.get(TOKENINFO_URL, params={"id_token": body.credential}, timeout=10)
+        res = httpx.get(TOKENINFO_URL, params=params, timeout=10)
     except httpx.HTTPError:
         raise HTTPException(status_code=503, detail="Could not reach Google. Try again.")
 
@@ -45,8 +44,26 @@ def google_login(body: GoogleIn, db: DBSession = Depends(get_db)):
         "| email_verified:", info.get("email_verified"),
         flush=True,
     )
-    if info.get("aud") != GOOGLE_CLIENT_ID or info.get("email_verified") not in ("true", True):
+    if (
+        info.get("aud") != GOOGLE_CLIENT_ID
+        or not info.get("email")
+        or info.get("email_verified") not in ("true", True)
+    ):
         raise HTTPException(status_code=401, detail="Google sign-in failed")
+    return info
+
+
+@router.post("/google", response_model=schemas.TokenOut)
+def google_login(body: GoogleIn, db: DBSession = Depends(get_db)):
+    if not GOOGLE_CLIENT_ID:
+        raise HTTPException(status_code=503, detail="Google login is not configured on the server")
+
+    if body.access_token:
+        info = _check_google_token({"access_token": body.access_token})
+    elif body.credential:
+        info = _check_google_token({"id_token": body.credential})
+    else:
+        raise HTTPException(status_code=400, detail="Google sign-in is missing its token")
 
     email = info["email"]
     user = db.scalar(select(User).where(User.email == email))

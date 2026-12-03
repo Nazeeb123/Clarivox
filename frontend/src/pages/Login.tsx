@@ -141,14 +141,30 @@ export default function Login({ onLoggedIn }: { onLoggedIn: () => void }) {
   const [notice, setNotice] = useState("");
   const [busy, setBusy] = useState(false);
   const [catOk, setCatOk] = useState(true);
-  const googleSlot = useRef<HTMLDivElement>(null);
+  const tokenClient = useRef<any>(null);
 
-  async function handleGoogle(response: { credential: string }) {
+  // Opens Google's account picker. Our own button is used, so the Google frame never shows.
+  function signInWithGoogle() {
+    setError("");
+    if (!tokenClient.current) {
+      setError("Google sign-in is still loading. Try again in a moment.");
+      return;
+    }
+    tokenClient.current.requestAccessToken({ prompt: "select_account" });
+  }
+
+  async function handleGoogleToken(response: { access_token?: string; error?: string }) {
+    if (!response.access_token) {
+      if (response.error && response.error !== "access_denied") {
+        setError("Google sign-in failed. Please try again.");
+      }
+      return;
+    }
     setBusy(true);
     setError("");
     try {
       const res = await post<{ access_token: string }>("/api/auth/google", {
-        credential: response.credential,
+        access_token: response.access_token,
       });
       setToken(res.access_token);
       onLoggedIn();
@@ -159,35 +175,20 @@ export default function Login({ onLoggedIn }: { onLoggedIn: () => void }) {
     }
   }
 
-  // Load Google's sign-in script once, then draw the official button.
-  // Runs again when the mode changes, because the button is removed from the page on Forgot/Reset.
+  // Loads Google's script once, then prepares the token client that our button uses.
   useEffect(() => {
     if (!GOOGLE_CLIENT_ID) return;
 
     const init = () => {
-      const slot = googleSlot.current;
-      if (!window.google || !slot) return;
-      // Fill the container so the button doesn't sit inside a larger white box.
-      slot.innerHTML = "";
-      window.google.accounts.id.initialize({
+      if (!window.google?.accounts?.oauth2) return;
+      tokenClient.current = window.google.accounts.oauth2.initTokenClient({
         client_id: GOOGLE_CLIENT_ID,
-        callback: handleGoogle,
-        auto_select: false,
-        cancel_on_tap_outside: true,
+        scope: "openid email profile",
+        callback: handleGoogleToken,
       });
-      window.google.accounts.id.renderButton(slot, {
-        type: "standard",
-        theme: "filled_black",
-        size: "large",
-        shape: "pill",
-        text: "continue_with",
-        logo_alignment: "left",
-        width: slot.offsetWidth || 380,
-      });
-      // Deliberately no google.accounts.id.prompt(): that call shows the floating "Sign in as" card.
     };
 
-    if (window.google) {
+    if (window.google?.accounts?.oauth2) {
       init();
       return;
     }
@@ -202,7 +203,7 @@ export default function Login({ onLoggedIn }: { onLoggedIn: () => void }) {
     script.async = true;
     script.onload = init;
     document.head.appendChild(script);
-  }, [mode]);
+  }, []);
 
   function switchMode(next: Mode) {
     setMode(next);
@@ -383,11 +384,16 @@ export default function Login({ onLoggedIn }: { onLoggedIn: () => void }) {
           <>
             <div style={{ marginTop: 16 }}>
               {GOOGLE_CLIENT_ID ? (
-                <div
-                  ref={googleSlot}
-                  className="google-slot"
-                  style={{ width: "100%", minHeight: 44, background: "transparent", display: "flex", justifyContent: "center" }}
-                />
+                <button
+                  type="button"
+                  className="btn btn-block"
+                  onClick={signInWithGoogle}
+                  disabled={busy}
+                  style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 12, height: 44 }}
+                >
+                  <GoogleIcon />
+                  Continue with Google
+                </button>
               ) : (
                 <button
                   className="google-fallback"
