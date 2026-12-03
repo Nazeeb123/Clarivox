@@ -24,11 +24,7 @@ from app.onboarding import router as onboarding_router
 from app.partners import router as partners_router
 from app.resume_builder import router as resume_builder_router
 
-
-app = FastAPI(
-    title="Clarivox API",
-    version="0.1.0"
-)
+app = FastAPI(title="Clarivox API", version="0.1.0")
 
 
 # --------------------------------------------------
@@ -42,10 +38,12 @@ cors_origins = [
 ]
 
 # Local development URLs
-cors_origins.extend([
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-])
+cors_origins.extend(
+    [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+    ]
+)
 
 app.add_middleware(
     CORSMiddleware,
@@ -82,9 +80,12 @@ app.include_router(onboarding_router)
 # --------------------------------------------------
 # DATABASE SCHEMA
 # --------------------------------------------------
-
 MISSING_COLUMNS = [
     "ALTER TABLE plan_tasks ADD COLUMN IF NOT EXISTS parent_task_id INTEGER NULL",
+    "ALTER TABLE plan_tasks ADD COLUMN IF NOT EXISTS period_type VARCHAR(10) NOT NULL DEFAULT 'daily'",
+    "ALTER TABLE plan_tasks ADD COLUMN IF NOT EXISTS period_start DATE NULL",
+    "ALTER TABLE plan_tasks ADD COLUMN IF NOT EXISTS archived BOOLEAN NOT NULL DEFAULT FALSE",
+    "ALTER TABLE plan_tasks ADD COLUMN IF NOT EXISTS completed_at TIMESTAMPTZ NULL",
 ]
 
 
@@ -108,6 +109,7 @@ ensure_schema()
 # HEALTH CHECK
 # --------------------------------------------------
 
+
 @app.get("/health")
 def health() -> dict[str, str]:
     """Check whether the API and database are reachable."""
@@ -117,12 +119,6 @@ def health() -> dict[str, str]:
             connection.execute(text("SELECT 1"))
 
     except Exception:
-        return {
-            "status": "degraded",
-            "database": "unavailable"
-        }
+        return {"status": "degraded", "database": "unavailable"}
 
-    return {
-        "status": "ok",
-        "database": "ok"
-    }
+    return {"status": "ok", "database": "ok"}
