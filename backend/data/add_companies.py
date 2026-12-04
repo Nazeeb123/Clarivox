@@ -1,10 +1,4 @@
-"""Adds company tags to curated_problems.json from the LeetCode company PDFs.
 
-1. Download the repo https://github.com/MysteryVaibhav/leetcode_company_wise_questions
-   (green Code button > Download ZIP) and unzip it.
-2. From the backend folder run (replace the folder path):
-       .venv\\Scripts\\python.exe data\\add_companies.py "C:\\Users\\you\\Downloads\\leetcode_company_wise_questions-master"
-"""
 import json
 import re
 import sys
