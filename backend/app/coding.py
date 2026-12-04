@@ -399,7 +399,24 @@ except Exception as __clarivox_error:
 
 
 def _onlinecompiler_request(payload: dict) -> dict:
-    api_key = os.getenv("IC_ONLINECOMPILER_API_KEY", "").strip()
+    # -----------------------------------------------------
+    # TEMPORARY RENDER ENVIRONMENT DIAGNOSTIC
+    # This logs whether the key exists, never the key itself.
+    # -----------------------------------------------------
+
+    raw_key = os.environ.get("IC_ONLINECOMPILER_API_KEY")
+
+    print(
+        "CLARIVOX ONLINECOMPILER CONFIG:",
+        {
+            "key_exists": raw_key is not None,
+            "key_not_empty": bool(raw_key and raw_key.strip()),
+            "key_length": len(raw_key.strip()) if raw_key else 0,
+        },
+        flush=True,
+    )
+
+    api_key = (raw_key or "").strip()
 
     if not api_key:
         raise RuntimeError(
@@ -432,7 +449,12 @@ def _onlinecompiler_request(payload: dict) -> dict:
         try:
             body = exc.read().decode("utf-8")
             details = json.loads(body)
-            message = details.get("error", body)
+
+            if isinstance(details, dict):
+                message = details.get("error", body)
+            else:
+                message = body
+
         except Exception:
             message = str(exc)
 
@@ -442,7 +464,7 @@ def _onlinecompiler_request(payload: dict) -> dict:
                 "Please try again shortly."
             )
 
-        if exc.code == 401 or exc.code == 403:
+        if exc.code in (401, 403):
             raise RuntimeError(
                 "OnlineCompiler rejected the API key. "
                 "Check IC_ONLINECOMPILER_API_KEY in Render."
