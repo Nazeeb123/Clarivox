@@ -1,3 +1,4 @@
+
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -41,29 +42,30 @@ def list_problems(user: User = Depends(get_current_user)):
 
 @router.post("/generate")
 def generate_problem(body: GenerateIn, user: User = Depends(get_current_user)):
-    _require_code_execution()
     try:
-        problem = problem_gen.generate_problem(body.topic, body.difficulty, set(coding.load_problems()))
-    except sandbox.CodeExecutionUnavailable as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
+        problem = problem_gen.generate_problem(
+            body.topic,
+            body.difficulty,
+            set(coding.load_problems())
+        )
     except problem_gen.GenerationError as exc:
         raise HTTPException(status_code=502, detail=str(exc))
+
     problem_gen.save_generated(problem)
     return coding.summary(problem)
 
 
 @router.post("/{problem_id}/solve")
 def solve(problem_id: str, user: User = Depends(get_current_user)):
-    """Generate a checked solution only for the requested, currently selected problem."""
-    _require_code_execution()
+    """Generate an AI solution for the selected problem."""
     problem = _find(problem_id)
+
     saved = problem_gen.stored_solution(problem_id)
     if saved:
         return {"solution": saved}
+
     try:
         return problem_gen.solve_problem(problem)
-    except sandbox.CodeExecutionUnavailable as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
     except problem_gen.GenerationError as exc:
         raise HTTPException(status_code=502, detail=str(exc))
 
@@ -76,6 +78,7 @@ def get_problem(problem_id: str, user: User = Depends(get_current_user)):
 @router.post("/{problem_id}/run")
 def run_problem(problem_id: str, body: RunIn, user: User = Depends(get_current_user)):
     _require_code_execution()
+
     try:
         return coding.run_code(_find(problem_id), body.code, body.language)
     except sandbox.CodeExecutionUnavailable as exc:
