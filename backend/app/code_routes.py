@@ -1,10 +1,9 @@
-
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
-from app import coding, problem_gen, sandbox
+from app import coding, problem_gen
 from app.models import User
 from app.security import get_current_user
 
@@ -19,13 +18,6 @@ class RunIn(BaseModel):
 class GenerateIn(BaseModel):
     topic: str = Field(default="Arrays & Hashing", min_length=1, max_length=60)
     difficulty: str = Field(default="Medium", pattern="^(Easy|Medium|Hard)$")
-
-
-def _require_code_execution() -> None:
-    try:
-        sandbox.require_code_execution_enabled()
-    except sandbox.CodeExecutionUnavailable as exc:
-        raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
 def _find(problem_id: str) -> dict:
@@ -103,17 +95,8 @@ def run_problem(
     body: RunIn,
     user: User = Depends(get_current_user)
 ):
-    _require_code_execution()
-
-    try:
-        return coding.run_code(
-            _find(problem_id),
-            body.code,
-            body.language
-        )
-
-    except sandbox.CodeExecutionUnavailable as exc:
-        raise HTTPException(
-            status_code=503,
-            detail=str(exc)
-        ) from exc
+    return coding.run_code(
+        _find(problem_id),
+        body.code,
+        body.language
+    )
