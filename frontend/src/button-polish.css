@@ -10,6 +10,8 @@
   padding: 8px 16px;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.2;
   transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.05s ease;
 }
 
