@@ -20,6 +20,7 @@ type Props = {
   mode: "tour" | "greeting";
   onClose: () => void;
   onNavigate: (page: PageId) => void;
+  name?: string;
 };
 
 const steps: {
@@ -98,6 +99,7 @@ export default function WelcomeExperience({
   mode,
   onClose,
   onNavigate,
+  name = "",
 }: Props) {
   const [index, setIndex] = useState(0);
 
@@ -122,10 +124,10 @@ export default function WelcomeExperience({
 
           <div className="welcome-logo"><Sparkles size={25} /></div>
           <span className="welcome-eyebrow">YOUR CLARIVOX WORKSPACE</span>
-          <h1>{greeting}!</h1>
+          <h1>{greeting}{name ? `, ${name}` : ""}!</h1>
           <p>
-            Welcome back to Clarivox. Every practice session is another step
-            towards becoming interview-ready.
+            You're back. Let's complete today's tasks. A few focused minutes
+            keep your streak and your plan moving.
           </p>
 
           <button className="welcome-primary" onClick={onClose}>

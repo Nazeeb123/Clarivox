@@ -1,0 +1,45 @@
+/* Dashboard-style progress bars: slim, rounded, with a glowing fill.
+   Loaded after the other stylesheets. Colours adapt to the page theme. */
+
+.bar {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  overflow: hidden;
+}
+
+.bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2dd4bf, #38bdf8);
+  box-shadow: 0 0 10px rgba(45, 212, 191, 0.5);
+  transition: width 0.4s ease;
+}
+
+.bar > span.coral {
+  background: linear-gradient(90deg, #f87171, #fb923c);
+  box-shadow: 0 0 10px rgba(248, 113, 113, 0.5);
+}
+
+.bar-row {
+  align-items: center;
+  gap: 12px;
+}
+
+.bar-row > span:first-child {
+  min-width: 90px;
+  font-size: 13px;
+}
+
+.bar-row > strong {
+  min-width: 40px;
+  text-align: right;
+  font-size: 13px;
+}
+
+.big-num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
