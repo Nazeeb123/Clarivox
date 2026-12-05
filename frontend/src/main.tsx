@@ -4,6 +4,7 @@ import "./styles.css";
 import "./theme-light.css";
 import "./theme-accents.css";
 import "./button-polish.css";
+import "./progress-visuals.css";
 import { applyTheme, getTheme } from "./theme";
 
 // Apply the saved background before the first render, so the page never flashes the wrong theme.

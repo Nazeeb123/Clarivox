@@ -122,8 +122,12 @@ class WorkspaceIn(BaseModel):
 
 
 def _name(db: DBSession, u: User) -> str:
+    # Full name from the profile; otherwise the part of the email before "@".
     name = db.scalar(select(UserProfile.full_name).where(UserProfile.user_id == u.id))
-    return name.strip() if name and name.strip() else f"Learner {u.id}"
+    if name and name.strip():
+        return name.strip()
+    local = (u.email or "").split("@")[0].strip()
+    return local[:40] or "Member"
 
 
 def _solved_count(db: DBSession, user_id: int) -> tuple[int, datetime | None]:

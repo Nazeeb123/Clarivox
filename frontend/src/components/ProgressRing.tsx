@@ -8,92 +8,117 @@ export type RingBucket = {
   wrong: number;
   total: number;
   by_difficulty?: Record<string, Diff>;
-  by_section?: Record<string, {
-    label: string;
-    solved: number;
-    total: number;
-    attempted?: number;
-    accuracy?: number | null;
-    weak?: boolean;
-  }>;
+  by_section?: Record<string, { label: string; solved: number; total: number }>;
 };
 
 const DIFFS = [
-  { key: "Easy", label: "Easy", color: "var(--good-ring)" },
-  { key: "Medium", label: "Med.", color: "var(--warn-ring)" },
-  { key: "Hard", label: "Hard", color: "var(--bad-strong)" },
+  { key: "Easy", label: "Easy", color: "#2dd4bf" },
+  { key: "Medium", label: "Medium", color: "#fbbf24" },
+  { key: "Hard", label: "Hard", color: "#f87171" },
 ] as const;
 
-const SIZE = 170;
-const STROKE = 10;
+const PALETTE = ["#2dd4bf", "#38bdf8", "#a78bfa", "#fbbf24", "#f87171"];
+
+const SIZE = 180;
+const STROKE = 14;
+const GAP = 5; // px of empty space between arcs, so they read as separate segments
 const RADIUS = (SIZE - STROKE) / 2;
 const CIRC = 2 * Math.PI * RADIUS;
 
+type Segment = { label: string; color: string; value: number; of: number };
+
 /**
- * LeetCode-style progress ring: solved out of total, how many are being attempted,
- * and solved / total for each difficulty when the bank has difficulty levels.
+ * Progress ring in the style of the security dashboard: thick glowing arcs on a dark track,
+ * with a legend below each value shown as a thin bar.
  */
 export default function ProgressRing({
   bucket,
   title,
-  footer,
   className,
+  footer,
 }: {
   bucket: RingBucket;
   title: string;
-  footer?: ReactNode;
   className?: string;
+  footer?: ReactNode;
 }) {
   const total = Math.max(bucket.total, 1);
   const diffs = bucket.by_difficulty ?? {};
   const hasDifficulty = DIFFS.some((d) => (diffs[d.key]?.total ?? 0) > 0);
 
-  // Each difficulty's solved slice, drawn one after another around the ring.
-  let offset = 0;
-  // Without difficulty levels (OA, fundamentals) draw one arc for everything solved.
-  const slices = !hasDifficulty
-    ? [{ color: "var(--good)", length: (bucket.correct / total) * CIRC, offset: 0 }]
-    : DIFFS.map((d) => {
-    const solved = diffs[d.key]?.solved ?? 0;
-    const length = (solved / total) * CIRC;
-    const slice = { color: d.color, length, offset };
-    offset += length;
-    return slice;
-  });
+  const segments: Segment[] = bucket.by_section
+    ? Object.values(bucket.by_section).map((s, i) => ({
+      label: s.label,
+      color: PALETTE[i % PALETTE.length],
+      value: s.solved,
+      of: s.total,
+    }))
+    : hasDifficulty
+      ? DIFFS.map((d) => ({
+        label: d.label,
+        color: d.color,
+        value: diffs[d.key]?.solved ?? 0,
+        of: diffs[d.key]?.total ?? 0,
+      }))
+      : [
+        { label: "Solved", color: "#2dd4bf", value: bucket.correct, of: bucket.total },
+        { label: "Wrong", color: "#f87171", value: bucket.wrong, of: bucket.total },
+      ];
+
+  // Lay the arcs end to end around the ring, leaving a small gap after each one.
+  let cursor = 0;
+  const arcs = segments
+    .map((s) => {
+      const share = (s.value / total) * CIRC;
+      const arc = { ...s, length: Math.max(0, share - (s.value > 0 ? GAP : 0)), offset: cursor };
+      cursor += share;
+      return arc;
+    })
+    .filter((arc) => arc.length > 0);
 
   const remaining = Math.max(bucket.total - bucket.attempted, 0);
 
   return (
-    <section className={`card ${className ?? ""}`} style={{ gap: 12 }}>
+    <section className={`card ${className ?? ""}`} style={{ gap: 16 }}>
       <div className="label">{title}</div>
-      <div className="row wrap" style={{ gap: 24, alignItems: "center", justifyContent: "space-between" }}>
-        <div style={{ position: "relative", width: SIZE, height: SIZE, flexShrink: 0 }}>
-          <svg width={SIZE} height={SIZE} style={{ transform: "rotate(-90deg)" }}>
+
+      <div className="row wrap" style={{ gap: 28, alignItems: "center", justifyContent: "space-between" }}>
+        <div
+          style={{
+            position: "relative",
+            width: SIZE,
+            height: SIZE,
+            flexShrink: 0,
+            borderRadius: "50%",
+            background: "radial-gradient(circle, rgba(45,212,191,0.14) 0%, transparent 65%)",
+          }}
+        >
+          <svg width={SIZE} height={SIZE} style={{ transform: "rotate(-90deg)", overflow: "visible" }}>
             <circle
               cx={SIZE / 2}
               cy={SIZE / 2}
               r={RADIUS}
               fill="none"
-              stroke="var(--track)"
+              stroke="rgba(255,255,255,0.07)"
               strokeWidth={STROKE}
             />
-            {slices.map((s, i) =>
-              s.length > 0 ? (
-                <circle
-                  key={i}
-                  cx={SIZE / 2}
-                  cy={SIZE / 2}
-                  r={RADIUS}
-                  fill="none"
-                  stroke={s.color}
-                  strokeWidth={STROKE}
-                  strokeLinecap="round"
-                  strokeDasharray={`${s.length} ${CIRC}`}
-                  strokeDashoffset={-s.offset}
-                />
-              ) : null,
-            )}
+            {arcs.map((arc) => (
+              <circle
+                key={arc.label}
+                cx={SIZE / 2}
+                cy={SIZE / 2}
+                r={RADIUS}
+                fill="none"
+                stroke={arc.color}
+                strokeWidth={STROKE}
+                strokeLinecap="round"
+                strokeDasharray={`${arc.length} ${CIRC}`}
+                strokeDashoffset={-arc.offset}
+                style={{ filter: `drop-shadow(0 0 6px ${arc.color})` }}
+              />
+            ))}
           </svg>
+
           <div
             style={{
               position: "absolute",
@@ -102,85 +127,68 @@ export default function ProgressRing({
               flexDirection: "column",
               alignItems: "center",
               justifyContent: "center",
-              gap: 2,
             }}
           >
-            <div>
-              <span className="h" style={{ fontSize: 38 }}>{bucket.correct}</span>
-              <span className="muted" style={{ fontSize: 16 }}>/{bucket.total}</span>
+            <div className="h" style={{ fontSize: 34, lineHeight: 1 }}>
+              {bucket.correct}
+              <span className="muted" style={{ fontSize: 15 }}>/{bucket.total}</span>
             </div>
-            <div style={{ color: "var(--good)", fontSize: 14 }}>✓ Solved</div>
-            <div className="muted" style={{ fontSize: 13 }}>{bucket.wrong} to revisit</div>
+            <div style={{ color: "#5eead4", fontSize: 12, marginTop: 6, letterSpacing: 0.4 }}>Solved</div>
+            <div className="muted" style={{ fontSize: 11, marginTop: 2 }}>
+              {bucket.wrong} to revisit · {remaining} not tried
+            </div>
           </div>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, flex: 1, minWidth: 140 }}>
-          {bucket.by_section ? (
-            Object.values(bucket.by_section).map((s) => (
-              <div
-                key={s.label}
-                className="row row-between"
-                style={{ background: "var(--surface-2)", borderRadius: 10, padding: "10px 14px" }}
-              >
-                <span>
-                  {s.label}
-                  {s.attempted !== undefined && (
-                    <small className="muted" style={{ display: "block", fontSize: 10 }}>
-                      {s.accuracy === null || s.accuracy === undefined
-                        ? "Not attempted"
-                        : `${s.accuracy}% accuracy · ${s.attempted} attempted`}
-                    </small>
-                  )}
-                </span>
-                <span style={{ display: "flex", alignItems: "center", gap: 7 }}>
-                  {s.weak && <small style={{ color: "var(--bad)", fontSize: 9 }}>Focus</small>}
-                  {s.solved}/{s.total}
-                </span>
+        <div style={{ display: "flex", flexDirection: "column", gap: 14, flex: 1, minWidth: 160 }}>
+          {segments.map((s) => {
+            const pct = s.of ? Math.min(100, Math.round((s.value / s.of) * 100)) : 0;
+            return (
+              <div key={s.label}>
+                <div className="row row-between" style={{ fontSize: 13, alignItems: "center" }}>
+                  <span className="row" style={{ gap: 8, alignItems: "center" }}>
+                    <i
+                      style={{
+                        width: 8,
+                        height: 8,
+                        borderRadius: 99,
+                        background: s.color,
+                        boxShadow: `0 0 8px ${s.color}`,
+                        display: "inline-block",
+                      }}
+                    />
+                    {s.label}
+                  </span>
+                  <strong>{s.value}/{s.of}</strong>
+                </div>
+                <div
+                  style={{
+                    height: 6,
+                    borderRadius: 99,
+                    background: "rgba(255,255,255,0.07)",
+                    marginTop: 7,
+                    overflow: "hidden",
+                  }}
+                >
+                  <div
+                    style={{
+                      width: `${pct}%`,
+                      height: "100%",
+                      borderRadius: 99,
+                      background: `linear-gradient(90deg, ${s.color}, ${s.color}aa)`,
+                      boxShadow: `0 0 10px ${s.color}88`,
+                    }}
+                  />
+                </div>
               </div>
-            ))
-          ) : hasDifficulty ? (
-            DIFFS.map((d) => {
-              const v = diffs[d.key] ?? { solved: 0, total: 0 };
-              return (
-                <div
-                  key={d.key}
-                  className="row row-between"
-                  style={{
-                    background: "var(--surface-2)",
-                    borderRadius: 10,
-                    padding: "10px 14px",
-                  }}
-                >
-                  <span style={{ color: d.color, fontWeight: 600 }}>{d.label}</span>
-                  <span>{v.solved}/{v.total}</span>
-                </div>
-              );
-            })
-          ) : (
-            <>
-              {[
-                { label: "Correct", value: bucket.correct, color: "var(--good)" },
-                { label: "Wrong", value: bucket.wrong, color: "var(--bad)" },
-                { label: "Not yet tried", value: remaining, color: "var(--fg-soft)" },
-              ].map((row) => (
-                <div
-                  key={row.label}
-                  className="row row-between"
-                  style={{
-                    background: "var(--surface-2)",
-                    borderRadius: 10,
-                    padding: "10px 14px",
-                  }}
-                >
-                  <span style={{ color: row.color, fontWeight: 600 }}>{row.label}</span>
-                  <span>{row.value}</span>
-                </div>
-              ))}
-            </>
-          )}
+            );
+          })}
         </div>
       </div>
-      {footer && <div className="progress-ring-footer">{footer}</div>}
+
+      {footer && (
+        <div style={{ borderTop: "1px solid rgba(255,255,255,0.08)", paddingTop: 12 }}>{footer}</div>
+      )}
     </section>
   );
 }
